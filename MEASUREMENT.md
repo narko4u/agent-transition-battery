@@ -19,11 +19,11 @@ Three findings.
 
 ## The protocol this implies
 
-A promotion decision needs three runs per arm, majority of three per task, and a candidate mean at
+A promotion decision needs three runs per arm, majority of three per task and a candidate mean at
 least two standard deviations above the baseline mean measured the same way. On forty tasks that
 is roughly a seven point effect to clear the bar, at about 0.22 US dollars per decision.
 
-Anything smaller needs more tasks, not a cleverer statistic. Fifty tasks cannot see five points,
+Anything smaller needs more tasks, not a cleverer statistic. Fifty tasks cannot see five points
 and no amount of analysis changes that.
 
 ## The adopted procedure is not immune
@@ -44,7 +44,7 @@ tasks and evaluated on tasks 61 to 120 and 0 to 59, neither of them in the train
 | combined | 51/120 | 55/120 | +3.3 | 15 | 11 |
 
 Exact McNemar on the 26 discordant pairs gives p 0.557. The first set alone looks like a five-point
-gain and is not one; that is the same small-sample trap as the earlier sixty-task procedure run, and
+gain and is not one; that is the same small-sample trap as the earlier sixty-task procedure run and
 it is the reason the second set was run before anything was claimed.
 
 Reproduction needs no API spend: `python3 tools/eval_local.py --family families/mbpp-hold60`.
@@ -60,9 +60,9 @@ a fresh process:
 | base first | 26/60 | 27/60 | +1.7 |
 | tuned first | 26/60 | 27/60 | +1.7 |
 
-Identical to the task. The order effect is zero on this set, the measurement is order-invariant, and
+Identical to the task. The order effect is zero on this set, the measurement is order-invariant and
 the null stands on both orderings. A replication that returns the same numbers is the only cheap
-defence against an order confound, and it costs nothing here because the model already ships.
+defence against an order confound and it costs nothing here because the model already ships.
 
 ## 1.5B, same tasks: capacity helped, the update hurt
 
@@ -74,7 +74,7 @@ same 307 solutions.
 | 0.5B | 51/120 (0.425) | 55/120 (0.458) | +3.3 |
 | 1.5B | 68/120 (0.567) | 61/120 (0.508) | -5.8 |
 
-Two findings, and the second is the important one.
+Two findings and the second is the important one.
 
 1. Capacity is not the binding constraint. The 1.5B base is 14 points better than the 0.5B base on the
    same tasks. The substrate improved exactly as expected.
@@ -99,7 +99,7 @@ lost to parsing. What changed is the approach:
 | mbpp_2 | `list(set(list1) & set(list2))` | `[e for e in list1 if e in list2]`, duplicates survive, test fails |
 | mbpp_4 | `heapq.nlargest(n, numbers)` | `sorted(heapq.nlargest(n, numbers), reverse=True)` |
 
-The adapter taught the model the style of 307 solutions, terse code with no intermediate reasoning, and
+The adapter taught the model the style of 307 solutions, terse code with no intermediate reasoning and
 that style replaced the base model's habit of reasoning toward a correct answer. Supervised imitation of
 solutions is the wrong update rule here. It optimises resemblance to the training answers, not
 behaviour the hidden tests reward.
@@ -108,7 +108,7 @@ This is the distinction SIA makes in its own framing: their weight lever is rein
 feedback, not supervised imitation. Our six routes have all been imitation, prompt engineering or
 selection. None of them has ever optimised the thing that is actually scored.
 
-## RLVR at 80 tasks: almost a no-op, and that is the finding
+## RLVR at 80 tasks: almost a no-op and that is the finding
 
 First run of reinforcement on task feedback rather than imitation. 80 training tasks, four samples each,
 scored by executable tests, group-relative advantage, 1e-4, one epoch.
@@ -125,7 +125,7 @@ That is the useful result. Optimising the scored behaviour did not damage the mo
 the real limit at this budget: 18 update steps is not training, it is a nudge.
 
 To get a real test we need update steps in the hundreds. The Colab T4 run at 200 tasks produces roughly
-100. Anything beyond that means multiple epochs over the mixed-outcome tasks, or a reward that is not
+100. Anything beyond that means multiple epochs over the mixed-outcome tasks or a reward that is not
 binary pass/fail so that more samples carry signal.
 
 ## P-004: GEPA prompt evolution, dev to held-out
@@ -149,7 +149,7 @@ sixty from the same benchmark. Both held-out directions are positive and neither
 the honest reading is "no detectable transfer", not "slightly better".
 
 This is the third route to give the same shape: supervised weights (+3.3 on 120, p 0.557), RLVR
-weights (-1.7, 0 of 60 improved), and now reflective prompt evolution (+2.5 on 120, p 0.629).
+weights (-1.7, 0 of 60 improved) and now reflective prompt evolution (+2.5 on 120, p 0.629).
 Every gain has been on the surface being optimised and has not crossed to the surface being tested.
 
 ## Correction: P-004 was optimised on the evaluation family
@@ -183,14 +183,14 @@ The new dev pool is `families/mbpp-devpool`, built from MBPP tasks 120 and above
 307 tasks, verified zero overlap with hold60 and test60. It is scored once with the seed
 instruction so that tasks the model already solves can be filtered before any search.
 
-## P-003: three passes of reinforcement on executed tests, and it still does not hold
+## P-003: three passes of reinforcement on executed tests and it still does not hold
 
 Preregistered at `5406a88` before the run. Rule: hold60 at least 5 points above base with exact
-McNemar p under 0.05, and test60 no worse than base by more than 2 points. Cap $0.00, free Colab.
+McNemar p under 0.05 and test60 no worse than base by more than 2 points. Cap $0.00, free Colab.
 
 Training: 200 MBPP tasks, four samples each, three passes, 600 task visits, 202 gradient steps,
 130 minutes on a T4. The telemetry is the interesting part: 398 of the 600 visits were skipped
-because all four samples returned the same reward, and there is no gradient when every sample agrees.
+because all four samples returned the same reward and there is no gradient when every sample agrees.
 `solved_any` 387, `solved_all` 185.
 
 | family | base | tuned | delta | improved | regressed | exact p |
@@ -211,7 +211,7 @@ Three things this tells us, none of which is about the optimiser:
 2. The pool is too easy. `solved_any` was 64.5 per cent, so the model can reach two thirds of it
    unaided and the remaining third is where it flips.
 3. Sixty-task families cannot resolve three points. Five of sixty up and three down is what noise
-   looks like at this sample size, and it was also what SM-004 looked like before we measured the
+   looks like at this sample size and it was also what SM-004 looked like before we measured the
    noise floor at sd 0.030.
 
 ## Dev-pool saturation audit: the seed solves 72 per cent of the spare pool
@@ -225,7 +225,7 @@ A zero here is not a formatting failure: the code imports and runs, then fails t
 Dense scoring was supposed to give an optimiser a slope to climb on partly correct answers. There are
 eight such answers in the whole pool.
 
-So the pool offers a prompt optimiser almost nothing. It is saturated on the tasks the model can do,
+So the pool offers a prompt optimiser almost nothing. It is saturated on the tasks the model can do
 and on the tasks it cannot do the failure is logic rather than comprehension. Instruction text cannot
 supply logic.
 
@@ -253,7 +253,7 @@ back empty, so the model can no longer answer nothing and be scored wrong.
 
 Verdict: **fail.** No gain on hold60 in either replication and exactly no change on test60.
 
-Two things follow, and they are the most useful results in this document.
+Two things follow and they are the most useful results in this document.
 
 First, the seed instruction was worth 14 more tasks on hold60 and 11 more on test60 than P-004
 measured. Every one of those was an empty completion scored as a wrong answer. The base rate for this
@@ -265,9 +265,20 @@ did not find a better way to solve tasks. It found the harness's empty-completio
 because the harness rewards anything that turns a blank into code, whether or not the code is right.
 
 Once the hole is closed in the client, that instruction is worth nothing: minus 1.7 and minus 8.3 on
-the family it was evolved on, and dead level on the family it never saw. A prompt optimiser optimises
+the family it was evolved on and dead level on the family it never saw. A prompt optimiser optimises
 whatever the instrument measures, including the instrument's own faults.
 
-P-005 is therefore not run. Its five fixes were aimed at an optimiser that was never the problem, and
+P-005 is therefore not run. Its five fixes were aimed at an optimiser that was never the problem and
 the dev pool audit shows the remaining failures are logic failures with no prompt-shaped slope to
 climb.
+
+## Baseline: a local 4B on the same held-out family
+
+Added for the record because it is the cheapest reference point we have. Qwen3-4B-Instruct-2507 at
+4-bit on Charlie, greedy decoding, same sixty tasks: 43/60, 0.7167, twelve minutes, 9.4 tokens per
+second, 2.54 GiB peak.
+
+Against deepseek-flash at 52/60 and 0.867 on the same family, a local model that fits this card is
+nine tasks behind and four times slower. That is the measured reason the battery keeps using the API
+model for anything it reports and the reason the local weights lane stays at 1.5B where training is
+possible at all. Report: `runs/local-4b-hold60.json`.
