@@ -14,7 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gepa_v2 import SEED, prompt_for, score_dense  # noqa: E402
+from solver import SEED, prompt_for, score_dense  # noqa: E402
 from lm import Meter, extract_code  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
