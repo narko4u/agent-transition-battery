@@ -47,3 +47,31 @@ If a 27B is wanted, it is an API or a rental:
 - Alibaba Model Studio serves Qwen3.8-Max and Qwen3.8-Flash; no key is held here.
 - Qwen3.8-27B weights are Apache-2.0, so a rented 24 GB or 48 GB card is enough at 4-bit. At the
   prices we last saw, a full 120-task evaluation is roughly an hour of rental.
+
+## Local 4B inference works and it is not an upgrade
+
+Measured 2026-11-29 on the same sixty held-out tasks the battery uses, greedy decoding, 4-bit nf4
+with fp16 compute, no sampling.
+
+| model | where | hold60 | time for 60 tasks | peak VRAM | cost |
+|---|---|---|---|---|---|
+| Qwen3-4B-Instruct-2507 | Charlie, 4-bit | 43/60, 0.717 | 12.0 min | 2.54 GiB | free |
+| deepseek-flash | API | 52/60, 0.867 | about 3 min | 0 | about 5 cents |
+| Qwen2.5-Coder-1.5B | Charlie, LoRA base | 35/60, 0.583 | about 3 min | under 4 GiB | free |
+
+So a local 4B is nine tasks behind the API model on the same tasks, at four times the wall clock. It is
+usable and it is free, which makes it right for offline work and for demonstrating the harness, but it
+is not a smarter substitute and it does not remove the need to fix the instrument.
+
+The honest ladder is: 1.5B trains here, 4B infers here and the strongest model we have access to is
+still an API model that costs cents per run.
+
+## The free path to a bigger substrate
+
+Free Colab gives one T4 with 16 GB of VRAM. That is enough for Qwen3.5-9B at 4-bit, weights about
+5.6 GB, with room for LoRA training at our sequence lengths and it is enough for 14B inference. It is
+not enough for Qwen3.8-27B, whose 4-bit weights alone are 16.6 GB.
+
+So the upgrade path that costs nothing is the one already proven: Colab free tier as the GPU, Charlie
+as the control plane. The constraint on that path is that only one session runs at a time and it must
+be driven by hand or by the CDP harness.
