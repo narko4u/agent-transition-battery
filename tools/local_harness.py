@@ -54,7 +54,7 @@ class Store:
         if not self.enabled or not sig:
             return None
         for c in reversed(self.cases):
-            if c.get('sig') == sig and c.get('ok') and c.get('id') != exclude_id:
+            if c.get('ok') and c.get('sig_fixed') == sig and c.get('id') != exclude_id:
                 return c.get('code')
         return None
 
@@ -90,13 +90,14 @@ def extract(text):
 
 
 def run_with(code, tests_src, timeout=60):
-    """Execute candidate code, then each assert line. Returns (passed, total, first_failure)."""
+    """Execute candidate code, then each assert line. Returns (passed, total, first_failure, failing_line)."""
     if not code.strip():
-        return 0, 1, 'empty'
+        return 0, 1, 'empty', ''
     runner = ('import sys\n' + code + '\n\n'
               'TESTS = ' + repr(tests_src) + '\n'
               'passed = total = 0\n'
               'first = None\n'
+              'first_line = ""\n'
               'for line in TESTS.splitlines():\n'
               '    line = line.strip()\n'
               '    if not line.startswith("assert"):\n'
@@ -108,8 +109,10 @@ def run_with(code, tests_src, timeout=60):
               '    except Exception as e:\n'
               '        if first is None:\n'
               '            first = "%s: %s" % (type(e).__name__, e)\n'
+              '            first_line = line\n'
               'print("%d/%d" % (passed, total))\n'
-              'print(first or "")\n')
+              'print(first or "")\n'
+              'print(first_line)\n')
     with tempfile.TemporaryDirectory(prefix='lh-') as td:
         f = Path(td) / 'run.py'
         f.write_text(runner)
@@ -117,16 +120,17 @@ def run_with(code, tests_src, timeout=60):
             r = subprocess.run([sys.executable, str(f)], cwd=td, capture_output=True,
                                text=True, timeout=timeout)
         except subprocess.TimeoutExpired:
-            return 0, 1, 'Timeout: exceeded %ds' % timeout
+            return 0, 1, 'Timeout: exceeded %ds' % timeout, ''
     lines = (r.stdout or '').strip().splitlines()
     if not lines:
         err = (r.stderr or '').strip().splitlines()
-        return 0, 1, (err[-1] if err else 'no output')[:140]
+        return 0, 1, (err[-1] if err else 'no output')[:140], ''
     try:
         p, t = lines[0].split('/')
-        return int(p), int(t), (lines[1] if len(lines) > 1 else '')
+        return (int(p), int(t), (lines[1] if len(lines) > 1 else ''),
+                (lines[2] if len(lines) > 2 else ''))
     except ValueError:
-        return 0, 1, lines[0][:140]
+        return 0, 1, lines[0][:140], ''
 
 
 def graded(code, test_path, timeout=60):
@@ -145,14 +149,22 @@ def graded(code, test_path, timeout=60):
             return False
 
 
-def signature(first_failure):
-    """Coarse failure identity: exception type plus the shape of the message."""
-    if not first_failure:
-        return ''
-    m = re.match(r'([A-Za-z]+):\s*(.*)', first_failure)
-    if not m:
-        return first_failure[:40]
-    return '%s|%s' % (m.group(1), re.sub(r'[0-9]+', 'N', m.group(2))[:40])
+def signature(first_failure, failing_line=''):
+    """Failure identity that survives an empty exception message.
+
+    AssertionError carries no text, so the old version returned the constant 'AssertionError|' for
+    every failed assert and memory could never match. Key on the failing line's shape instead: the
+    function called, the comparison used and the literals removed. That is what makes two failures
+    the same kind of failure.
+    """
+    etype = ''
+    if first_failure:
+        m = re.match(r'([A-Za-z]+):', first_failure)
+        etype = m.group(1) if m else first_failure[:30]
+    shape = failing_line or ''
+    shape = re.sub(r'\s+', ' ', shape)
+    shape = re.sub(r'\b\d+(\.\d+)?\b', 'N', shape)
+    return '%s|%s' % (etype, shape[:80])
 
 
 # ---------------------------------------------------------------- model
@@ -185,6 +197,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--family', default='families/mbpp-devpool')
     ap.add_argument('--limit', type=int, default=20)
+    ap.add_argument('--start', type=int, default=0)
     ap.add_argument('--samples', type=int, default=3)
     ap.add_argument('--rounds', type=int, default=2)
     ap.add_argument('--store', default=str(STORE_DEFAULT))
@@ -204,7 +217,8 @@ def main():
 
     store = Store(a.store, enabled=not a.no_memory)
     fam = ROOT / a.family
-    tasks = json.loads((fam / 'family.json').read_text())['tasks'][: a.limit]
+    all_tasks = json.loads((fam / 'family.json').read_text())['tasks']
+    tasks = all_tasks[a.start: a.start + a.limit]
 
     t0 = time.time()
     passed = 0
@@ -229,7 +243,7 @@ def main():
             cands.append(extract(gen(model, tok, chat(SYS, user), temperature=0.85, seed=1000 + k)))
         scored = []
         for c in cands:
-            p, tot, first = run_with(c, tests_src)
+            p, tot, first, _ = run_with(c, tests_src)
             scored.append((p / tot if tot else 0.0, -len(c), c))
         scored.sort(reverse=True)
         best_score, best_code = (scored[0][0], scored[0][2]) if scored else (0.0, '')
@@ -242,7 +256,7 @@ def main():
         for _ in range(a.rounds):
             if time.time() - task_t0 > a.max_seconds_per_task:
                 break
-            p, tot, first = run_with(code, tests_src)
+            p, tot, first, fline = run_with(code, tests_src)
             score = p / tot if tot else 0.0
             if score > best_score:
                 best_score, best_code = score, code
@@ -250,7 +264,7 @@ def main():
                 break
             if tot < 3:
                 break  # self-tests are too few to steer on, so repairing would be guessing
-            sig = signature(first)
+            sig = signature(first, fline)
             hint = store.hint(sig, exclude_id=t['id'])
             if hint:
                 used_hint += 1
@@ -263,7 +277,7 @@ def main():
                 parts.append('A previous task failed the same way and this body fixed it:\n%s' % hint[:700])
             parts.append('Return only corrected code in one fenced block.')
             candidate = extract(gen(model, tok, chat(SYS, '\n\n'.join(parts)), max_new=240, temperature=0.3))
-            cp, ct, _ = run_with(candidate, tests_src)
+            cp, ct, _, _ = run_with(candidate, tests_src)
             cscore = cp / ct if ct else 0.0
             if cscore > best_score:
                 best_score, best_code = cscore, candidate
@@ -273,7 +287,8 @@ def main():
         ok = graded(code, fam / t['tests'])
         passed += ok
         store.add({'id': t['id'], 'entry': entry, 'spec': t['spec'][:400], 'code': code,
-                   'ok': ok, 'sig': '' if ok else sig, 'ts': int(time.time())})
+                   'ok': ok, 'sig': '' if ok else sig, 'sig_fixed': sig if ok else '',
+                   'ts': int(time.time())})
         rows[t['id']] = {'ok': ok, 'self_tests': '%d/%d' % (p, tot), 'sig': sig}
         if i % 5 == 0:
             print('%d/%d passed %d %.1f min' % (i, len(tasks), passed, (time.time() - t0) / 60), flush=True)
