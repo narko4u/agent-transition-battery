@@ -465,3 +465,38 @@ above will be replaced by `runs/wo2-*.json` when it finishes.
 0.17 at pass@1. The class is not close to the task. Extra samples buy almost nothing, which points at failures
 of reasoning rather than failures of sampling, and that is the gap a harness has to close if it can be closed
 at all.
+
+## Weigh-off rerun with per-model templates, 30 November 2026
+
+The first screen forced one ChatML prompt on every model. The rerun uses each tokenizer's own template and
+records which one was used.
+
+| model | template | pass@1 | pass@3 | minutes | peak GiB |
+|---|---|---|---|---|---|
+| Qwen/Qwen3-4B-Instruct-2507 | native | 0.167 | 0.200 | 24.3 | 2.55 |
+| Qwen/Qwen3.5-4B | native | 0.000 | 0.033 | 60.7 | 3.03 |
+| microsoft/Phi-4-mini-instruct | native | 0.067 | 0.133 | 6.8 | 2.81 |
+
+**Verdict unchanged: the incumbent holds.** But two of the three rows need a note, and the second one is a
+defect of the same family as the first.
+
+Phi recovered from 0.100 and 0.100 to 0.067 and 0.133 once its own template was used, which confirms the first
+row was an instrument artefact rather than a model result. Its pass@1 is still below the incumbent.
+
+Qwen3.5-4B collapsed to 0.000 at pass@1, and the cause is not capability. Its native template opens a thinking
+block, and with the 320-token budget used for every model it spends the entire budget reasoning and never emits
+code. The probe on one task shows the mechanism directly: at 320 tokens, no fence at all; at 900 tokens, a
+complete `<think>` block followed by a correct fenced function.
+
+So the honest reading is:
+
+- with thinking disabled or bypassed, Qwen3.5-4B scored 0.133 at pass@1 and 0.200 at pass@3 in the ChatML run
+- with thinking enabled it needs at least 900 tokens per attempt, which at our measured speed is about 100
+  seconds per sample, or roughly 75 minutes for the same thirty items at one sample each
+- at the budget where it produces anything at all, it is several times more expensive than the incumbent for
+  the same or worse measured accuracy
+
+**The general lesson, now twice measured: a comparison across model families measures the harness unless the
+token budget and the template are part of the model's card.** Both are recorded in the result files from now on.
+For Qwen3.5-4B specifically, the card must say thinking mode requires 900 plus output tokens, which our card
+cannot afford at 9.4 tokens per second.
