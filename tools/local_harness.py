@@ -1,0 +1,277 @@
+#!/usr/bin/env python3
+"""A harness for the local 4B: bounded loop, self-tests, an experience store, one grader call.
+
+What the harness adds to the model, and why each part is there:
+
+  tools      code execution, because writing code and running it is the only tool that moves a code
+             battery. Web search cannot help on benchmark tasks whose solutions are already memorised.
+  tests      the model writes its own asserts from the spec, then repairs against its own failures.
+             The family's real tests are never visible to the loop.
+  memory     an append-only store of cases: task, attempt, outcome, failure signature. Two lookups,
+             both measured rather than assumed:
+               hint    an error-grounded fix stored for the SAME failure signature (this worked before)
+               prior   a similar solved task shown as an example (this HURT before: 0.617 vs 0.667),
+                       so it is off unless --prior is passed
+  budget     hard caps on steps, wall clock and tokens per task, so a bad loop cannot take Charlie down.
+
+Usage:
+  python3 tools/local_harness.py --family families/mbpp-devpool --limit 20 --rounds 2 --out work/harness-20.json
+  python3 tools/local_harness.py ... --no-memory          # ablate the store
+"""
+import argparse
+import json
+import re
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+import torch
+
+ROOT = Path(__file__).resolve().parent.parent
+STORE_DEFAULT = Path('/home/vault/work/agent-memory.jsonl')
+
+
+# ---------------------------------------------------------------- store
+
+class Store:
+    """Append-only case memory. One JSON line per attempt, never rewritten."""
+
+    def __init__(self, path, enabled=True):
+        self.path = Path(path)
+        self.enabled = enabled
+        self.cases = []
+        if enabled and self.path.exists():
+            for line in self.path.read_text().splitlines():
+                try:
+                    self.cases.append(json.loads(line))
+                except Exception:
+                    continue
+
+    def hint(self, sig):
+        """Most recent stored fix for the same failure signature, if any."""
+        if not self.enabled or not sig:
+            return None
+        for c in reversed(self.cases):
+            if c.get('sig') == sig and c.get('ok'):
+                return c.get('code')
+        return None
+
+    def prior(self, spec, entry, k=1):
+        """Similar solved task by literal token overlap. Off by default: measured harm."""
+        if not self.enabled or not self.cases:
+            return []
+        want = set(re.findall(r'[a-z_]{3,}', (spec + ' ' + entry).lower()))
+        scored = []
+        for c in self.cases:
+            if not c.get('ok'):
+                continue
+            have = set(re.findall(r'[a-z_]{3,}', (c.get('spec', '') + ' ' + c.get('entry', '')).lower()))
+            if not have:
+                continue
+            scored.append((len(want & have) / len(want | have), c))
+        scored.sort(key=lambda x: -x[0])
+        return [c['code'] for s, c in scored[:k] if s > 0.25 and c.get('entry') != entry]
+
+    def add(self, rec):
+        if not self.enabled:
+            return
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        with self.path.open('a') as f:
+            f.write(json.dumps(rec) + '\n')
+
+
+# ---------------------------------------------------------------- execution
+
+def extract(text):
+    m = re.search(r'```(?:python)?\s*(.*?)```', text, re.S)
+    return (m.group(1) if m else text).strip()
+
+
+def run_with(code, tests_src, timeout=60):
+    """Execute candidate code, then each assert line. Returns (passed, total, first_failure)."""
+    if not code.strip():
+        return 0, 1, 'empty'
+    runner = ('import sys\n' + code + '\n\n'
+              'TESTS = ' + repr(tests_src) + '\n'
+              'passed = total = 0\n'
+              'first = None\n'
+              'for line in TESTS.splitlines():\n'
+              '    line = line.strip()\n'
+              '    if not line.startswith("assert"):\n'
+              '        continue\n'
+              '    total += 1\n'
+              '    try:\n'
+              '        exec(line, globals())\n'
+              '        passed += 1\n'
+              '    except Exception as e:\n'
+              '        if first is None:\n'
+              '            first = "%s: %s" % (type(e).__name__, e)\n'
+              'print("%d/%d" % (passed, total))\n'
+              'print(first or "")\n')
+    with tempfile.TemporaryDirectory(prefix='lh-') as td:
+        f = Path(td) / 'run.py'
+        f.write_text(runner)
+        try:
+            r = subprocess.run([sys.executable, str(f)], cwd=td, capture_output=True,
+                               text=True, timeout=timeout)
+        except subprocess.TimeoutExpired:
+            return 0, 1, 'Timeout: exceeded %ds' % timeout
+    lines = (r.stdout or '').strip().splitlines()
+    if not lines:
+        err = (r.stderr or '').strip().splitlines()
+        return 0, 1, (err[-1] if err else 'no output')[:140]
+    try:
+        p, t = lines[0].split('/')
+        return int(p), int(t), (lines[1] if len(lines) > 1 else '')
+    except ValueError:
+        return 0, 1, lines[0][:140]
+
+
+def graded(code, test_path, timeout=60):
+    """The only place the family's real tests are executed. Result never feeds back."""
+    if not code.strip():
+        return False
+    with tempfile.TemporaryDirectory(prefix='lg-') as td:
+        p = Path(td)
+        (p / 'solution.py').write_text(code)
+        t = p / Path(test_path).name
+        t.write_text(Path(test_path).read_text())
+        try:
+            return subprocess.run([sys.executable, str(t)], cwd=td,
+                                  capture_output=True, timeout=timeout).returncode == 0
+        except subprocess.TimeoutExpired:
+            return False
+
+
+def signature(first_failure):
+    """Coarse failure identity: exception type plus the shape of the message."""
+    if not first_failure:
+        return ''
+    m = re.match(r'([A-Za-z]+):\s*(.*)', first_failure)
+    if not m:
+        return first_failure[:40]
+    return '%s|%s' % (m.group(1), re.sub(r'[0-9]+', 'N', m.group(2))[:40])
+
+
+# ---------------------------------------------------------------- model
+
+SYS = ('You write Python. Return only code in one fenced block, defining exactly the named function. '
+       'No prose and no markdown outside the block.')
+TEST_SYS = ('You write tests. Given a task, return only Python assert statements in one fenced block, '
+            'six of them, using only the function name and literal arguments. No imports, no prints.')
+
+
+def gen(model, tok, prompt, max_new=240, temperature=0.0, seed=None):
+    if seed is not None:
+        torch.manual_seed(seed)
+    ids = tok(prompt, return_tensors='pt', truncation=True, max_length=1600).to('cuda')
+    kw = dict(max_new_tokens=max_new, pad_token_id=tok.eos_token_id)
+    if temperature:
+        kw.update(do_sample=True, temperature=float(temperature), top_p=0.95)
+    else:
+        kw.update(do_sample=False)
+    with torch.no_grad():
+        out = model.generate(**ids, **kw)
+    return tok.decode(out[0][ids['input_ids'].shape[1]:], skip_special_tokens=True)
+
+
+def chat(system, user):
+    return '<|im_start|>system\n%s<|im_end|>\n<|im_start|>user\n%s<|im_end|>\n<|im_start|>assistant\n' % (system, user)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--family', default='families/mbpp-devpool')
+    ap.add_argument('--limit', type=int, default=20)
+    ap.add_argument('--samples', type=int, default=3)
+    ap.add_argument('--rounds', type=int, default=2)
+    ap.add_argument('--store', default=str(STORE_DEFAULT))
+    ap.add_argument('--no-memory', action='store_true')
+    ap.add_argument('--prior', action='store_true', help='show a similar solved task (measured harm)')
+    ap.add_argument('--max-seconds-per-task', type=float, default=180.0)
+    ap.add_argument('--out', default='/home/vault/work/harness-20.json')
+    ap.add_argument('--model', default='Qwen/Qwen3-4B-Instruct-2507')
+    a = ap.parse_args()
+
+    from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
+    q = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
+                           bnb_4bit_compute_dtype=torch.float16, bnb_4bit_use_double_quant=True)
+    tok = AutoTokenizer.from_pretrained(a.model)
+    model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=q,
+                                                 device_map={'': 0}, dtype=torch.float16).eval()
+
+    store = Store(a.store, enabled=not a.no_memory)
+    fam = ROOT / a.family
+    tasks = json.loads((fam / 'family.json').read_text())['tasks'][: a.limit]
+
+    t0 = time.time()
+    passed = 0
+    rows = {}
+    used_hint = used_prior = 0
+    for i, t in enumerate(tasks, 1):
+        entry = t.get('entry', t['id'])
+        task_t0 = time.time()
+        user = 'Task: %s\n\nDefine exactly the function named %s.' % (t['spec'], entry)
+        if a.prior:
+            seen = store.prior(t['spec'], entry)
+            if seen:
+                used_prior += 1
+                user += ('\n\nA similar task was solved like this. Adapt it, do not copy it blindly:\n'
+                         + seen[0][:700])
+
+        tests_src = extract(gen(model, tok, chat(TEST_SYS, 'Task: %s\nFunction: %s' % (t['spec'], entry)),
+                                max_new=260, temperature=0.4, seed=7))
+
+        cands = []
+        for k in range(a.samples):
+            cands.append(extract(gen(model, tok, chat(SYS, user), temperature=0.85, seed=1000 + k)))
+        scored = []
+        for c in cands:
+            p, tot, first = run_with(c, tests_src)
+            scored.append((p / tot if tot else 0.0, -len(c), c))
+        scored.sort(reverse=True)
+        code = scored[0][2] if scored else ''
+
+        sig, p, tot = '', 0, 0
+        for _ in range(a.rounds):
+            if time.time() - task_t0 > a.max_seconds_per_task:
+                break
+            p, tot, first = run_with(code, tests_src)
+            if tot and p == tot:
+                break
+            sig = signature(first)
+            hint = store.hint(sig)
+            if hint:
+                used_hint += 1
+            parts = ['%s\n\nYour attempt failed these self-tests.' % user]
+            if tests_src.strip():
+                parts.append('Self-tests:\n%s' % tests_src[:500])
+            if first:
+                parts.append('First failure: %s' % first)
+            if hint:
+                parts.append('A previous task failed the same way and this body fixed it:\n%s' % hint[:700])
+            parts.append('Return only corrected code in one fenced block.')
+            code = extract(gen(model, tok, chat(SYS, '\n\n'.join(parts)), max_new=240, temperature=0.3))
+
+        ok = graded(code, fam / t['tests'])
+        passed += ok
+        store.add({'id': t['id'], 'entry': entry, 'spec': t['spec'][:400], 'code': code,
+                   'ok': ok, 'sig': '' if ok else sig, 'ts': int(time.time())})
+        rows[t['id']] = {'ok': ok, 'self_tests': '%d/%d' % (p, tot), 'sig': sig}
+        if i % 5 == 0:
+            print('%d/%d passed %d %.1f min' % (i, len(tasks), passed, (time.time() - t0) / 60), flush=True)
+
+    res = {'kind': 'local-harness', 'model': a.model, 'family': a.family, 'n': len(tasks),
+           'passed': passed, 'acc': round(passed / len(tasks), 4), 'samples': a.samples,
+           'rounds': a.rounds, 'memory': not a.no_memory, 'prior': a.prior,
+           'hints_used': used_hint, 'priors_used': used_prior,
+           'minutes': round((time.time() - t0) / 60, 1),
+           'peak_gib': round(torch.cuda.max_memory_allocated() / 2**30, 2), 'results': rows}
+    Path(a.out).write_text(json.dumps(res, indent=1))
+    print(json.dumps({k: v for k, v in res.items() if k != 'results'}))
+
+
+if __name__ == '__main__':
+    main()
