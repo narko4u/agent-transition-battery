@@ -232,15 +232,24 @@ def main():
             p, tot, first = run_with(c, tests_src)
             scored.append((p / tot if tot else 0.0, -len(c), c))
         scored.sort(reverse=True)
-        code = scored[0][2] if scored else ''
+        best_score, best_code = (scored[0][0], scored[0][2]) if scored else (0.0, '')
+        code = best_code
 
+        # Monotone acceptance. A repair is only kept if it scores strictly better on the model's own
+        # tests. P-007 failed because every repair overwrote the previous program unconditionally, so
+        # two rounds of "fixing" destroyed three programs that were already correct.
         sig, p, tot = '', 0, 0
         for _ in range(a.rounds):
             if time.time() - task_t0 > a.max_seconds_per_task:
                 break
             p, tot, first = run_with(code, tests_src)
+            score = p / tot if tot else 0.0
+            if score > best_score:
+                best_score, best_code = score, code
             if tot and p == tot:
                 break
+            if tot < 3:
+                break  # self-tests are too few to steer on, so repairing would be guessing
             sig = signature(first)
             hint = store.hint(sig, exclude_id=t['id'])
             if hint:
@@ -253,8 +262,14 @@ def main():
             if hint:
                 parts.append('A previous task failed the same way and this body fixed it:\n%s' % hint[:700])
             parts.append('Return only corrected code in one fenced block.')
-            code = extract(gen(model, tok, chat(SYS, '\n\n'.join(parts)), max_new=240, temperature=0.3))
+            candidate = extract(gen(model, tok, chat(SYS, '\n\n'.join(parts)), max_new=240, temperature=0.3))
+            cp, ct, _ = run_with(candidate, tests_src)
+            cscore = cp / ct if ct else 0.0
+            if cscore > best_score:
+                best_score, best_code = cscore, candidate
+            code = candidate
 
+        code = best_code
         ok = graded(code, fam / t['tests'])
         passed += ok
         store.add({'id': t['id'], 'entry': entry, 'spec': t['spec'][:400], 'code': code,
