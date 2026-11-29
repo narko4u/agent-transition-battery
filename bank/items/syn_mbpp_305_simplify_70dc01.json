@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_305_simplify_70dc01",
+ "source": "candidates",
+ "entry": "start_withp",
+ "spec": "Write a function `start_withp(words)` that returns a list of all words from the input list that begin with the lowercase letter 'p', preserving their original order.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "70dc01b60bc98849",
+ "test_digest": "ef06bb4dc4fec8e5",
+ "tests": "assert start_withp(['apple', 'pear', 'plum', 'banana']) == ['pear', 'plum']\nassert start_withp([]) == []\nassert start_withp(['dog', 'cat']) == []\nassert start_withp(['p']) == ['p']\nassert start_withp(['paw', 'pig', 'pot', 'ant']) == ['paw', 'pig', 'pot']\nassert start_withp(['P', 'p', 'pea']) == ['p', 'pea']",
+ "parent": "mbpp_305",
+ "operator": "simplify"
+}

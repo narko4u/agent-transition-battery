@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_91_simplify_4fcb95",
+ "band": "candidate",
+ "parent": "mbpp_91",
+ "operator": "simplify",
+ "entry": "find_substring",
+ "spec": "Write a function find_substring(s, values) that returns True if s is exactly equal to one of the strings in the list values, and False otherwise. This is like checking for a full-string match in the list, not whether s appears as a substring inside another string.",
+ "reference": "def find_substring(s, values):\n    return s in values\n",
+ "tests": "assert find_substring('a', ['a', 'b']) == True\nassert find_substring('a', ['ab', 'ba']) == False\nassert find_substring('', ['', 'x']) == True\nassert find_substring('x', []) == False\nassert find_substring('cat', ['dog', 'cat', 'cater']) == True\nassert find_substring('cat', ['cater', 'concatenate']) == False",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "4fcb95835017a6cb"
+}

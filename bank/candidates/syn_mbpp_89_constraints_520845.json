@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_89_constraints_520845",
+ "band": "candidate",
+ "parent": "mbpp_89",
+ "operator": "constraints",
+ "entry": "closest_num",
+ "spec": "Define `closest_num(numbers, target)` to return the largest value in `numbers` that is strictly less than `target`, or `None` when no such value exists. The function must handle `numbers` being `None` or empty by returning `None`, and must return `None` when `target` is `None`. Duplicate values are allowed, negative numbers are valid, and `None` elements inside a list should be ignored. For large inputs, use a single linear pass rather than sorting.",
+ "reference": "def closest_num(numbers, target):\n    if numbers is None or target is None:\n        return None\n    best = None\n    for value in numbers:\n        if value is None:\n            continue\n        if value < target and (best is None or value > best):\n            best = value\n    return best",
+ "tests": "assert closest_num([], 5) is None\nassert closest_num(None, 5) is None\nassert closest_num([5, 5, 3, 3, 4], 5) == 4\nassert closest_num([-10, -3, -7, -3], -5) == -7\nassert closest_num(list(range(100000)), 54321) == 54320\nassert closest_num([2, 4, 6], 2) is None",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "52084561a494c7df"
+}

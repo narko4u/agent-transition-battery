@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_85_complexity_f3612a",
+ "band": "candidate",
+ "parent": "mbpp_85",
+ "operator": "complexity",
+ "entry": "surfacearea_sphere",
+ "spec": "Define surfacearea_sphere(r) to return the surface area of a sphere of radius r. To force a non-obvious route, compute it with a single left-to-right midpoint Riemann sum over theta in [0, pi] of 2*pi*r*sin(theta)*r*dtheta, using a fixed n=200000, accumulating into one scalar and keeping constant extra space. Do not use the direct formula 4*pi*r*r, exponentiation, or math.pi; you may use math.sin.",
+ "reference": "import math\n\ndef surfacearea_sphere(r):\n    n = 200000\n    pi = 3.141592653589793\n    dtheta = pi / n\n    total = 0.0\n    for i in range(n):\n        theta = (i + 0.5) * dtheta\n        total += 2.0 * pi * r * math.sin(theta) * r * dtheta\n    return total",
+ "tests": "assert abs(surfacearea_sphere(0) - 0.0) < 1e-9\nassert abs(surfacearea_sphere(0.5) - 3.141592653589793) < 1e-6\nassert abs(surfacearea_sphere(1) - 12.566370614359172) < 1e-6\nassert abs(surfacearea_sphere(2) - 50.26548245743669) < 1e-6\nassert abs(surfacearea_sphere(3) - 113.09733552923255) < 1e-6\nassert abs(surfacearea_sphere(10) - 1256.6370614359173) < 1e-5",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "f3612a810eb6e121"
+}

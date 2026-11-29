@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_82_complexity_090226",
+ "band": "candidate",
+ "parent": "mbpp_82",
+ "operator": "complexity",
+ "entry": "volume_sphere",
+ "spec": "Define volume_sphere(r) to return the volume of a sphere of nonnegative radius r. To forbid the obvious route, do not use exponentiation (** or pow), math.pi, or any library/helper call that computes powers or pi; use only ordinary arithmetic and constant extra space, with no growing containers.",
+ "reference": "def volume_sphere(r):\n    pi = 3.141592653589793\n    r2 = r * r\n    return (4.0 / 3.0) * pi * r2 * r\n",
+ "tests": "assert volume_sphere(0) == 0\nassert abs(volume_sphere(1) - 4.1887902047863905) < 1e-12\nassert abs(volume_sphere(2) - 33.510321638291124) < 1e-12\nassert abs(volume_sphere(0.5) - 0.5235987755982988) < 1e-12\nassert abs(volume_sphere(10) - 4188.790204786391) < 1e-9\nassert abs(volume_sphere(3) - 113.09733552923254) < 1e-12",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "09022688c32de26c"
+}

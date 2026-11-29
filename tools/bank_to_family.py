@@ -38,7 +38,12 @@ def main():
     for i in want:
         item = json.loads((Path(a.bank) / 'items' / ('%s.json' % i['id'])).read_text())
         tname = 'test_%s.py' % item['id']
-        (tests_dir / tname).write_text(item['tests'])
+        # the battery imports the candidate solution into the test module; synthesised tests are flat
+        # asserts with no imports of their own, so the same preamble has to be supplied here
+        header = ('import os\nimport sys\n\n'
+                  'sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))\n'
+                  'from solution import *  # noqa: F401,F403\n\n')
+        (tests_dir / tname).write_text(header + item['tests'] + '\n')
         tasks.append({'id': item['id'], 'entry': item['entry'], 'spec': item['spec'],
                       'tests': 'tests/' + tname, 'timeout_s': 60})
 

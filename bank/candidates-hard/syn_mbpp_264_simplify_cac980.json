@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_264_simplify_cac980",
+ "band": "candidate",
+ "parent": "mbpp_264",
+ "operator": "simplify",
+ "entry": "dog_age",
+ "spec": "Write a function dog_age(human_years) that returns a dog's age in dog years using the simplified rule of 7 dog years for every human year. The function should accept a non-negative number and return human_years multiplied by 7.",
+ "reference": "def dog_age(human_years):\n    return human_years * 7",
+ "tests": "assert dog_age(0) == 0\nassert dog_age(1) == 7\nassert dog_age(2) == 14\nassert dog_age(3) == 21\nassert dog_age(5) == 35\nassert dog_age(10) == 70",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "cac980349d136f84"
+}

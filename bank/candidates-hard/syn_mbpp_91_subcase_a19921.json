@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_91_subcase_a19921",
+ "band": "candidate",
+ "parent": "mbpp_91",
+ "operator": "subcase",
+ "entry": "find_substring_indices",
+ "spec": "Write a function `find_substring_indices(text, needle)` that returns a list of all starting indices where `needle` occurs as a contiguous substring of `text`, treating uppercase and lowercase letters as equal. Occurrences may overlap. If `needle` is empty, return an empty list.",
+ "reference": "def find_substring_indices(text, needle):\n    if needle == '':\n        return []\n    t = text.lower()\n    n = needle.lower()\n    result = []\n    start = 0\n    while True:\n        i = t.find(n, start)\n        if i == -1:\n            break\n        result.append(i)\n        start = i + 1\n    return result\n",
+ "tests": "assert find_substring_indices('aaaa', 'aa') == [0, 1, 2]\nassert find_substring_indices('Hello', 'LL') == [2]\nassert find_substring_indices('Abcabc', 'ABC') == [0, 3]\nassert find_substring_indices('banana', 'ana') == [1, 3]\nassert find_substring_indices('abc', '') == []\nassert find_substring_indices('abc', 'abcd') == []",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "a19921c68831c9cb"
+}

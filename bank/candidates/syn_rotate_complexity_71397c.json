@@ -1,0 +1,13 @@
+{
+ "id": "syn_rotate_complexity_71397c",
+ "band": "candidate",
+ "parent": "rotate",
+ "operator": "complexity",
+ "entry": "rotate",
+ "spec": "Write rotate(items, k) -> list. Rotate the list right by k places, where a negative k rotates left and k is taken modulo the list length. The rotation must be done in place using O(1) auxiliary space, returning the same list object. Do not use slicing, reversed(), deque.rotate, list multiplication, or any other built-in to perform the rotation; use index arithmetic and swaps. An empty list returns itself unchanged.",
+ "reference": "def rotate(items, k):\n    n = len(items)\n    if n == 0:\n        return items\n    k %= n\n    if k == 0:\n        return items\n    def rev(lo, hi):\n        while lo < hi:\n            items[lo], items[hi] = items[hi], items[lo]\n            lo += 1\n            hi -= 1\n    rev(0, n - 1)\n    rev(0, k - 1)\n    rev(k, n - 1)\n    return items",
+ "tests": "assert rotate([1, 2, 3, 4, 5], 2) == [4, 5, 1, 2, 3]\nassert rotate([1, 2, 3, 4, 5], -2) == [3, 4, 5, 1, 2]\nassert rotate([1, 2, 3], 7) == [3, 1, 2]\nassert rotate([], 4) == []\nassert rotate([9], -100) == [9]\nassert rotate([1, 2, 3, 4], 0) == [1, 2, 3, 4]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "71397c42c4d64b57"
+}

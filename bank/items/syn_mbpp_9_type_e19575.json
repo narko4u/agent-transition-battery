@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_9_type_e19575",
+ "source": "candidates",
+ "entry": "rotation_summary",
+ "spec": "Write a Python function `rotation_summary(s)` that returns a tuple `(k, c)`. The value `k` is the smallest positive rotation amount for which rotating `s` left by `k` characters produces the same string, and `c` is the number of positive rotation amounts from 1 through `len(s)` that produce the same string. For example, `rotation_summary('abcabc')` returns `(3, 2)` and `rotation_summary('aaaa')` returns `(1, 4)`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "e1957519562e102c",
+ "test_digest": "8fbab335338f5d1e",
+ "tests": "assert rotation_summary('abc') == (3, 1)\nassert rotation_summary('aaaa') == (1, 4)\nassert rotation_summary('abab') == (2, 2)\nassert rotation_summary('abcabc') == (3, 2)\nassert rotation_summary('ababab') == (2, 3)\nassert rotation_summary('aabaab') == (3, 2)",
+ "parent": "mbpp_9",
+ "operator": "type"
+}

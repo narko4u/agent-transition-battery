@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_92_complexity_32e948",
+ "source": "candidates",
+ "entry": "is_undulating",
+ "spec": "Implement is_undulating(n): return True exactly when n is a non-negative integer with at least three decimal digits whose successive digit comparisons strictly alternate between increasing and decreasing (no equal adjacent digits), e.g. 121 and 2121 are undulating while 123 and 1221 are not. Use only arithmetic digit extraction in a single pass, constant extra space, and do not convert n to a string or use built-ins that perform the alternation check.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "32e948dbd1d0aabc",
+ "test_digest": "4b90910202beddce",
+ "tests": "assert is_undulating(121) is True\nassert is_undulating(2121) is True\nassert is_undulating(101) is True\nassert is_undulating(123) is False\nassert is_undulating(1221) is False\nassert is_undulating(12) is False",
+ "parent": "mbpp_92",
+ "operator": "complexity"
+}

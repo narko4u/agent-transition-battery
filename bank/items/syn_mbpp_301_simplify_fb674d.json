@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_301_simplify_fb674d",
+ "source": "candidates",
+ "entry": "dict_depth",
+ "spec": "Write a function `dict_depth` that returns the nesting depth of a dictionary in which each dictionary contains at most one dictionary-valued entry; all other values are non-dictionaries. A flat dictionary has depth 1, and each nested dictionary adds one level. You may assume every dictionary is non-empty.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "fb674d7b9159b9c1",
+ "test_digest": "3361b0510cdeda33",
+ "tests": "assert dict_depth({\"a\": 1}) == 1\nassert dict_depth({\"a\": {\"b\": 2}}) == 2\nassert dict_depth({\"a\": {\"b\": {\"c\": 3}}}) == 3\nassert dict_depth({\"a\": 1, \"b\": 2}) == 1\nassert dict_depth({\"x\": {\"y\": 1}, \"z\": 2}) == 2\nassert dict_depth({\"a\": {\"b\": {\"c\": 1}, \"d\": 2}, \"e\": 3}) == 3",
+ "parent": "mbpp_301",
+ "operator": "simplify"
+}

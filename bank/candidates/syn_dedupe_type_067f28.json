@@ -1,0 +1,13 @@
+{
+ "id": "syn_dedupe_type_067f28",
+ "band": "candidate",
+ "parent": "dedupe",
+ "operator": "type",
+ "entry": "dedupe_indices",
+ "spec": "Write dedupe_indices(items) -> list. Return the zero-based indices of the first occurrence of each distinct item in items, preserving the order of first appearance. Compare items by equality rather than by hashing, so the function also works for unhashable values such as lists and dictionaries.",
+ "reference": "def dedupe_indices(items):\n    result = []\n    seen = []\n    for i, item in enumerate(items):\n        if not any(item == existing for existing in seen):\n            seen.append(item)\n            result.append(i)\n    return result\n",
+ "tests": "assert dedupe_indices([]) == []\nassert dedupe_indices(['a', 'b', 'a', 'c', 'b']) == [0, 1, 3]\nassert dedupe_indices([[1], [1], [2], [1]]) == [0, 2]\nassert dedupe_indices([{'x': 1}, {'x': 1}, {'x': 2}]) == [0, 2]\nassert dedupe_indices([0, False, 1, True, 0]) == [0, 2]\nassert dedupe_indices([None, None, [], [], None]) == [0, 2]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "067f28cff6e3008b"
+}

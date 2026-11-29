@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_83_subcase_61da1a",
+ "band": "candidate",
+ "parent": "mbpp_83",
+ "operator": "subcase",
+ "entry": "ascii_mod_value",
+ "spec": "Write a Python function `ascii_mod_value(text)` that returns the integer remainder from 0 through 25 obtained by summing the ASCII values of every character in `text` and reducing that total modulo 26. For an empty string the result should be 0.",
+ "reference": "def ascii_mod_value(text):\n    return sum(ord(ch) for ch in text) % 26\n",
+ "tests": "assert ascii_mod_value(\"\") == 0\nassert ascii_mod_value(\"A\") == 13\nassert ascii_mod_value(\"AB\") == 1\nassert ascii_mod_value(\"abc\") == 8\nassert ascii_mod_value(\"Hello\") == 6\nassert ascii_mod_value(\"Python\") == 18",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "61da1a5d7e39b063"
+}

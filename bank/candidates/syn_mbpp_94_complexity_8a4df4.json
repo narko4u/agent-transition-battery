@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_94_complexity_8a4df4",
+ "band": "candidate",
+ "parent": "mbpp_94",
+ "operator": "complexity",
+ "entry": "index_minimum",
+ "spec": "Write a function index_minimum(pairs) that returns the first element of the tuple whose second element is smallest. Assume pairs is non-empty. If several tuples share the same smallest second element, return the first element from the earliest such tuple. Implement it using exactly one left-to-right pass over pairs, without using min, sorted, max, index, or similar built-ins that compute the answer, and using only constant extra space.",
+ "reference": "def index_minimum(pairs):\n    first = True\n    best_key = None\n    best_value = None\n    for pair in pairs:\n        value, key = pair\n        if first or key < best_key:\n            best_key = key\n            best_value = value\n            first = False\n    return best_value",
+ "tests": "assert index_minimum([(10, 5), (20, 3), (30, 4)]) == 20\nassert index_minimum([(1, 2), (3, 2), (0, 1)]) == 0\nassert index_minimum([(7, 1)]) == 7\nassert index_minimum([(5, 5), (6, 4), (7, 4), (8, 6)]) == 6\nassert index_minimum([(-1, 3), (2, -5), (9, -5)]) == 2\nassert index_minimum([(100, 0), (200, 0), (300, -1)]) == 300",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "8a4df46442798b72"
+}

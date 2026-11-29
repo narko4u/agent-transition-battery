@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_63_complexity_68b365",
+ "band": "candidate",
+ "parent": "mbpp_63",
+ "operator": "complexity",
+ "entry": "max_difference",
+ "spec": "Write a function `max_difference(pairs)` that takes a list of 2-tuples of numbers and returns the maximum absolute difference between the two elements of any tuple. The solution must iterate over the input exactly once, use O(1) extra space, and avoid built-ins such as `max`, `min`, `sorted`, and `abs`; for an empty list return 0.",
+ "reference": "def max_difference(pairs):\n    best = 0\n    seen = False\n    for a, b in pairs:\n        diff = a - b\n        if diff < 0:\n            diff = -diff\n        if not seen or diff > best:\n            best = diff\n            seen = True\n    return best",
+ "tests": "assert max_difference([(3, 8)]) == 5\nassert max_difference([(10, 2), (4, 4)]) == 8\nassert max_difference([(1, 9), (20, 18), (7, 7)]) == 8\nassert max_difference([(-3, 2), (5, -5)]) == 10\nassert max_difference([(0, 0), (0, 7), (7, 0)]) == 7\nassert max_difference([]) == 0",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "68b365cec15182fa"
+}

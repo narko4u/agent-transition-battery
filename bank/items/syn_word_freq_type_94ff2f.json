@@ -1,0 +1,13 @@
+{
+ "id": "syn_word_freq_type_94ff2f",
+ "source": "candidates",
+ "entry": "word_ranks",
+ "spec": "Write word_ranks(text, n) -> dict mapping each selected word to its 1-based frequency rank. Lowercase the text and extract maximal runs of ASCII letters; ignore all other characters. Count each distinct word. Sort words by count descending, then word ascending, and assign rank 1 to the first word, rank 2 to the second, etc. Return a dict containing only the first n words and their ranks. If n <= 0, return an empty dict.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "94ff2f8f2a5c4ebb",
+ "test_digest": "b22869c0fc3307c8",
+ "tests": "assert word_ranks('Hello, hello! World.', 2) == {'hello': 1, 'world': 2}\nassert word_ranks('b a b a c', 3) == {'a': 1, 'b': 2, 'c': 3}\nassert word_ranks('a A b B c', 2) == {'a': 1, 'b': 2}\nassert word_ranks('', 5) == {}\nassert word_ranks('x y z', 0) == {}\nassert word_ranks('x y z', -3) == {}",
+ "parent": "word_freq",
+ "operator": "type"
+}

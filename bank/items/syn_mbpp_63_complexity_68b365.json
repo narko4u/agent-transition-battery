@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_63_complexity_68b365",
+ "source": "candidates",
+ "entry": "max_difference",
+ "spec": "Write a function `max_difference(pairs)` that takes a list of 2-tuples of numbers and returns the maximum absolute difference between the two elements of any tuple. The solution must iterate over the input exactly once, use O(1) extra space, and avoid built-ins such as `max`, `min`, `sorted`, and `abs`; for an empty list return 0.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "68b365cec15182fa",
+ "test_digest": "eb04b3db5cf321f0",
+ "tests": "assert max_difference([(3, 8)]) == 5\nassert max_difference([(10, 2), (4, 4)]) == 8\nassert max_difference([(1, 9), (20, 18), (7, 7)]) == 8\nassert max_difference([(-3, 2), (5, -5)]) == 10\nassert max_difference([(0, 0), (0, 7), (7, 0)]) == 7\nassert max_difference([]) == 0",
+ "parent": "mbpp_63",
+ "operator": "complexity"
+}

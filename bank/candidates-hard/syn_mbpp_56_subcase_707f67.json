@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_56_subcase_707f67",
+ "band": "candidate",
+ "parent": "mbpp_56",
+ "operator": "subcase",
+ "entry": "reverse_number",
+ "spec": "Write a Python function `reverse_number(n)` that returns the integer formed by reversing the decimal digits of a non-negative integer `n`. Leading zeros in the reversed result are dropped naturally, so `reverse_number(120)` returns `21` and `reverse_number(0)` returns `0`.",
+ "reference": "def reverse_number(n):\n    result = 0\n    while n > 0:\n        result = result * 10 + n % 10\n        n //= 10\n    return result",
+ "tests": "assert reverse_number(0) == 0\nassert reverse_number(7) == 7\nassert reverse_number(120) == 21\nassert reverse_number(1000) == 1\nassert reverse_number(12345) == 54321\nassert reverse_number(908070) == 70809",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "707f679bf097123b"
+}

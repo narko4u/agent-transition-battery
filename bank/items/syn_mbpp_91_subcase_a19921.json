@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_91_subcase_a19921",
+ "source": "candidates",
+ "entry": "find_substring_indices",
+ "spec": "Write a function `find_substring_indices(text, needle)` that returns a list of all starting indices where `needle` occurs as a contiguous substring of `text`, treating uppercase and lowercase letters as equal. Occurrences may overlap. If `needle` is empty, return an empty list.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "a19921c68831c9cb",
+ "test_digest": "bd6888aca0830d9a",
+ "tests": "assert find_substring_indices('aaaa', 'aa') == [0, 1, 2]\nassert find_substring_indices('Hello', 'LL') == [2]\nassert find_substring_indices('Abcabc', 'ABC') == [0, 3]\nassert find_substring_indices('banana', 'ana') == [1, 3]\nassert find_substring_indices('abc', '') == []\nassert find_substring_indices('abc', 'abcd') == []",
+ "parent": "mbpp_91",
+ "operator": "subcase"
+}

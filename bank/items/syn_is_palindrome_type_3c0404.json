@@ -1,0 +1,13 @@
+{
+ "id": "syn_is_palindrome_type_3c0404",
+ "source": "candidates",
+ "entry": "first_mismatch",
+ "spec": "Write first_mismatch(text) -> tuple[int, int]. Consider only the ASCII letters and digits in text, comparing them case-insensitively from the outside inward. Return the original string indices of the first pair of kept characters, at equal distance from the ends, whose lowercase forms differ, as (left_index, right_index). If every compared pair matches, or fewer than two characters are kept, return (-1, -1).",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "3c0404ce0df1dcc7",
+ "test_digest": "da9440bbc63e2969",
+ "tests": "assert first_mismatch(\"\") == (-1, -1)\nassert first_mismatch(\"A man, a plan, a canal: Panama\") == (-1, -1)\nassert first_mismatch(\"aB, cA\") == (1, 4)\nassert first_mismatch(\"abc\") == (0, 2)\nassert first_mismatch(\"x\") == (-1, -1)\nassert first_mismatch(\"12-21\") == (-1, -1)",
+ "parent": "is_palindrome",
+ "operator": "type"
+}

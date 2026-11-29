@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_90_subcase_89a6ae",
+ "band": "candidate",
+ "parent": "mbpp_90",
+ "operator": "subcase",
+ "entry": "len_log",
+ "spec": "Write a Python function `len_log(text)` that returns the length of the longest contiguous sequence of ASCII letters in `text`. Any character that is not an ASCII letter separates words, and if there are no letters the function should return 0.",
+ "reference": "def len_log(text):\n    longest = 0\n    current = 0\n    for ch in text:\n        if ('a' <= ch <= 'z') or ('A' <= ch <= 'Z'):\n            current += 1\n            if current > longest:\n                longest = current\n        else:\n            current = 0\n    return longest\n",
+ "tests": "assert len_log(\"\") == 0\nassert len_log(\"a\") == 1\nassert len_log(\"Hello world\") == 5\nassert len_log(\"Hi, there!\") == 5\nassert len_log(\"abc123defg\") == 4\nassert len_log(\"a1b22c333dddd\") == 4",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "89a6aeeb8443485c"
+}

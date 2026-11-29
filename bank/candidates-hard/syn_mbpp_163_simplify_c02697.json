@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_163_simplify_c02697",
+ "band": "candidate",
+ "parent": "mbpp_163",
+ "operator": "simplify",
+ "entry": "area_polygon",
+ "spec": "Write a function `area_polygon` that calculates the area of a regular polygon given its number of sides, its side length, and its apothem. The area is computed with the formula `area = n * side * apothem / 2`.",
+ "reference": "def area_polygon(n, side, apothem):\n    return n * side * apothem / 2\n",
+ "tests": "assert area_polygon(4, 6, 3) == 36.0\nassert area_polygon(5, 10, 4) == 100.0\nassert area_polygon(3, 8, 2) == 24.0\nassert area_polygon(8, 1, 0.5) == 2.0\nassert area_polygon(10, 2, 1) == 10.0\nassert area_polygon(6, 5, 2) == 30.0",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "c02697ca6024e9c7"
+}

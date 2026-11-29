@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_69_complexity_97a62f",
+ "source": "candidates",
+ "entry": "is_sublist",
+ "spec": "Write a function `is_sublist(main, sub)` that returns True exactly when `sub` appears as a contiguous sublist of `main`; it must use O(1) extra space and must not use slicing or built-in search helpers such as `in`, `.index`, `any`, or `all` to perform the comparison.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "97a62f3dad648e45",
+ "test_digest": "80cfa03e6359b364",
+ "tests": "assert is_sublist([], []) == True\nassert is_sublist([1, 2, 3], []) == True\nassert is_sublist([1, 2], [1, 2, 3]) == False\nassert is_sublist([1, 2, 3, 4, 5], [2, 3, 4]) == True\nassert is_sublist([1, 2, 1, 2, 3], [1, 2, 3]) == True\nassert is_sublist([1, 2, 3, 4], [2, 4]) == False",
+ "parent": "mbpp_69",
+ "operator": "complexity"
+}

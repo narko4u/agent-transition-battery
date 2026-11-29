@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_87_subcase_a66f88",
+ "band": "candidate",
+ "parent": "mbpp_87",
+ "operator": "subcase",
+ "entry": "merge_dictionaries_two",
+ "spec": "Write a function `merge_dictionaries_two(left, right)` that returns a new dictionary containing all key-value pairs from `left` and `right`. If a key occurs in both dictionaries, the value from `right` must be used. The input dictionaries must not be modified.",
+ "reference": "def merge_dictionaries_two(left, right):\n    result = dict(left)\n    result.update(right)\n    return result",
+ "tests": "assert merge_dictionaries_two({}, {}) == {}\nassert merge_dictionaries_two({'a': 1}, {}) == {'a': 1}\nassert merge_dictionaries_two({}, {'b': 2}) == {'b': 2}\nassert merge_dictionaries_two({'a': 1}, {'b': 2}) == {'a': 1, 'b': 2}\nassert merge_dictionaries_two({'a': 1}, {'a': 2}) == {'a': 2}\nassert merge_dictionaries_two({'a': 1, 'b': 2}, {'b': 3, 'c': 4}) == {'a': 1, 'b': 3, 'c': 4}",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "a66f889d41c6392c"
+}

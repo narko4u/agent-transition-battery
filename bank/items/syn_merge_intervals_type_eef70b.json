@@ -1,0 +1,13 @@
+{
+ "id": "syn_merge_intervals_type_eef70b",
+ "source": "candidates",
+ "entry": "merge_intervals_groups",
+ "spec": "Write merge_intervals_groups(intervals) -> tuple (merged, groups). Each interval is a two-item sequence [start, end] with start <= end. Merge all overlapping and touching intervals, where two intervals touch when the next start is <= the current merged end, sort the merged intervals by start, and also return a parallel list of 0-based original indices for each merged interval. Each index group must be sorted ascending. Return ([], []) for an empty input.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "eef70b6f01fdd927",
+ "test_digest": "cf2ad40765d25cce",
+ "tests": "assert merge_intervals_groups([]) == ([], [])\nassert merge_intervals_groups([[1,3],[2,6],[8,10]]) == ([[1,6],[8,10]], [[0,1],[2]])\nassert merge_intervals_groups([[1,2],[2,3]]) == ([[1,3]], [[0,1]])\nassert merge_intervals_groups([[5,7],[1,2],[3,4]]) == ([[1,2],[3,4],[5,7]], [[1],[2],[0]])\nassert merge_intervals_groups([[1,10],[2,3],[4,5]]) == ([[1,10]], [[0,1,2]])\nassert merge_intervals_groups([[1,1],[1,1],[2,2]]) == ([[1,1],[2,2]], [[0,1],[2]])",
+ "parent": "merge_intervals",
+ "operator": "type"
+}

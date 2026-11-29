@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_8_complexity_28ec28",
+ "band": "candidate",
+ "parent": "mbpp_8",
+ "operator": "complexity",
+ "entry": "square_nums_in_place",
+ "spec": "Define `square_nums_in_place(nums)` to mutate the given list of integers so that each element becomes its own square, then return the same list object. It must use exactly one forward pass over the list, constant extra space beyond the list plus a loop index and one temporary value, and must not use `**`, `pow`, `map`, comprehensions, slicing copies, or helper lists.",
+ "reference": "def square_nums_in_place(nums):\n    for i in range(len(nums)):\n        value = nums[i]\n        nums[i] = value * value\n    return nums",
+ "tests": "assert square_nums_in_place(a := [1, 2, 3]) is a and a == [1, 4, 9]\nassert square_nums_in_place(b := []) is b and b == []\nassert square_nums_in_place(c := [-3, -1, 0, 4]) == [9, 1, 0, 16]\nassert square_nums_in_place(d := [5]) is d and d == [25]\nassert square_nums_in_place(e := [10, -10]) == [100, 100]\nassert square_nums_in_place(f := [0, 0, 7]) == [0, 0, 49]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "28ec28798131f2d2"
+}

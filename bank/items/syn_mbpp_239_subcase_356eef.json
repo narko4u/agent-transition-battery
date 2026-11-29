@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_239_subcase_356eef",
+ "source": "candidates",
+ "entry": "count_growth_pairs",
+ "spec": "Write a function count_growth_pairs(m) that takes a positive integer m and returns the number of ordered pairs (a, b) of positive integers such that b is at least twice a and b is at most m.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "356eefe8a61fa2b2",
+ "test_digest": "ded245b0497ea281",
+ "tests": "assert count_growth_pairs(1) == 0\nassert count_growth_pairs(2) == 1\nassert count_growth_pairs(3) == 2\nassert count_growth_pairs(4) == 4\nassert count_growth_pairs(5) == 6\nassert count_growth_pairs(10) == 25",
+ "parent": "mbpp_239",
+ "operator": "subcase"
+}

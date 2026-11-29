@@ -1,0 +1,13 @@
+{
+ "id": "syn_slugify_type_3d24a6",
+ "band": "candidate",
+ "parent": "slugify",
+ "operator": "type",
+ "entry": "slugify_with_starts",
+ "spec": "Write slugify_with_starts(text) returning a tuple (slug, starts). Compute slug exactly as in slugify: lowercase text, replace every maximal run of characters that are not ASCII letters or digits with a single hyphen, then strip leading and trailing hyphens, returning empty string if nothing remains. Also return starts, a list of the 0-based indices in the original text where each maximal run of ASCII letters or digits begins, in left-to-right order. Runs are determined on the original text before lowercasing; empty text or text with no ASCII letters or digits returns (\"\", []).",
+ "reference": "def slugify_with_starts(text):\n    def is_alnum(c):\n        return ('a' <= c <= 'z') or ('A' <= c <= 'Z') or ('0' <= c <= '9')\n    parts = []\n    starts = []\n    i = 0\n    while i < len(text):\n        if is_alnum(text[i]):\n            starts.append(i)\n            j = i\n            while j < len(text) and is_alnum(text[j]):\n                j += 1\n            parts.append(text[i:j].lower())\n            i = j\n        else:\n            i += 1\n    return ('-'.join(parts), starts)",
+ "tests": "assert slugify_with_starts(\"Hello, World!\") == (\"hello-world\", [0, 7])\nassert slugify_with_starts(\"  --Hello__World--  \") == (\"hello-world\", [4, 11])\nassert slugify_with_starts(\"\") == (\"\", [])\nassert slugify_with_starts(\"!!!___\") == (\"\", [])\nassert slugify_with_starts(\"abc123DEF\") == (\"abc123def\", [0])\nassert slugify_with_starts(\"caf\u00e9 au lait\") == (\"caf-au-lait\", [0, 5, 8])",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "3d24a63980bd9ea8"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_87_simplify_a0721e",
+ "source": "candidates",
+ "entry": "merge_dictionaries_three",
+ "spec": "Write a function merge_dictionaries_three(d1, d2, d3) that returns a new dictionary containing all items from the three input dictionaries. The input dictionaries are guaranteed to have pairwise disjoint keys, so there are no key collisions to resolve; the function should not modify the inputs.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "a0721ecf46a9f805",
+ "test_digest": "6df219beb483511a",
+ "tests": "assert merge_dictionaries_three({}, {}, {}) == {}\nassert merge_dictionaries_three({'a': 1}, {}, {}) == {'a': 1}\nassert merge_dictionaries_three({}, {'b': 2}, {}) == {'b': 2}\nassert merge_dictionaries_three({}, {}, {'c': 3}) == {'c': 3}\nassert merge_dictionaries_three({'a': 1}, {'b': 2}, {'c': 3}) == {'a': 1, 'b': 2, 'c': 3}\nassert merge_dictionaries_three({'x': 10, 'y': 20}, {'z': 30}, {'w': 40}) == {'x': 10, 'y': 20, 'z': 30, 'w': 40}",
+ "parent": "mbpp_87",
+ "operator": "simplify"
+}

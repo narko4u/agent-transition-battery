@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_19_complexity_87874b",
+ "band": "candidate",
+ "parent": "mbpp_19",
+ "operator": "complexity",
+ "entry": "test_duplicate",
+ "spec": "Write a function `test_duplicate(nums)` that decides whether an array of length n with every integer in the inclusive range 1..n contains any repeated value. It must use a single left-to-right pass, O(1) extra space, and must not use set, dict, sorted, count, collections, or any built-in that performs duplicate detection for you; modifying `nums` in place is allowed. Return True if any value occurs at least twice, otherwise False.",
+ "reference": "def test_duplicate(nums):\n    n = len(nums)\n    for i in range(n):\n        v = nums[i]\n        if v < 0:\n            v = -v\n        j = v - 1\n        if nums[j] < 0:\n            return True\n        nums[j] = -nums[j]\n    return False",
+ "tests": "assert test_duplicate([1, 2, 3, 4]) == False\nassert test_duplicate([2, 1, 2]) == True\nassert test_duplicate([1, 1, 3]) == True\nassert test_duplicate([4, 3, 2, 1]) == False\nassert test_duplicate([5, 1, 2, 3, 5, 4]) == True\nassert test_duplicate([6, 5, 4, 3, 2, 1]) == False",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "87874bdaba32e389"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_3_complexity_e9bf3b",
+ "source": "candidates",
+ "entry": "is_not_prime",
+ "spec": "Write a function `is_not_prime(n)` for a non-negative integer n that returns True exactly when n is not prime, counting 0 and 1 as non-prime. To make the task harder, do not use `%`, `//`, `divmod`, `math`, or any built-in primality/divisibility helper; use only basic arithmetic and comparisons, and keep extra space constant.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "e9bf3b94a022f97b",
+ "test_digest": "d32fdef8ffd13573",
+ "tests": "assert is_not_prime(0) is True\nassert is_not_prime(1) is True\nassert is_not_prime(2) is False\nassert is_not_prime(4) is True\nassert is_not_prime(49) is True\nassert is_not_prime(97) is False",
+ "parent": "mbpp_3",
+ "operator": "complexity"
+}

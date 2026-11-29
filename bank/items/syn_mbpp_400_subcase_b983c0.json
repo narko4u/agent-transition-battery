@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_400_subcase_b983c0",
+ "source": "candidates",
+ "entry": "repeated_tuples",
+ "spec": "Write a function `repeated_tuples(items)` that returns a list containing each tuple that appears at least twice in `items`, exactly once, in the order of its first appearance. The input is a list of tuples and may be empty. Only repeated tuples should appear in the result; tuples that occur once are omitted.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b983c0c5441f7f09",
+ "test_digest": "2a99999f9b699ecb",
+ "tests": "assert repeated_tuples([]) == []\nassert repeated_tuples([(1, 2)]) == []\nassert repeated_tuples([(1, 2), (1, 2)]) == [(1, 2)]\nassert repeated_tuples([(1, 2), (3,), (1, 2), (3,), (4,)]) == [(1, 2), (3,)]\nassert repeated_tuples([(1, 2), (2, 1), (1, 2), (2, 1), (1, 2)]) == [(1, 2), (2, 1)]\nassert repeated_tuples([(), (), (0,), (0,), (0,)]) == [(), (0,)]",
+ "parent": "mbpp_400",
+ "operator": "subcase"
+}

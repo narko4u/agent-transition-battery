@@ -1,0 +1,13 @@
+{
+ "id": "syn_chunk_type_194ef4",
+ "band": "candidate",
+ "parent": "chunk",
+ "operator": "type",
+ "entry": "chunk_ranges",
+ "spec": "Write chunk_ranges(seq, n) -> list of (start, stop) index pairs. Each pair describes a consecutive chunk of seq of length n, using a half-open range where stop is exclusive; the final pair may be shorter. n must be a positive int, otherwise raise ValueError. chunk_ranges([], 3) is [] and chunk_ranges('abcde', 2) is [(0, 2), (2, 4), (4, 5)].",
+ "reference": "def chunk_ranges(seq, n):\n    if not isinstance(n, int) or isinstance(n, bool) or n <= 0:\n        raise ValueError(\"n must be a positive int\")\n    m = len(seq)\n    return [(i, min(i + n, m)) for i in range(0, m, n)]",
+ "tests": "assert chunk_ranges([], 3) == []\nassert chunk_ranges([10, 20, 30, 40, 50], 2) == [(0, 2), (2, 4), (4, 5)]\nassert chunk_ranges(\"abcde\", 2) == [(0, 2), (2, 4), (4, 5)]\nassert chunk_ranges([1, 2, 3], 3) == [(0, 3)]\nassert chunk_ranges([1, 2, 3], 5) == [(0, 3)]\nassert chunk_ranges(range(7), 4) == [(0, 4), (4, 7)]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "194ef40050092ed2"
+}

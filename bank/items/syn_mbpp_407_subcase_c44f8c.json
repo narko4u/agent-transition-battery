@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_407_subcase_c44f8c",
+ "source": "candidates",
+ "entry": "next_bigger_single_swap",
+ "spec": "Write a function next_bigger_single_swap(n) that takes a positive integer n and returns the smallest integer greater than n obtainable by swapping exactly one pair of different digit positions in the decimal representation of n. If no such swap exists, return -1. The resulting number must not have a leading zero.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "c44f8c3d32a91a5d",
+ "test_digest": "98a47dfc61a2cb87",
+ "tests": "assert next_bigger_single_swap(12) == 21\nassert next_bigger_single_swap(123) == 132\nassert next_bigger_single_swap(321) == -1\nassert next_bigger_single_swap(102) == 120\nassert next_bigger_single_swap(111) == -1\nassert next_bigger_single_swap(534976) == 536974",
+ "parent": "mbpp_407",
+ "operator": "subcase"
+}

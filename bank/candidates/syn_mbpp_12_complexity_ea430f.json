@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_12_complexity_ea430f",
+ "band": "candidate",
+ "parent": "mbpp_12",
+ "operator": "complexity",
+ "entry": "sort_matrix",
+ "spec": "Write a function `sort_matrix(matrix)` that sorts the rows of a matrix in ascending order by the sum of each row. The sort must be stable for rows with equal sums and must be performed in place using only constant extra space; do not use `sorted`, `sum`, or any other built-in that performs the ordering or row-summing for you. Return the same matrix object after sorting it.",
+ "reference": "def sort_matrix(matrix):\n    n = len(matrix)\n\n    def row_sum(row):\n        total = 0\n        for value in row:\n            total += value\n        return total\n\n    for i in range(1, n):\n        key = matrix[i]\n        key_sum = row_sum(key)\n        j = i - 1\n        while j >= 0 and row_sum(matrix[j]) > key_sum:\n            matrix[j + 1] = matrix[j]\n            j -= 1\n        matrix[j + 1] = key\n\n    return matrix",
+ "tests": "assert sort_matrix([[3, 1], [1, 1], [2, 2]]) == [[1, 1], [3, 1], [2, 2]]\nassert sort_matrix([[5], [1, 2], [0, 0, 0], [-1, 0]]) == [[-1, 0], [0, 0, 0], [1, 2], [5]]\nassert sort_matrix([]) == []\nassert sort_matrix([[]]) == [[]]\nassert sort_matrix([[1, -1], [2, -2], [3, -3]]) == [[1, -1], [2, -2], [3, -3]]\nassert sort_matrix([[4, 1], [2], [1, 1, 1], [3, 0]]) == [[2], [1, 1, 1], [3, 0], [4, 1]]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "ea430f824d423d6c"
+}

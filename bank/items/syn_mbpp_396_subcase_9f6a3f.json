@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_396_subcase_9f6a3f",
+ "source": "candidates",
+ "entry": "check_char_normalized",
+ "spec": "Define `check_char_normalized(s)` to return True when, after removing leading and trailing whitespace and comparing case-insensitively, the resulting text is non-empty and its first and last characters are equal; return False for an empty or whitespace-only string. A single remaining character counts as matching itself.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "9f6a3fc14e0412b4",
+ "test_digest": "651aecfc1683b668",
+ "tests": "assert check_char_normalized(\"A...a\") == True\nassert check_char_normalized(\"  A  \") == True\nassert check_char_normalized(\"abc\") == False\nassert check_char_normalized(\"  \") == False\nassert check_char_normalized(\"x\") == True\nassert check_char_normalized(\" Hello \") == False",
+ "parent": "mbpp_396",
+ "operator": "subcase"
+}

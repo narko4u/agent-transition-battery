@@ -1,0 +1,13 @@
+{
+ "id": "syn_clamp_type_08ce9f",
+ "band": "candidate",
+ "parent": "clamp",
+ "operator": "type",
+ "entry": "clamp_info",
+ "spec": "Write clamp_info(x, lo, hi) -> tuple. Return a 2-tuple (y, direction) where y is x limited to the inclusive range [lo, hi], and direction is -1 if x was below lo, 1 if x was above hi, and 0 if x was already inside the range. Raise ValueError when lo > hi.",
+ "reference": "def clamp_info(x, lo, hi):\n    if lo > hi:\n        raise ValueError('lo > hi')\n    if x < lo:\n        return (lo, -1)\n    if x > hi:\n        return (hi, 1)\n    return (x, 0)",
+ "tests": "assert clamp_info(5, 1, 10) == (5, 0)\nassert clamp_info(-3, 1, 10) == (1, -1)\nassert clamp_info(42, 1, 10) == (10, 1)\nassert clamp_info(1, 1, 10) == (1, 0)\nassert clamp_info(10, 1, 10) == (10, 0)\nassert clamp_info(7, 7, 7) == (7, 0)",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "08ce9f992cadbda0"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_417_subcase_e49268",
+ "band": "candidate",
+ "parent": "mbpp_417",
+ "operator": "subcase",
+ "entry": "count_first_elements",
+ "spec": "Write a function `count_first_elements` that takes a list of non-empty tuples and returns a dictionary mapping each tuple's first element to the number of tuples in the list that start with that element. The input list may be empty, in which case return an empty dictionary. First elements are assumed hashable; the order of dictionary keys does not matter.",
+ "reference": "def count_first_elements(tuples_list):\n    counts = {}\n    for item in tuples_list:\n        key = item[0]\n        if key in counts:\n            counts[key] += 1\n        else:\n            counts[key] = 1\n    return counts",
+ "tests": "assert count_first_elements([]) == {}\nassert count_first_elements([(1, 'a')]) == {1: 1}\nassert count_first_elements([(1, 'a'), (2, 'b'), (1, 'c')]) == {1: 2, 2: 1}\nassert count_first_elements([('x',), ('y',), ('x',), ('x',)]) == {'x': 3, 'y': 1}\nassert count_first_elements([('a', 1), ('b', 2), ('a', 3), ('c', 4), ('b', 5)]) == {'a': 2, 'b': 2, 'c': 1}\nassert count_first_elements([(0, 'zero'), ('0', 'str'), (0, 'again')]) == {0: 2, '0': 1}",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "e4926897c9949f4c"
+}

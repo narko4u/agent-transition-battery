@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_75_type_8f0113",
+ "band": "candidate",
+ "parent": "mbpp_75",
+ "operator": "type",
+ "entry": "find_tuples",
+ "spec": "Write a function find_tuples(tuples, k) that returns a tuple containing the 0-based indices of the non-empty tuples in the input list for which every element is divisible by k, preserving input order; empty tuples are ignored.",
+ "reference": "def find_tuples(tuples, k):\n    return tuple(i for i, t in enumerate(tuples) if t and all(x % k == 0 for x in t))",
+ "tests": "assert find_tuples([(2, 4), (3, 6), (8, 10)], 2) == (0, 2)\nassert find_tuples([(5, 10), (15, 20), (25, 30)], 5) == (0, 1, 2)\nassert find_tuples([(), (0, 0), (3, 9)], 3) == (1, 2)\nassert find_tuples([(1, 2), (3, 4), (5, 6)], 1) == (0, 1, 2)\nassert find_tuples([(2, 3), (4, 8), (6, 9)], 2) == (1,)\nassert find_tuples([], 7) == ()",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "8f0113b27745c41b"
+}

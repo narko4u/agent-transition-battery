@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_90_simplify_aa932d",
+ "source": "candidates",
+ "entry": "len_log",
+ "spec": "Define a function `len_log(words)` that takes a non-empty list of words (strings) and returns the length of the longest word in the list. You may assume every element is a non-empty word and the list contains at least one word.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "aa932d22d68e8cb5",
+ "test_digest": "ce072d103e54c1ef",
+ "tests": "assert len_log([\"a\", \"bb\", \"ccc\"]) == 3\nassert len_log([\"hello\", \"hi\", \"hey\"]) == 5\nassert len_log([\"one\"]) == 3\nassert len_log([\"same\", \"size\", \"four\"]) == 4\nassert len_log([\"x\", \"yy\", \"zzz\", \"wwww\"]) == 4\nassert len_log([\"Python\", \"is\", \"fun\"]) == 6",
+ "parent": "mbpp_90",
+ "operator": "simplify"
+}

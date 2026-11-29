@@ -1,0 +1,13 @@
+{
+ "id": "syn_parse_duration_type_329c52",
+ "band": "candidate",
+ "parent": "parse_duration",
+ "operator": "type",
+ "entry": "parse_duration",
+ "spec": "Write parse_duration(text) -> tuple[int, tuple[str, ...]]: parse an optional sequence of <int><unit> where unit is h, m or s, in that order, each at most once. Return a pair (total_seconds, units_present), where units_present is a tuple of the unit letters in the order they appeared. An empty string returns (0, ()). Any other form, including a bad unit, repeated unit, or out-of-order unit, raises ValueError.",
+ "reference": "def parse_duration(text):\n    if text == \"\":\n        return (0, ())\n    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n    order = [\"h\", \"m\", \"s\"]\n    i = 0\n    total = 0\n    seen = []\n    last = -1\n    n = len(text)\n    while i < n:\n        start = i\n        while i < n and text[i].isdigit():\n            i += 1\n        if i == start:\n            raise ValueError(\"missing number\")\n        num = int(text[start:i])\n        if i >= n:\n            raise ValueError(\"missing unit\")\n        unit = text[i]\n        i += 1\n        if unit not in units:\n            raise ValueError(\"bad unit\")\n        idx = order.index(unit)\n        if idx <= last:\n            raise ValueError(\"bad order or repeated unit\")\n        last = idx\n        seen.append(unit)\n        total += num * units[unit]\n    return (total, tuple(seen))",
+ "tests": "assert parse_duration(\"\") == (0, ())\nassert parse_duration(\"90s\") == (90, (\"s\",))\nassert parse_duration(\"2m\") == (120, (\"m\",))\nassert parse_duration(\"1h45s\") == (3645, (\"h\", \"s\"))\nassert parse_duration(\"1h30m45s\") == (5445, (\"h\", \"m\", \"s\"))\nassert parse_duration(\"0h0m0s\") == (0, (\"h\", \"m\", \"s\"))",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "329c52412ecaa5ab"
+}

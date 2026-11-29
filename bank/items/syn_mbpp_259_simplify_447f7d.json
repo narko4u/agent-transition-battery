@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_259_simplify_447f7d",
+ "source": "candidates",
+ "entry": "maximize_elements",
+ "spec": "Write a function maximize_elements that takes two tuples of numbers of the same length and returns a new tuple containing the larger value from each corresponding pair. The input tuples will always have equal length.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "447f7de5db303096",
+ "test_digest": "95607386732310d4",
+ "tests": "assert maximize_elements((1, 2, 3), (3, 1, 2)) == (3, 2, 3)\nassert maximize_elements((5, 5), (5, 5)) == (5, 5)\nassert maximize_elements((-1, -2), (-3, -4)) == (-1, -2)\nassert maximize_elements((0, 10), (5, 3)) == (5, 10)\nassert maximize_elements((), ()) == ()\nassert maximize_elements((2.5, 7.1), (2.4, 8.0)) == (2.5, 8.0)",
+ "parent": "mbpp_259",
+ "operator": "simplify"
+}

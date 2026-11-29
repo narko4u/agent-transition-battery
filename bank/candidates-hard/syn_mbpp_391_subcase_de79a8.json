@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_391_subcase_de79a8",
+ "band": "candidate",
+ "parent": "mbpp_391",
+ "operator": "subcase",
+ "entry": "lists_to_dict",
+ "spec": "Write a function `lists_to_dict(keys, values)` that combines two equally long lists into a dictionary. Each item from `keys` becomes a key whose corresponding value is the item at the same index in `values`. If a key appears more than once, the later value should overwrite the earlier one. Return an empty dictionary when both lists are empty, and do not modify either input list.",
+ "reference": "def lists_to_dict(keys, values):\n    return dict(zip(keys, values))\n",
+ "tests": "assert lists_to_dict([], []) == {}\nassert lists_to_dict(['a', 'b', 'c'], [1, 2, 3]) == {'a': 1, 'b': 2, 'c': 3}\nassert lists_to_dict([1, 2], ['x', 'y']) == {1: 'x', 2: 'y'}\nassert lists_to_dict(['a', 'a', 'b'], [1, 2, 3]) == {'a': 2, 'b': 3}\nassert lists_to_dict(['x'], [None]) == {'x': None}\nassert lists_to_dict([True, False], [0, 1]) == {True: 0, False: 1}",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "de79a8418b5d22f7"
+}

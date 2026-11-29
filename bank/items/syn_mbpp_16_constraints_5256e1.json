@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_16_constraints_5256e1",
+ "source": "candidates",
+ "entry": "text_lowercase_underscore",
+ "spec": "Implement `text_lowercase_underscore(s)` to return True only when `s` is a non-empty string made of one or more runs of ASCII lowercase letters `a`-`z`, with any runs separated by exactly one underscore; leading, trailing, or consecutive underscores are invalid. Return False for the empty string, `None`, any non-string value (including negative numbers), and malformed strings. Duplicate/repeated letter runs such as `cat_cat` are allowed, and the function must handle very large inputs efficiently.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "5256e1be36b4a7ee",
+ "test_digest": "653a67f84100d985",
+ "tests": "assert text_lowercase_underscore('hello_world') is True\nassert text_lowercase_underscore('hello__world') is False\nassert text_lowercase_underscore('') is False\nassert text_lowercase_underscore(None) is False\nassert text_lowercase_underscore(-7) is False\nassert text_lowercase_underscore(('a' * 50000) + '_' + ('a' * 50000)) is True",
+ "parent": "mbpp_16",
+ "operator": "constraints"
+}

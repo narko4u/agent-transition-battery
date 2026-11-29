@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_417_simplify_3dc694",
+ "band": "candidate",
+ "parent": "mbpp_417",
+ "operator": "simplify",
+ "entry": "group_tuples",
+ "spec": "Write a function group_tuples(tuples) that groups a list of tuples by their first element and returns a dictionary mapping each first element to the number of tuples that start with it. The input may be empty, and the order of keys in the returned dictionary does not matter.",
+ "reference": "def group_tuples(tuples):\n    counts = {}\n    for t in tuples:\n        key = t[0]\n        counts[key] = counts.get(key, 0) + 1\n    return counts",
+ "tests": "assert group_tuples([]) == {}\nassert group_tuples([(1, 'a')]) == {1: 1}\nassert group_tuples([(1, 'a'), (1, 'b'), (2, 'c')]) == {1: 2, 2: 1}\nassert group_tuples([('x', 1), ('y', 2), ('x', 3)]) == {'x': 2, 'y': 1}\nassert group_tuples([(5,), (5,), (5,)]) == {5: 3}\nassert group_tuples([(0, 'a'), (1, 'b'), (0, 'c'), (1, 'd'), (0, 'e')]) == {0: 3, 1: 2}",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "3dc694b7c5fe9e24"
+}

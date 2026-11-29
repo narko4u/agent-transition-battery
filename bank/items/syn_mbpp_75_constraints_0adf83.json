@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_75_constraints_0adf83",
+ "source": "candidates",
+ "entry": "find_tuples",
+ "spec": "Write `find_tuples(tuples, k)` to return a new list of the tuples from `tuples`, preserving original order and duplicates, whose every element is an integer divisible by the nonzero integer `k`; if `tuples` is None or `k` is 0 return `[]`, tuples containing any non-integer element including None are ignored, negative integers and 0 are allowed as tuple elements, and the input may be large so use a single pass.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "0adf83c7df89f01e",
+ "test_digest": "9a637c3f08587773",
+ "tests": "assert find_tuples([], 3) == []\nassert find_tuples(None, 3) == []\nassert find_tuples([(10,20),(5,5),(10,20),(3,15)], 5) == [(10,20),(5,5),(10,20)]\nassert find_tuples([(-3,6),(-1,3),(0,9),(-6,-9)], 3) == [(-3,6),(0,9),(-6,-9)]\nassert find_tuples([(2,4),(2,None),(None,6),(4,8)], 2) == [(2,4),(4,8)]\nassert find_tuples([(2*i, 4*i) for i in range(1000)], 2) == [(2*i, 4*i) for i in range(1000)]",
+ "parent": "mbpp_75",
+ "operator": "constraints"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_16_complexity_f68bf6",
+ "band": "candidate",
+ "parent": "mbpp_16",
+ "operator": "complexity",
+ "entry": "text_lowercase_underscore",
+ "spec": "Implement `text_lowercase_underscore(s)` to return True exactly when the string contains a substring made of one or more lowercase ASCII letters, then one underscore, then one or more lowercase ASCII letters. Use a single left-to-right scan and O(1) extra space; do not use regular expressions, substring-search helpers, split/find/replace, or any built-in that performs the matching for you.",
+ "reference": "def text_lowercase_underscore(s):\n    state = 0\n    for ch in s:\n        if state == 0:\n            if 'a' <= ch <= 'z':\n                state = 1\n        elif state == 1:\n            if ch == '_':\n                state = 2\n            elif not ('a' <= ch <= 'z'):\n                state = 0\n        else:\n            if 'a' <= ch <= 'z':\n                return True\n            state = 0\n    return False",
+ "tests": "assert text_lowercase_underscore(\"abc_def\") is True\nassert text_lowercase_underscore(\"a_b\") is True\nassert text_lowercase_underscore(\"a_b_c\") is True\nassert text_lowercase_underscore(\"abc\") is False\nassert text_lowercase_underscore(\"abc_\") is False\nassert text_lowercase_underscore(\"a__b\") is False",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "f68bf6ac8f9b5763"
+}

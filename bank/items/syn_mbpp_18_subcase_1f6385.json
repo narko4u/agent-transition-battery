@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_18_subcase_1f6385",
+ "source": "candidates",
+ "entry": "str_to_list",
+ "spec": "Write a function str_to_list(s, ch) that returns a list of the characters of s in their original order, omitting every occurrence of the single character ch. If s is empty, return an empty list.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "1f63851e9774a941",
+ "test_digest": "e0d69c9d443d2209",
+ "tests": "assert str_to_list(\"hello\", \"l\") == [\"h\", \"e\", \"o\"]\nassert str_to_list(\"banana\", \"a\") == [\"b\", \"n\", \"n\"]\nassert str_to_list(\"\", \"x\") == []\nassert str_to_list(\"aaaa\", \"a\") == []\nassert str_to_list(\"abc\", \"z\") == [\"a\", \"b\", \"c\"]\nassert str_to_list(\"Mississippi\", \"s\") == [\"M\", \"i\", \"i\", \"i\", \"p\", \"p\", \"i\"]",
+ "parent": "mbpp_18",
+ "operator": "subcase"
+}

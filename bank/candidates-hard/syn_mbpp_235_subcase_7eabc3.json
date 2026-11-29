@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_235_subcase_7eabc3",
+ "band": "candidate",
+ "parent": "mbpp_235",
+ "operator": "subcase",
+ "entry": "set_even_bits_up_to_msb",
+ "spec": "Write a Python function set_even_bits_up_to_msb(n) that returns n with every even-positioned bit set to 1, where bit positions are counted from 0 at the least significant bit, considering only positions up to and including the most significant set bit of n; odd-positioned bits and all higher bits remain unchanged, and for n equal to 0 return 0.",
+ "reference": "def set_even_bits_up_to_msb(n):\n    if n == 0:\n        return 0\n    width = n.bit_length()\n    mask = 0\n    for pos in range(0, width, 2):\n        mask |= 1 << pos\n    return n | mask",
+ "tests": "assert set_even_bits_up_to_msb(0) == 0\nassert set_even_bits_up_to_msb(1) == 1\nassert set_even_bits_up_to_msb(2) == 3\nassert set_even_bits_up_to_msb(6) == 7\nassert set_even_bits_up_to_msb(8) == 13\nassert set_even_bits_up_to_msb(16) == 21",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "7eabc3582207037a"
+}

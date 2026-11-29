@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_117_subcase_ab9de0",
+ "source": "candidates",
+ "entry": "convert_flat",
+ "spec": "Write a function `convert_flat` that returns a new list in which each element of the input list is replaced by `float(element)` when that conversion succeeds, and otherwise left unchanged. It should handle numbers, booleans, numeric strings with surrounding whitespace, and leave non-numeric strings, None, and other unconvertible objects unchanged.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "ab9de0025ed0cad7",
+ "test_digest": "5299704418017a01",
+ "tests": "assert convert_flat([]) == []\nassert convert_flat([\"1\", \"2.5\", \"x\", 3]) == [1.0, 2.5, \"x\", 3.0]\nassert convert_flat([\" 4 \", \"-0.5\", \"abc\"]) == [4.0, -0.5, \"abc\"]\nassert convert_flat([True, False, \"True\"]) == [1.0, 0.0, \"True\"]\nassert convert_flat([None, \"1e3\", \"1,000\", 2]) == [None, 1000.0, \"1,000\", 2.0]\nassert convert_flat([\"1.2.3\", \"--2\", \" 7 \"]) == [\"1.2.3\", \"--2\", 7.0]",
+ "parent": "mbpp_117",
+ "operator": "subcase"
+}

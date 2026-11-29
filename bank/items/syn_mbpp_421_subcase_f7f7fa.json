@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_421_subcase_f7f7fa",
+ "source": "candidates",
+ "entry": "concatenate_tuple",
+ "spec": "Define `concatenate_tuple(values, delimiter)` that returns a string formed by processing the tuple `values`: skip any `None` element, recursively process any element that is itself a tuple using the same delimiter, convert every other element to text with `str`, and finally join the processed pieces with `str(delimiter)`; an empty tuple yields the empty string, and an empty nested tuple contributes an empty piece.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "f7f7fa131182edbd",
+ "test_digest": "f27dcd3a3ad653e0",
+ "tests": "assert concatenate_tuple((), ', ') == ''\nassert concatenate_tuple(('a', 'b', 'c'), '-') == 'a-b-c'\nassert concatenate_tuple(('a', None, 'b'), '-') == 'a-b'\nassert concatenate_tuple(('a', ('b', 'c'), 'd'), '-') == 'a-b-c-d'\nassert concatenate_tuple(('x', (1, 2), None, 'y'), '|') == 'x|1|2|y'\nassert concatenate_tuple(('a', (), 'b'), '-') == 'a--b'",
+ "parent": "mbpp_421",
+ "operator": "subcase"
+}

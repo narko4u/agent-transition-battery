@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_290_simplify_b26699",
+ "band": "candidate",
+ "parent": "mbpp_290",
+ "operator": "simplify",
+ "entry": "max_length",
+ "spec": "Write a function `max_length` that takes a list of lists and returns the length of the longest sublist as an integer. If the outer list is empty, return 0.",
+ "reference": "def max_length(lists):\n    return max((len(sublist) for sublist in lists), default=0)",
+ "tests": "assert max_length([[1, 2, 3], [4, 5]]) == 3\nassert max_length([[1], [2, 3], [4, 5, 6]]) == 3\nassert max_length([[]]) == 0\nassert max_length([[1, 2], [3, 4]]) == 2\nassert max_length([]) == 0\nassert max_length([[], [1], []]) == 1",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "b26699b0a4b9ef1d"
+}

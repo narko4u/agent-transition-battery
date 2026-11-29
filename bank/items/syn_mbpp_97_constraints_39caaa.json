@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_97_constraints_39caaa",
+ "source": "candidates",
+ "entry": "frequency_lists",
+ "spec": "Define frequency_lists(nested) to return a dictionary counting each hashable element across all inner lists in nested. If nested is None, return {}; if nested is an empty list or contains only empty inner lists, return {}. Count duplicates normally, allow negative numbers and zero, and treat None inside an inner list as a countable key like any other hashable value. Do not mutate the input; handle large inputs efficiently with a single pass.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "39caaa7358a48a2c",
+ "test_digest": "79edf928c766542b",
+ "tests": "assert frequency_lists([]) == {}\nassert frequency_lists(None) == {}\nassert frequency_lists([[1, 1, 2], [2, 3, 3]]) == {1: 2, 2: 2, 3: 2}\nassert frequency_lists([[], [None, None], [-1, -1, 0]]) == {None: 2, -1: 2, 0: 1}\nassert frequency_lists([['a', 'a'], ['a']]) == {'a': 3}\nassert frequency_lists([[i % 10 for i in range(10000)]]) == {i: 1000 for i in range(10)}",
+ "parent": "mbpp_97",
+ "operator": "constraints"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_299_subcase_30e120",
+ "band": "candidate",
+ "parent": "mbpp_299",
+ "operator": "subcase",
+ "entry": "aggregate_tuples",
+ "spec": "Write a function `aggregate_tuples(rows)` that returns a list containing the sum of each tuple in `rows`, preserving the original order. Each tuple contains numbers, and an empty input list should produce an empty output list.",
+ "reference": "def aggregate_tuples(rows):\n    return [sum(row) for row in rows]\n",
+ "tests": "assert aggregate_tuples([]) == []\nassert aggregate_tuples([(1, 2), (3, 4)]) == [3, 7]\nassert aggregate_tuples([(0,)]) == [0]\nassert aggregate_tuples([(-1, 1), (5, -2, 3)]) == [0, 6]\nassert aggregate_tuples([(10, 20, 30)]) == [60]\nassert aggregate_tuples([(1,), (2,), (3,)]) == [1, 2, 3]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "30e120e2fa270fe8"
+}

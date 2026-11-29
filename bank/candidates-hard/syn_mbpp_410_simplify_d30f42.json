@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_410_simplify_d30f42",
+ "band": "candidate",
+ "parent": "mbpp_410",
+ "operator": "simplify",
+ "entry": "min_val",
+ "spec": "Write a function min_val(values) that returns the minimum value in a non-empty list of numbers. The input list is homogeneous, containing only int or float values, so no mixed-type handling is required.",
+ "reference": "def min_val(values):\n    return min(values)",
+ "tests": "assert min_val([3, 1, 2]) == 1\nassert min_val([-5, -2, -9]) == -9\nassert min_val([4]) == 4\nassert min_val([2.5, 1.2, 3.8]) == 1.2\nassert min_val([10, 3, 7, 3]) == 3\nassert min_val([-1.5, 0.0, 2.5]) == -1.5",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "d30f42195bc5424a"
+}

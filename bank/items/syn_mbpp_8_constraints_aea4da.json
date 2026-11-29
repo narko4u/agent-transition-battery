@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_8_constraints_aea4da",
+ "source": "candidates",
+ "entry": "square_nums",
+ "spec": "Define square_nums(nums) that returns a new list containing the square of each element in nums, preserving order and duplicates. If nums is None or empty, return an empty list. The function must handle negative values and large inputs without mutating the input.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "aea4da41d65f2aac",
+ "test_digest": "f1fc3b944cb222f0",
+ "tests": "assert square_nums([]) == []\nassert square_nums(None) == []\nassert square_nums([2, 2, 3]) == [4, 4, 9]\nassert square_nums([-1, -2, 3]) == [1, 4, 9]\nassert square_nums([0, -5, 5, 0]) == [0, 25, 25, 0]\nassert square_nums(list(range(1000))) == [i * i for i in range(1000)]",
+ "parent": "mbpp_8",
+ "operator": "constraints"
+}

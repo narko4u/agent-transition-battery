@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_248_simplify_c26420",
+ "band": "candidate",
+ "parent": "mbpp_248",
+ "operator": "simplify",
+ "entry": "harmonic_sum",
+ "spec": "Write a function `harmonic_sum` that takes a positive integer n and returns the harmonic sum from 1 through n, i.e. 1 + 1/2 + ... + 1/n, as a float. The function should use the given n directly rather than subtracting one.",
+ "reference": "def harmonic_sum(n):\n    return sum(1.0 / k for k in range(1, n + 1))",
+ "tests": "assert harmonic_sum(1) == 1.0\nassert harmonic_sum(2) == 1.5\nassert abs(harmonic_sum(3) - 1.8333333333333333) < 1e-12\nassert abs(harmonic_sum(4) - 2.083333333333333) < 1e-12\nassert abs(harmonic_sum(5) - 2.283333333333333) < 1e-12\nassert abs(harmonic_sum(10) - 2.9289682539682538) < 1e-12",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "c26420eb8baf6a10"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_rotate_constraints_66e3de",
+ "band": "candidate",
+ "parent": "rotate",
+ "operator": "constraints",
+ "entry": "rotate",
+ "spec": "Write rotate(items, k) -> list. If items is None or has length 0, return []. Otherwise return a new list with items rotated right by k positions; negative k rotates left, and k is taken modulo len(items), so large |k| is handled efficiently without repeated one-step rotations. Duplicate values and negative numbers are preserved in order, and the input must not be mutated.",
+ "reference": "def rotate(items, k):\n    if items is None:\n        return []\n    n = len(items)\n    if n == 0:\n        return []\n    k %= n\n    return list(items[-k:]) + list(items[:-k])\n",
+ "tests": "assert rotate([], 3) == []\nassert rotate(None, -2) == []\nassert rotate([1, 2, 3, 4, 5], 2) == [4, 5, 1, 2, 3]\nassert rotate([1, 2, 3, 4, 5], -2) == [3, 4, 5, 1, 2]\nassert rotate([7, 7, 7, -7, 7], 7) == [-7, 7, 7, 7, 7]\nassert rotate(list(range(1000)), 12345) == list(range(655, 1000)) + list(range(655))",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "66e3dea447c9659f"
+}

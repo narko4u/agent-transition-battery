@@ -1,0 +1,13 @@
+{
+ "id": "syn_is_palindrome_constraints_8a33f8",
+ "band": "candidate",
+ "parent": "is_palindrome",
+ "operator": "constraints",
+ "entry": "is_palindrome",
+ "spec": "Write is_palindrome(value) -> bool. Accepts a string, an integer, or None. If None, return True. Otherwise, convert to string (integers use their decimal representation, including a leading '-' for negatives). Ignore case and every character that is not an ASCII letter or digit. An empty filtered result is True. Must handle large inputs efficiently.",
+ "reference": "def is_palindrome(value):\n    if value is None:\n        return True\n    s = str(value)\n    filtered = []\n    for c in s:\n        if c.isascii() and c.isalnum():\n            filtered.append(c.lower())\n    i, j = 0, len(filtered) - 1\n    while i < j:\n        if filtered[i] != filtered[j]:\n            return False\n        i += 1\n        j -= 1\n    return True",
+ "tests": "assert is_palindrome(\"\") == True\nassert is_palindrome(None) == True\nassert is_palindrome(\"A bba!\") == True\nassert is_palindrome(-121) == True\nassert is_palindrome(-123) == False\nassert is_palindrome(\"a\"*100000 + \"b\" + \"a\"*100000) == True",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "8a33f8f6e698f164"
+}

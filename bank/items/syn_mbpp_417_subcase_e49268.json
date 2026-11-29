@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_417_subcase_e49268",
+ "source": "candidates",
+ "entry": "count_first_elements",
+ "spec": "Write a function `count_first_elements` that takes a list of non-empty tuples and returns a dictionary mapping each tuple's first element to the number of tuples in the list that start with that element. The input list may be empty, in which case return an empty dictionary. First elements are assumed hashable; the order of dictionary keys does not matter.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "e4926897c9949f4c",
+ "test_digest": "390227390f777fe9",
+ "tests": "assert count_first_elements([]) == {}\nassert count_first_elements([(1, 'a')]) == {1: 1}\nassert count_first_elements([(1, 'a'), (2, 'b'), (1, 'c')]) == {1: 2, 2: 1}\nassert count_first_elements([('x',), ('y',), ('x',), ('x',)]) == {'x': 3, 'y': 1}\nassert count_first_elements([('a', 1), ('b', 2), ('a', 3), ('c', 4), ('b', 5)]) == {'a': 2, 'b': 2, 'c': 1}\nassert count_first_elements([(0, 'zero'), ('0', 'str'), (0, 'again')]) == {0: 2, '0': 1}",
+ "parent": "mbpp_417",
+ "operator": "subcase"
+}

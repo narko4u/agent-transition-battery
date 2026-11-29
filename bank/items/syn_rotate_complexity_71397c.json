@@ -1,0 +1,13 @@
+{
+ "id": "syn_rotate_complexity_71397c",
+ "source": "candidates",
+ "entry": "rotate",
+ "spec": "Write rotate(items, k) -> list. Rotate the list right by k places, where a negative k rotates left and k is taken modulo the list length. The rotation must be done in place using O(1) auxiliary space, returning the same list object. Do not use slicing, reversed(), deque.rotate, list multiplication, or any other built-in to perform the rotation; use index arithmetic and swaps. An empty list returns itself unchanged.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "71397c42c4d64b57",
+ "test_digest": "325f2cf54d9530cc",
+ "tests": "assert rotate([1, 2, 3, 4, 5], 2) == [4, 5, 1, 2, 3]\nassert rotate([1, 2, 3, 4, 5], -2) == [3, 4, 5, 1, 2]\nassert rotate([1, 2, 3], 7) == [3, 1, 2]\nassert rotate([], 4) == []\nassert rotate([9], -100) == [9]\nassert rotate([1, 2, 3, 4], 0) == [1, 2, 3, 4]",
+ "parent": "rotate",
+ "operator": "complexity"
+}

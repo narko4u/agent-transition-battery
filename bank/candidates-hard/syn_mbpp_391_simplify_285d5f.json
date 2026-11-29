@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_391_simplify_285d5f",
+ "band": "candidate",
+ "parent": "mbpp_391",
+ "operator": "simplify",
+ "entry": "convert_list_dictionary",
+ "spec": "Define convert_list_dictionary(keys, values) to accept two equally long lists and return a dictionary whose keys come from keys and whose values are one-level nested dictionaries with the single key 'value' mapped to the corresponding item from values. Pair items by position; if both lists are empty, return {}. Assume the two lists have equal length.",
+ "reference": "def convert_list_dictionary(keys, values):\n    return {key: {\"value\": value} for key, value in zip(keys, values)}\n",
+ "tests": "assert convert_list_dictionary([\"a\", \"b\"], [1, 2]) == {\"a\": {\"value\": 1}, \"b\": {\"value\": 2}}\nassert convert_list_dictionary([], []) == {}\nassert convert_list_dictionary([\"x\"], [\"y\"]) == {\"x\": {\"value\": \"y\"}}\nassert convert_list_dictionary([1, 2, 3], [True, False, None]) == {1: {\"value\": True}, 2: {\"value\": False}, 3: {\"value\": None}}\nassert convert_list_dictionary([\"red\", \"blue\"], [(255, 0, 0), (0, 0, 255)]) == {\"red\": {\"value\": (255, 0, 0)}, \"blue\": {\"value\": (0, 0, 255)}}\nassert convert_list_dictionary([\"a\", \"b\", \"c\"], [10, 20, 30]) == {\"a\": {\"value\": 10}, \"b\": {\"value\": 20}, \"c\": {\"value\": 30}}",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "285d5f0e9b465457"
+}

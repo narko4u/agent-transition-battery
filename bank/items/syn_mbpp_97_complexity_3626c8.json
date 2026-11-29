@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_97_complexity_3626c8",
+ "source": "candidates",
+ "entry": "frequency_lists",
+ "spec": "Write a function `frequency_lists` that counts how often each non-list leaf value occurs in an arbitrarily nested list structure. The function must make a single traversal of the nested input, may not pre-flatten it, and must not use helper built-ins such as `collections.Counter`, `itertools.chain`, `sum`, `list.count`, or `set`. A dictionary accumulator and a small recursive helper are allowed. Return a dictionary mapping each leaf value to its count.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "3626c821e68654d4",
+ "test_digest": "fb98223bcd2df5ca",
+ "tests": "assert frequency_lists([[1, 2], [2, 3, 1]]) == {1: 2, 2: 2, 3: 1}\nassert frequency_lists([]) == {}\nassert frequency_lists([[]]) == {}\nassert frequency_lists([['a'], ['a', 'b'], ['b', 'a']]) == {'a': 3, 'b': 2}\nassert frequency_lists([[1, [2, 1]], [3, [2, [1]]]]) == {1: 3, 2: 2, 3: 1}\nassert frequency_lists([[[True]], [False, [True, False]]]) == {True: 2, False: 2}",
+ "parent": "mbpp_97",
+ "operator": "complexity"
+}

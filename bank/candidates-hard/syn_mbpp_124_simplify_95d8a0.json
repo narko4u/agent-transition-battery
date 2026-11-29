@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_124_simplify_95d8a0",
+ "band": "candidate",
+ "parent": "mbpp_124",
+ "operator": "simplify",
+ "entry": "angle_complex",
+ "spec": "Write a function `angle_complex(z)` that returns the argument in radians of a nonzero complex number `z` whose real part is positive. Since the input is guaranteed to lie in the right half-plane, the angle can be computed directly with `atan(z.imag / z.real)` without quadrant adjustment.",
+ "reference": "import math\n\ndef angle_complex(z):\n    return math.atan(z.imag / z.real)",
+ "tests": "assert abs(angle_complex(1+0j) - 0.0) < 1e-9\nassert abs(angle_complex(1+1j) - 0.7853981633974483) < 1e-9\nassert abs(angle_complex(1-1j) - (-0.7853981633974483)) < 1e-9\nassert abs(angle_complex(3+4j) - 0.9272952180016122) < 1e-9\nassert abs(angle_complex(5-12j) - (-1.176005207095135)) < 1e-9\nassert abs(angle_complex(4+3j) - 0.6435011087932844) < 1e-9",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "95d8a0864bf90f02"
+}

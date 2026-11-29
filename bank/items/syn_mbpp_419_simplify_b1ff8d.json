@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_419_simplify_b1ff8d",
+ "source": "candidates",
+ "entry": "round_and_sum",
+ "spec": "Write a function `round_and_sum` that takes a list of numbers, rounds each number, and returns the sum of the rounded numbers multiplied by the length of the list.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b1ff8d735cdc8dd7",
+ "test_digest": "d82d709cb210d3a7",
+ "tests": "assert round_and_sum([1.2, 2.7, 3.4]) == 21\nassert round_and_sum([0.4, 1.6]) == 4\nassert round_and_sum([-1.2, -2.7]) == -8\nassert round_and_sum([5.0]) == 5\nassert round_and_sum([]) == 0\nassert round_and_sum([10.1, 10.1, 10.1]) == 90",
+ "parent": "mbpp_419",
+ "operator": "simplify"
+}

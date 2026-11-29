@@ -1,0 +1,13 @@
+{
+ "id": "syn_is_palindrome_complexity_3e27a1",
+ "source": "candidates",
+ "entry": "is_palindrome",
+ "spec": "Implement is_palindrome(text) -> bool that returns True when the sequence of ASCII letters and digits in text, compared case-insensitively, reads the same forwards and backwards; ignore every character that is not an ASCII letter or digit and treat an empty relevant sequence as True. The intended solution must use a single inward two-index scan with O(1) extra space, must not build a filtered or normalized copy, and must avoid slicing, reversed(), join(), filter(), or whole-string case conversion.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "3e27a1efd3d14dc5",
+ "test_digest": "88b6b91ec41531cc",
+ "tests": "assert is_palindrome('') is True\nassert is_palindrome('A man, a plan, a canal: Panama') is True\nassert is_palindrome('race a car') is False\nassert is_palindrome(\"No 'x' in Nixon\") is True\nassert is_palindrome('12,21') is True\nassert is_palindrome('abc\u00e9 cba') is True",
+ "parent": "is_palindrome",
+ "operator": "complexity"
+}

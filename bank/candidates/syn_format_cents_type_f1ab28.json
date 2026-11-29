@@ -1,0 +1,13 @@
+{
+ "id": "syn_format_cents_type_f1ab28",
+ "band": "candidate",
+ "parent": "format_cents",
+ "operator": "type",
+ "entry": "format_cents_info",
+ "spec": "Define format_cents_info(c) -> tuple[str, int, int]. Given an integer number of cents c, return a tuple (formatted, group_count, first_group_size). formatted is the same string format_cents would produce: dollars with two decimals and commas in the whole-dollar part; zero is '$0.00'; a negative value puts the minus before the dollar sign. group_count is the number of comma-separated digit groups in the whole-dollar portion of formatted (the part after any sign and '$' and before the decimal point), and first_group_size is the number of digits in its leftmost group. For example, c=1234567 returns ('$12,345.67', 2, 2), c=0 returns ('$0.00', 1, 1), and c=-123456789 returns ('-$1,234,567.89', 3, 1).",
+ "reference": "def format_cents_info(c):\n    sign = '-' if c < 0 else ''\n    a = abs(c)\n    dollars = a // 100\n    cents = a % 100\n    whole = str(dollars)\n    groups = []\n    while whole:\n        groups.append(whole[-3:])\n        whole = whole[:-3]\n    groups.reverse()\n    comma_whole = ','.join(groups)\n    formatted = sign + '$' + comma_whole + '.' + str(cents).zfill(2)\n    return (formatted, len(groups), len(groups[0]))",
+ "tests": "assert format_cents_info(0) == ('$0.00', 1, 1)\nassert format_cents_info(5) == ('$0.05', 1, 1)\nassert format_cents_info(123) == ('$1.23', 1, 1)\nassert format_cents_info(123456) == ('$1,234.56', 2, 1)\nassert format_cents_info(1234567) == ('$12,345.67', 2, 2)\nassert format_cents_info(-123456789) == ('-$1,234,567.89', 3, 1)",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "f1ab28567243a538"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_word_freq_constraints_cf6183",
+ "source": "candidates",
+ "entry": "word_freq",
+ "spec": "Write word_freq(text, n) -> list of (word, count) pairs. Lowercase the text and split it on every maximal run of characters that are not ASCII letters; ignore empty strings. If text is None or n is None, return []. If n <= 0, return []. Count duplicate words, then sort by count descending and word ascending, and return at most n pairs. The function must also handle empty input and large input efficiently.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "cf618360bb954ac5",
+ "test_digest": "8e51a5eefda8180f",
+ "tests": "assert word_freq(\"\", 5) == []\nassert word_freq(None, 5) == [] and word_freq(\"Hello\", None) == []\nassert word_freq(\"b a b a c c\", 3) == [('a', 2), ('b', 2), ('c', 2)]\nassert word_freq(\"a b\", -1) == [] and word_freq(\"a b\", 0) == []\nassert word_freq(\"Hello, hello! WORLD world 123\", 5) == [('hello', 2), ('world', 2)]\nassert word_freq(\"ab \" * 10000 + \"c\", 2) == [('ab', 10000), ('c', 1)]",
+ "parent": "word_freq",
+ "operator": "constraints"
+}

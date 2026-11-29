@@ -1,0 +1,13 @@
+{
+ "id": "syn_rle_decode_type_b3f6bf",
+ "band": "candidate",
+ "parent": "rle_decode",
+ "operator": "type",
+ "entry": "rle_decode_runs",
+ "spec": "Write rle_decode_runs(s) -> list[tuple[str, int, int]]. Parse a run-length encoded string where each run is a letter followed by a positive decimal count. Return one tuple (letter, start_index, run_length) per encoded run, in order, where start_index is the 0-based starting position of that run in the fully decoded string and run_length is the count. The empty string returns []. A malformed input, including a missing count or a count of zero, raises ValueError.",
+ "reference": "def rle_decode_runs(s):\n    runs = []\n    pos = 0\n    i = 0\n    n = len(s)\n    while i < n:\n        ch = s[i]\n        if not ch.isalpha():\n            raise ValueError('expected letter')\n        j = i + 1\n        while j < n and s[j].isdigit():\n            j += 1\n        if j == i + 1:\n            raise ValueError('missing count')\n        count = int(s[i + 1:j])\n        if count <= 0:\n            raise ValueError('non-positive count')\n        runs.append((ch, pos, count))\n        pos += count\n        i = j\n    return runs\n",
+ "tests": "assert rle_decode_runs('') == []\nassert rle_decode_runs('a3b2') == [('a', 0, 3), ('b', 3, 2)]\nassert rle_decode_runs('Q1') == [('Q', 0, 1)]\nassert rle_decode_runs('a2a3') == [('a', 0, 2), ('a', 2, 3)]\nassert rle_decode_runs('x12y1') == [('x', 0, 12), ('y', 12, 1)]\nassert rle_decode_runs('m1n2o10') == [('m', 0, 1), ('n', 1, 2), ('o', 3, 10)]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "b3f6bf7b12f220d8"
+}

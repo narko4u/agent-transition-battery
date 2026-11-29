@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_69_complexity_97a62f",
+ "band": "candidate",
+ "parent": "mbpp_69",
+ "operator": "complexity",
+ "entry": "is_sublist",
+ "spec": "Write a function `is_sublist(main, sub)` that returns True exactly when `sub` appears as a contiguous sublist of `main`; it must use O(1) extra space and must not use slicing or built-in search helpers such as `in`, `.index`, `any`, or `all` to perform the comparison.",
+ "reference": "def is_sublist(main, sub):\n    n = len(main)\n    m = len(sub)\n    if m == 0:\n        return True\n    if m > n:\n        return False\n    i = 0\n    while i <= n - m:\n        j = 0\n        while j < m and main[i + j] == sub[j]:\n            j += 1\n        if j == m:\n            return True\n        i += 1\n    return False",
+ "tests": "assert is_sublist([], []) == True\nassert is_sublist([1, 2, 3], []) == True\nassert is_sublist([1, 2], [1, 2, 3]) == False\nassert is_sublist([1, 2, 3, 4, 5], [2, 3, 4]) == True\nassert is_sublist([1, 2, 1, 2, 3], [1, 2, 3]) == True\nassert is_sublist([1, 2, 3, 4], [2, 4]) == False",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "97a62f3dad648e45"
+}

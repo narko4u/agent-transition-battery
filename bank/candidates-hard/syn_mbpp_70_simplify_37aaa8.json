@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_70_simplify_37aaa8",
+ "band": "candidate",
+ "parent": "mbpp_70",
+ "operator": "simplify",
+ "entry": "find_equal_tuple",
+ "spec": "Write a function find_equal_tuple(a, b) that takes exactly two tuples and returns True if they have the same length, otherwise False.",
+ "reference": "def find_equal_tuple(a, b):\n    return len(a) == len(b)\n",
+ "tests": "assert find_equal_tuple((), ()) is True\nassert find_equal_tuple((1,), (2,)) is True\nassert find_equal_tuple((1,), ()) is False\nassert find_equal_tuple((1, 2), (3, 4)) is True\nassert find_equal_tuple((1, 2), (3,)) is False\nassert find_equal_tuple((1, 2, 3), (4, 5, 6)) is True",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "37aaa8ece71ee5da"
+}

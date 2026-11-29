@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_265_subcase_601627",
+ "source": "candidates",
+ "entry": "split_pairs",
+ "spec": "Write a function `split_pairs` that takes a list and returns a new list containing consecutive two-element sublists. If the input has an odd number of elements, the final sublist contains the single remaining element. The input list must not be modified.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "601627278d317d4a",
+ "test_digest": "d380deacd9c0a556",
+ "tests": "assert split_pairs([]) == []\nassert split_pairs([1]) == [[1]]\nassert split_pairs([1, 2]) == [[1, 2]]\nassert split_pairs([1, 2, 3]) == [[1, 2], [3]]\nassert split_pairs(['a', 'b', 'c', 'd']) == [['a', 'b'], ['c', 'd']]\nassert split_pairs([None, False, 0]) == [[None, False], [0]]",
+ "parent": "mbpp_265",
+ "operator": "subcase"
+}

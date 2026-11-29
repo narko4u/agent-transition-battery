@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_421_subcase_f7f7fa",
+ "band": "candidate",
+ "parent": "mbpp_421",
+ "operator": "subcase",
+ "entry": "concatenate_tuple",
+ "spec": "Define `concatenate_tuple(values, delimiter)` that returns a string formed by processing the tuple `values`: skip any `None` element, recursively process any element that is itself a tuple using the same delimiter, convert every other element to text with `str`, and finally join the processed pieces with `str(delimiter)`; an empty tuple yields the empty string, and an empty nested tuple contributes an empty piece.",
+ "reference": "def concatenate_tuple(values, delimiter):\n    parts = []\n    for item in values:\n        if item is None:\n            continue\n        if isinstance(item, tuple):\n            parts.append(concatenate_tuple(item, delimiter))\n        else:\n            parts.append(str(item))\n    return str(delimiter).join(parts)",
+ "tests": "assert concatenate_tuple((), ', ') == ''\nassert concatenate_tuple(('a', 'b', 'c'), '-') == 'a-b-c'\nassert concatenate_tuple(('a', None, 'b'), '-') == 'a-b'\nassert concatenate_tuple(('a', ('b', 'c'), 'd'), '-') == 'a-b-c-d'\nassert concatenate_tuple(('x', (1, 2), None, 'y'), '|') == 'x|1|2|y'\nassert concatenate_tuple(('a', (), 'b'), '-') == 'a--b'",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "f7f7fa131182edbd"
+}

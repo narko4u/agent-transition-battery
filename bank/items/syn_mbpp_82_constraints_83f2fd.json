@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_82_constraints_83f2fd",
+ "source": "candidates",
+ "entry": "volume_sphere",
+ "spec": "Define `volume_sphere(radii)` to return the total volume of spheres whose radii are supplied as either a single number or an iterable of numbers. If `radii` is `None` or an empty iterable, return `0.0`; for a single number return that sphere's volume; otherwise sum the volumes for every item, counting duplicate radii once per occurrence and using the absolute value of negative radii. Use `math.pi` and the formula V = 4/3 * pi * r**3.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "83f2fd61ca75b185",
+ "test_digest": "27cfe89107b6d7ae",
+ "tests": "assert volume_sphere(None) == 0.0\nassert volume_sphere([]) == 0.0\nassert abs(volume_sphere(3) - 36 * 3.141592653589793) < 1e-9\nassert abs(volume_sphere([1, 1]) - (8.0 / 3.0) * 3.141592653589793) < 1e-9\nassert abs(volume_sphere([-2]) - (32.0 / 3.0) * 3.141592653589793) < 1e-9\nassert abs(volume_sphere(1000) - (4.0 / 3.0) * 3.141592653589793 * 1000000000) < 1e-3",
+ "parent": "mbpp_82",
+ "operator": "constraints"
+}

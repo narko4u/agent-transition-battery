@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_305_simplify_70dc01",
+ "band": "candidate",
+ "parent": "mbpp_305",
+ "operator": "simplify",
+ "entry": "start_withp",
+ "spec": "Write a function `start_withp(words)` that returns a list of all words from the input list that begin with the lowercase letter 'p', preserving their original order.",
+ "reference": "def start_withp(words):\n    return [word for word in words if word.startswith('p')]",
+ "tests": "assert start_withp(['apple', 'pear', 'plum', 'banana']) == ['pear', 'plum']\nassert start_withp([]) == []\nassert start_withp(['dog', 'cat']) == []\nassert start_withp(['p']) == ['p']\nassert start_withp(['paw', 'pig', 'pot', 'ant']) == ['paw', 'pig', 'pot']\nassert start_withp(['P', 'p', 'pea']) == ['p', 'pea']",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "70dc01b60bc98849"
+}

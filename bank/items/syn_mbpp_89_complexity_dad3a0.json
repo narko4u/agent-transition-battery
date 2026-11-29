@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_89_complexity_dad3a0",
+ "source": "candidates",
+ "entry": "closest_num",
+ "spec": "Define closest_num(nums, n): return the greatest value in nums that is strictly less than n, or None if no such value exists. The implementation must scan nums in one pass, must not call built-ins such as max, min, sorted, filter, or any helper that performs the selection, and must use O(1) extra space.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "dad3a00b84eaf168",
+ "test_digest": "7573181fe1b7ad83",
+ "tests": "assert closest_num([1, 5, 9], 7) == 5\nassert closest_num([10, 20, 30], 5) is None\nassert closest_num([-5, -2, 0, 3], 1) == 0\nassert closest_num([4, 4, 8], 4) is None\nassert closest_num([2, 7, 7, 10], 8) == 7\nassert closest_num([], 5) is None",
+ "parent": "mbpp_89",
+ "operator": "complexity"
+}

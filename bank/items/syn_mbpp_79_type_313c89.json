@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_79_type_313c89",
+ "source": "candidates",
+ "entry": "word_len",
+ "spec": "Define a function `word_len(word)` that checks whether the word has odd length. If the length is odd, return the zero-based index of the middle character; if the length is even, including the empty string, return -1.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "313c89d2885f78c2",
+ "test_digest": "60ab0e09b854b0fe",
+ "tests": "assert word_len(\"a\") == 0\nassert word_len(\"abc\") == 1\nassert word_len(\"abcde\") == 2\nassert word_len(\"\") == -1\nassert word_len(\"ab\") == -1\nassert word_len(\"abcdef\") == -1",
+ "parent": "mbpp_79",
+ "operator": "type"
+}

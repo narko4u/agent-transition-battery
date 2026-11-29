@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_12_constraints_e9a67b",
+ "band": "candidate",
+ "parent": "mbpp_12",
+ "operator": "constraints",
+ "entry": "sort_matrix",
+ "spec": "Write `sort_matrix(matrix)` to return a new list containing the rows of `matrix` sorted in ascending order by the sum of each row. Treat `matrix is None` and empty input as returning `[]`. The sort must be stable, so rows with equal sums keep their original relative order, including duplicate rows. Handle negative numbers, duplicate values, and large inputs without special cases.",
+ "reference": "def sort_matrix(matrix):\n    if matrix is None:\n        return []\n    return sorted(matrix, key=sum)\n",
+ "tests": "assert sort_matrix(None) == []\nassert sort_matrix([]) == []\nassert sort_matrix([[2, 2], [1, 0], [2, 2]]) == [[1, 0], [2, 2], [2, 2]]\nassert sort_matrix([[3, -5], [-1, -1], [0, 0]]) == [[3, -5], [-1, -1], [0, 0]]\nassert sort_matrix([[5], [-10], [0], [10]]) == [[-10], [0], [5], [10]]\nassert sort_matrix([[i, -i] for i in range(1000)]) == [[i, -i] for i in range(1000)]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "e9a67b92a85cbedc"
+}

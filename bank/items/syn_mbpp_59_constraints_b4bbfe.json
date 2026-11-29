@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_59_constraints_b4bbfe",
+ "source": "candidates",
+ "entry": "is_octagonal",
+ "spec": "Implement `is_octagonal(values)`, which takes either `None` or an iterable of candidate indices and returns a list of the corresponding octagonal numbers using the one-based formula `n * (3 * n - 2)`. For `None` or an empty iterable, return `[]`; skip `None` and non-positive indices; preserve input order and preserve duplicate valid indices as duplicate results; large integers must work exactly.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b4bbfe3d28493189",
+ "test_digest": "3b9a1f316cfb933c",
+ "tests": "assert is_octagonal([]) == []\nassert is_octagonal(None) == []\nassert is_octagonal([1, 2, 3]) == [1, 8, 21]\nassert is_octagonal([3, 3, 1]) == [21, 21, 1]\nassert is_octagonal([-2, 0, None, 4]) == [40]\nassert is_octagonal([10**6]) == [2999998000000]",
+ "parent": "mbpp_59",
+ "operator": "constraints"
+}

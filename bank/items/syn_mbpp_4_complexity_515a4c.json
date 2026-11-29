@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_4_complexity_515a4c",
+ "source": "candidates",
+ "entry": "heap_queue_largest",
+ "spec": "Write `heap_queue_largest(numbers, n)` to return the `n` largest integers from `numbers` in descending order, preserving duplicates. Make a single left-to-right pass over `numbers` and do not use sorting, `heapq`, `min`, `max`, or other library helpers that perform the selection for you; instead maintain an explicit min-heap of at most `n` values by hand. If `n <= 0`, return `[]`; assume `0 <= n <= len(numbers)`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "515a4cd1097ea98b",
+ "test_digest": "15e1f277e8a9d22e",
+ "tests": "assert heap_queue_largest([1, 2, 3, 4, 5], 3) == [5, 4, 3]\nassert heap_queue_largest([5, 1, 5, 2, 5, 3], 3) == [5, 5, 5]\nassert heap_queue_largest([-4, -1, -7, -3], 2) == [-1, -3]\nassert heap_queue_largest([42], 1) == [42]\nassert heap_queue_largest([9, 8, 7], 0) == []\nassert heap_queue_largest([3, 1, 4, 1, 5, 9, 2, 6], 4) == [9, 6, 5, 4]",
+ "parent": "mbpp_4",
+ "operator": "complexity"
+}

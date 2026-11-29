@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_66_complexity_f0d3cb",
+ "band": "candidate",
+ "parent": "mbpp_66",
+ "operator": "complexity",
+ "entry": "pos_count",
+ "spec": "Implement pos_count(numbers) to return how many elements in the list are strictly greater than zero. Use exactly one traversal of numbers and O(1) additional storage; do not use built-ins such as sum, filter, map, count, any, or all, and do not use list or generator comprehensions, since those perform the counting/filtering or require extra space.",
+ "reference": "def pos_count(numbers):\n    count = 0\n    for value in numbers:\n        if value > 0:\n            count += 1\n    return count\n",
+ "tests": "assert pos_count([]) == 0\nassert pos_count([0, -1, -2]) == 0\nassert pos_count([1, 2, 3]) == 3\nassert pos_count([-1, 0, 1, 2, -3]) == 2\nassert pos_count([0.5, -0.5, 1.0]) == 2\nassert pos_count([10, -10, 0, 0.1, -0.1]) == 2",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "f0d3cbb64d220266"
+}

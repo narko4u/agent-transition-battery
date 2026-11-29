@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_65_complexity_848cba",
+ "source": "candidates",
+ "entry": "recursive_list_sum",
+ "spec": "Define recursive_list_sum(lst), which returns the sum of all integers in an arbitrarily nested list whose leaves are integers. To block the obvious route, do not use recursion, sum(), any flattening helper, or an explicit stack/queue; flatten the input list in place using one index-based pass that may mutate lst, accumulating the total as you go, and remove empty sublists when encountered.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "848cbab915f63411",
+ "test_digest": "50094e595747c0bf",
+ "tests": "assert recursive_list_sum([1, 2, 3]) == 6\nassert recursive_list_sum([1, [2, [3, 4]], 5]) == 15\nassert recursive_list_sum([]) == 0\nassert recursive_list_sum([[], [[]], [1], [2, []]]) == 3\nassert recursive_list_sum([[[[7]]], 8, [9, [10]]]) == 34\nassert recursive_list_sum([-1, [2, [-3, 4]], 5]) == 7",
+ "parent": "mbpp_65",
+ "operator": "complexity"
+}

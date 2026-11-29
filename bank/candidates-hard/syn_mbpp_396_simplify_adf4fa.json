@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_396_simplify_adf4fa",
+ "band": "candidate",
+ "parent": "mbpp_396",
+ "operator": "simplify",
+ "entry": "check_char",
+ "spec": "Write a function `check_char` that takes a non-empty string and returns True if its first character is the same as its last character, otherwise False. You may assume the input string is never empty.",
+ "reference": "def check_char(s):\n    return s[0] == s[-1]\n",
+ "tests": "assert check_char(\"a\") == True\nassert check_char(\"aba\") == True\nassert check_char(\"abca\") == True\nassert check_char(\"abc\") == False\nassert check_char(\"HelloH\") == True\nassert check_char(\"hello\") == False",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "adf4fa7e54c31bb8"
+}

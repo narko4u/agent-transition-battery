@@ -1,0 +1,13 @@
+{
+ "id": "syn_parse_query_constraints_f91752",
+ "band": "candidate",
+ "parent": "parse_query",
+ "operator": "constraints",
+ "entry": "parse_query",
+ "spec": "Write parse_query(qs) -> dict. If qs is None or the empty string, return {}. Otherwise split on \"&\"; skip empty segments; for each remaining segment split on the first \"=\", using \"\" when no \"=\" is present; replace every \"+\" with a space in both key and value; assign into a dict so a repeated key keeps the last value. Values such as \"-5\" stay as strings, and the function should handle a large number of segments efficiently.",
+ "reference": "def parse_query(qs):\n    if qs is None or qs == \"\":\n        return {}\n    result = {}\n    for part in qs.split(\"&\"):\n        if part == \"\":\n            continue\n        if \"=\" in part:\n            key, value = part.split(\"=\", 1)\n        else:\n            key, value = part, \"\"\n        result[key.replace(\"+\", \" \")] = value.replace(\"+\", \" \")\n    return result",
+ "tests": "assert parse_query(\"\") == {}\nassert parse_query(None) == {}\nassert parse_query(\"a=1&a=2&a=3\") == {\"a\": \"3\"}\nassert parse_query(\"n=-5&m=-10\") == {\"n\": \"-5\", \"m\": \"-10\"}\nassert parse_query(\"q=hello+world&q=again+now\") == {\"q\": \"again now\"}\nassert parse_query(\"&\".join(\"k%d=v%d\" % (i, i) for i in range(1000)))[\"k999\"] == \"v999\"",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "f91752c2776dfb7a"
+}

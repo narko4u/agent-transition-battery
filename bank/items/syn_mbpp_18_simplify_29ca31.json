@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_18_simplify_29ca31",
+ "source": "candidates",
+ "entry": "str_to_list",
+ "spec": "Write a function str_to_list(s, ch) that returns a new string equal to s with every occurrence of the single character ch removed. It should work for any characters and return s unchanged if ch does not appear.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "29ca31bc06085324",
+ "test_digest": "8a5752b9bbb4f46e",
+ "tests": "assert str_to_list(\"hello\", \"l\") == \"heo\"\nassert str_to_list(\"banana\", \"a\") == \"bnn\"\nassert str_to_list(\"abc\", \"z\") == \"abc\"\nassert str_to_list(\"\", \"a\") == \"\"\nassert str_to_list(\"aaaa\", \"a\") == \"\"\nassert str_to_list(\"Mississippi\", \"s\") == \"Miiippi\"",
+ "parent": "mbpp_18",
+ "operator": "simplify"
+}

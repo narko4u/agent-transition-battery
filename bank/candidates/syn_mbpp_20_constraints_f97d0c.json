@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_20_constraints_f97d0c",
+ "band": "candidate",
+ "parent": "mbpp_20",
+ "operator": "constraints",
+ "entry": "is_woodall",
+ "spec": "Define `is_woodall(value)` to check Woodall numbers of the form k*2^k - 1 for an integer k >= 1, with explicit hard cases: None and empty iterables return False; a single negative or non-integer value returns False; an iterable input returns True only when it is non-empty, contains no duplicate values, and every element is a Woodall number; large integers are handled by increasing k until k*2^k - 1 meets or exceeds the value.",
+ "reference": "def is_woodall(value):\n    def is_single(n):\n        if isinstance(n, bool) or not isinstance(n, int) or n < 1:\n            return False\n        k = 1\n        while True:\n            w = k * (2 ** k) - 1\n            if w == n:\n                return True\n            if w > n:\n                return False\n            k += 1\n\n    if value is None:\n        return False\n    if isinstance(value, (list, tuple, set, frozenset)):\n        if len(value) == 0:\n            return False\n        seen = []\n        for item in value:\n            if item in seen:\n                return False\n            seen.append(item)\n        return all(is_single(item) for item in value)\n    return is_single(value)",
+ "tests": "assert is_woodall(None) is False\nassert is_woodall([]) is False\nassert is_woodall([1, 1]) is False\nassert is_woodall(-1) is False\nassert is_woodall(20 * 2**20 - 1) is True\nassert is_woodall(2) is False",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "f97d0cb17ed395f2"
+}

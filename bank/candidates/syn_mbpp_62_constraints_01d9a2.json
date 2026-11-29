@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_62_constraints_01d9a2",
+ "band": "candidate",
+ "parent": "mbpp_62",
+ "operator": "constraints",
+ "entry": "smallest_num",
+ "spec": "Write a Python function `smallest_num(nums)` that returns the smallest number in the list `nums`. It must return `None` when `nums` is `None` or an empty list. It should handle duplicate values, negative numbers, and large inputs correctly, and it must not modify the input list.",
+ "reference": "def smallest_num(nums):\n    if nums is None:\n        return None\n    it = iter(nums)\n    try:\n        smallest = next(it)\n    except StopIteration:\n        return None\n    for value in it:\n        if value < smallest:\n            smallest = value\n    return smallest\n",
+ "tests": "assert smallest_num([3, 1, 2]) == 1\nassert smallest_num(None) is None\nassert smallest_num([]) is None\nassert smallest_num([5, -2, -2, 0]) == -2\nassert smallest_num([4, 4, 4]) == 4\nassert smallest_num(list(range(1000, 0, -1))) == 1",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "01d9a23a5e6ff35e"
+}

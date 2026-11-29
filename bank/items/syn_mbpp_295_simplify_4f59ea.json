@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_295_simplify_4f59ea",
+ "source": "candidates",
+ "entry": "sum_div",
+ "spec": "Write a function sum_div(n) that returns the sum of all positive divisors of n that are strictly less than n, also called the proper divisors. Assume n is a positive integer. For example, the proper divisors of 6 are 1, 2, and 3, so sum_div(6) returns 6.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "4f59ea16e4fdb8d4",
+ "test_digest": "418987ff44373768",
+ "tests": "assert sum_div(1) == 0\nassert sum_div(2) == 1\nassert sum_div(6) == 6\nassert sum_div(8) == 7\nassert sum_div(12) == 16\nassert sum_div(28) == 28",
+ "parent": "mbpp_295",
+ "operator": "simplify"
+}

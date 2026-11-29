@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_59_complexity_473047",
+ "source": "candidates",
+ "entry": "is_octagonal",
+ "spec": "Implement `is_octagonal(n)` to return the nth octagonal number for a positive integer n. To make the task harder, you must not use the closed form n*(3*n-2) or any equivalent direct polynomial evaluation. Instead, compute the result in a single forward pass using the recurrence O_1 = 1 and O_k = O_{k-1} + (6k - 5), keeping constant extra space and avoiding built-in helpers such as sum, map, or math functions to do the work.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "473047b38dbf770c",
+ "test_digest": "4bacf6190f93b147",
+ "tests": "assert is_octagonal(1) == 1\nassert is_octagonal(2) == 8\nassert is_octagonal(3) == 21\nassert is_octagonal(4) == 40\nassert is_octagonal(5) == 65\nassert is_octagonal(10) == 280",
+ "parent": "mbpp_59",
+ "operator": "complexity"
+}

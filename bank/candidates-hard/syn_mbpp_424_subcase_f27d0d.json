@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_424_subcase_f27d0d",
+ "band": "candidate",
+ "parent": "mbpp_424",
+ "operator": "subcase",
+ "entry": "extract_rear_from_string",
+ "spec": "Write a function `extract_rear_from_string(text)` that returns the final character of a single string. If the string is empty, return an empty string. The returned character should be preserved exactly, including spaces or punctuation.",
+ "reference": "def extract_rear_from_string(text):\n    return text[-1] if text else \"\"",
+ "tests": "assert extract_rear_from_string(\"abc\") == \"c\"\nassert extract_rear_from_string(\"a\") == \"a\"\nassert extract_rear_from_string(\"\") == \"\"\nassert extract_rear_from_string(\"hello world\") == \"d\"\nassert extract_rear_from_string(\"trailing \") == \" \"\nassert extract_rear_from_string(\"caf\u00e9\") == \"\u00e9\"",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "f27d0d2ab448804d"
+}

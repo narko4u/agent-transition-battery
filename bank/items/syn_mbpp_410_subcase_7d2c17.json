@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_410_subcase_7d2c17",
+ "source": "candidates",
+ "entry": "min_numeric",
+ "spec": "Write a function `min_numeric(values)` that returns the smallest numeric value in a heterogeneous list. Numeric values are ints and floats, but bool values are not considered numeric even though bool is a subclass of int; ignore all non-numeric values. If the list contains no numeric values, return None.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "7d2c1746fdffec31",
+ "test_digest": "69e150926289a070",
+ "tests": "assert min_numeric([3, 'a', 1.5, None]) == 1.5\nassert min_numeric([]) is None\nassert min_numeric(['x', None, True, False]) is None\nassert min_numeric([True, 2, -1.5]) == -1.5\nassert min_numeric([5, 2.0, -3, 4]) == -3\nassert min_numeric([10, 9.5, 9, 9.0]) == 9",
+ "parent": "mbpp_410",
+ "operator": "subcase"
+}

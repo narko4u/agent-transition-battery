@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_17_complexity_b7083f",
+ "band": "candidate",
+ "parent": "mbpp_17",
+ "operator": "complexity",
+ "entry": "scale_sides_to_perimeters",
+ "spec": "Define `scale_sides_to_perimeters(sides)` that takes a list of side lengths and replaces each element in place with the perimeter of the square with that side length, treating negative lengths as their absolute value. Return the same list object. The implementation must make a single pass over the list, use constant extra space, and avoid direct shortcuts: do not use `*`, `**`, `abs`, list comprehensions, `map`, `sum`, or other built-ins to compute the perimeters; use simple comparisons, sign handling, and a fixed number of additions per element.",
+ "reference": "def scale_sides_to_perimeters(sides):\n    i = 0\n    n = len(sides)\n    while i < n:\n        side = sides[i]\n        if side < 0:\n            side = -side\n        sides[i] = side + side + side + side\n        i += 1\n    return sides",
+ "tests": "assert scale_sides_to_perimeters([1, 2, 3]) == [4, 8, 12]\nassert scale_sides_to_perimeters([]) == []\nassert scale_sides_to_perimeters([0]) == [0]\nassert scale_sides_to_perimeters([-2, 2.5, -0.5]) == [8, 10.0, 2.0]\nassert scale_sides_to_perimeters([10, -10]) == [40, 40]\nassert (lambda a: scale_sides_to_perimeters(a) is a and a == [4, 12, 0])([1, -3, 0])",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "b7083f9ff0ee9489"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_19_constraints_903c55",
+ "source": "candidates",
+ "entry": "test_duplicate",
+ "spec": "Write a function `test_duplicate(arr)` that takes a list of integers or None and returns True if any integer value appears more than once in the list, otherwise False. Treat None and the empty list as False, support negative integers, and handle large inputs efficiently (for example, thousands of elements) without relying on recursion or quadratic scanning.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "903c55824660d8cd",
+ "test_digest": "642fbc1417bbb36a",
+ "tests": "assert test_duplicate(None) == False\nassert test_duplicate([]) == False\nassert test_duplicate([1, 2, 3]) == False\nassert test_duplicate([1, 2, 1]) == True\nassert test_duplicate([-5, 0, -5, 10]) == True\nassert test_duplicate(list(range(10000))) == False",
+ "parent": "mbpp_19",
+ "operator": "constraints"
+}

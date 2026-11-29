@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_411_subcase_830aae",
+ "source": "candidates",
+ "entry": "snake_to_pascal",
+ "spec": "Write a function `snake_to_pascal` that converts a snake case string to Pascal case. Underscores separate words; leading, trailing, and repeated underscores are ignored. For each non-empty word, uppercase its first character and lowercase the rest, leaving digits unchanged, then concatenate the words with no separator. An empty string or a string containing only underscores returns an empty string.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "830aae0004e0b10b",
+ "test_digest": "12fac8cb6f1c3de3",
+ "tests": "assert snake_to_pascal(\"\") == \"\"\nassert snake_to_pascal(\"foo_bar\") == \"FooBar\"\nassert snake_to_pascal(\"__foo__bar__\") == \"FooBar\"\nassert snake_to_pascal(\"FOO_BAR\") == \"FooBar\"\nassert snake_to_pascal(\"a1_b2\") == \"A1B2\"\nassert snake_to_pascal(\"_x_\") == \"X\"",
+ "parent": "mbpp_411",
+ "operator": "subcase"
+}

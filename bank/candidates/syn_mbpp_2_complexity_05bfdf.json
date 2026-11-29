@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_2_complexity_05bfdf",
+ "band": "candidate",
+ "parent": "mbpp_2",
+ "operator": "complexity",
+ "entry": "similar_elements",
+ "spec": "Write a function `similar_elements(a, b)` that returns a new list of the distinct values that occur in both input lists, preserving the order of their first appearance in `a` and ignoring later duplicates. Do not mutate the inputs. You may use `len` and `.append`, but do not use `set`, `dict`, `in`, `count`, `index`, `sorted`, comprehensions, or library helpers that perform search/intersection; use at most constant extra space besides the returned list.",
+ "reference": "def similar_elements(a, b):\n    result = []\n    i = 0\n    while i < len(a):\n        value = a[i]\n        seen = False\n        j = 0\n        while j < len(result):\n            if result[j] == value:\n                seen = True\n                break\n            j += 1\n        if not seen:\n            present = False\n            k = 0\n            while k < len(b):\n                if b[k] == value:\n                    present = True\n                    break\n                k += 1\n            if present:\n                result.append(value)\n        i += 1\n    return result",
+ "tests": "assert similar_elements([1, 2, 3, 2, 4], [2, 4, 4, 5]) == [2, 4]\nassert similar_elements([], [1, 2]) == []\nassert similar_elements([1, 1, 1], [1]) == [1]\nassert similar_elements([3, 1, 2], [2, 3, 1]) == [3, 1, 2]\nassert similar_elements([1, 2, 3], [4, 5, 6]) == []\nassert similar_elements(['a', 2, 'b'], [2, 'c', 'a']) == ['a', 2]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "05bfdf235d4eb2aa"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_slugify_constraints_e7dc3d",
+ "source": "candidates",
+ "entry": "slugify",
+ "spec": "Write slugify(value) -> str. Accept None and non-string values: None yields \"\", other non-strings are converted with str(). Lowercase. Replace every run of characters that are not ASCII lowercase letters a-z or digits 0-9 with a single hyphen, collapse consecutive runs, strip leading and trailing hyphens, and return \"\" when nothing remains. The function must handle empty input, negative numbers such as -42 (returning \"42\"), repeated separators, and large inputs.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "e7dc3d80ecb742a3",
+ "test_digest": "4d9382a3525f6eaf",
+ "tests": "assert slugify(\"\") == \"\"\nassert slugify(None) == \"\"\nassert slugify(-42) == \"42\"\nassert slugify(\"A---A\") == \"a-a\"\nassert slugify(\"  Hello, World!  \") == \"hello-world\"\nassert slugify(\"x\" * 10000) == \"x\" * 10000",
+ "parent": "slugify",
+ "operator": "constraints"
+}

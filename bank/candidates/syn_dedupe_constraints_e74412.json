@@ -1,0 +1,13 @@
+{
+ "id": "syn_dedupe_constraints_e74412",
+ "band": "candidate",
+ "parent": "dedupe",
+ "operator": "constraints",
+ "entry": "dedupe",
+ "spec": "Write dedupe(items) -> list. Return a new list keeping the first occurrence of each item, preserving order. It must handle empty input, None values, duplicate values, negative numbers, and large inputs, and it must also work for unhashable items such as lists, so compare with equality rather than using a set. The entry function is dedupe.",
+ "reference": "def dedupe(items):\n    result = []\n    for item in items:\n        duplicate = False\n        for seen in result:\n            if item == seen:\n                duplicate = True\n                break\n        if not duplicate:\n            result.append(item)\n    return result",
+ "tests": "assert dedupe([]) == []\nassert dedupe([None, None, 0, None, \"x\"]) == [None, 0, \"x\"]\nassert dedupe([-1, -1, -2, 3, -2, 0, 3]) == [-1, -2, 3, 0]\nassert dedupe([[1], [1], [2], [1, 2], [2], [1]]) == [[1], [2], [1, 2]]\nassert dedupe([None, [None], [None], None, [], []]) == [None, [None], []]\nassert dedupe(list(range(1000)) + list(range(500)) + [999]) == list(range(1000))",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "e744128473b1cd75"
+}

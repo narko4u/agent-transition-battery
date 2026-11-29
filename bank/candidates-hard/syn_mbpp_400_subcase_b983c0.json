@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_400_subcase_b983c0",
+ "band": "candidate",
+ "parent": "mbpp_400",
+ "operator": "subcase",
+ "entry": "repeated_tuples",
+ "spec": "Write a function `repeated_tuples(items)` that returns a list containing each tuple that appears at least twice in `items`, exactly once, in the order of its first appearance. The input is a list of tuples and may be empty. Only repeated tuples should appear in the result; tuples that occur once are omitted.",
+ "reference": "def repeated_tuples(items):\n    counts = {}\n    for item in items:\n        counts[item] = counts.get(item, 0) + 1\n    seen = set()\n    result = []\n    for item in items:\n        if counts[item] > 1 and item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result",
+ "tests": "assert repeated_tuples([]) == []\nassert repeated_tuples([(1, 2)]) == []\nassert repeated_tuples([(1, 2), (1, 2)]) == [(1, 2)]\nassert repeated_tuples([(1, 2), (3,), (1, 2), (3,), (4,)]) == [(1, 2), (3,)]\nassert repeated_tuples([(1, 2), (2, 1), (1, 2), (2, 1), (1, 2)]) == [(1, 2), (2, 1)]\nassert repeated_tuples([(), (), (0,), (0,), (0,)]) == [(), (0,)]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "b983c0c5441f7f09"
+}

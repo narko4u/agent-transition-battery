@@ -1,0 +1,13 @@
+{
+ "id": "syn_is_palindrome_constraints_8a33f8",
+ "source": "candidates",
+ "entry": "is_palindrome",
+ "spec": "Write is_palindrome(value) -> bool. Accepts a string, an integer, or None. If None, return True. Otherwise, convert to string (integers use their decimal representation, including a leading '-' for negatives). Ignore case and every character that is not an ASCII letter or digit. An empty filtered result is True. Must handle large inputs efficiently.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "8a33f8f6e698f164",
+ "test_digest": "688d61f0747ecc0f",
+ "tests": "assert is_palindrome(\"\") == True\nassert is_palindrome(None) == True\nassert is_palindrome(\"A bba!\") == True\nassert is_palindrome(-121) == True\nassert is_palindrome(-123) == False\nassert is_palindrome(\"a\"*100000 + \"b\" + \"a\"*100000) == True",
+ "parent": "is_palindrome",
+ "operator": "constraints"
+}

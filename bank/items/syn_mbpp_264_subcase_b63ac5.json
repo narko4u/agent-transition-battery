@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_264_subcase_b63ac5",
+ "source": "candidates",
+ "entry": "puppy_dog_age",
+ "spec": "Write a function that computes the dog-years contribution from a dog's first two calendar years, given its age in months. Each full 12 months counts as 10.5 dog years, any months beyond 24 are ignored, and the result is rounded to one decimal place. Define the function as `puppy_dog_age(months)`.",
+ "band": "hard",
+ "seed_score": 0.1667,
+ "digest": "b63ac5fa82b7cffb",
+ "test_digest": "d8f628f65a2d2e88",
+ "tests": "assert puppy_dog_age(0) == 0.0\nassert puppy_dog_age(4) == 3.5\nassert puppy_dog_age(8) == 7.0\nassert puppy_dog_age(12) == 10.5\nassert puppy_dog_age(24) == 21.0\nassert puppy_dog_age(30) == 21.0",
+ "parent": "mbpp_264",
+ "operator": "subcase"
+}

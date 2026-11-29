@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_59_type_2f9c65",
+ "source": "candidates",
+ "entry": "octagonal_count",
+ "spec": "Define `octagonal_count(limit)` to return how many positive octagonal numbers are less than or equal to `limit`; return 0 for nonpositive limits. The octagonal numbers are 1, 8, 21, 40, 65, ... given by n(3n-2) for n >= 1.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "2f9c650d05158a41",
+ "test_digest": "ce33dd1171f2f411",
+ "tests": "assert octagonal_count(0) == 0\nassert octagonal_count(1) == 1\nassert octagonal_count(7) == 1\nassert octagonal_count(8) == 2\nassert octagonal_count(20) == 2\nassert octagonal_count(21) == 3",
+ "parent": "mbpp_59",
+ "operator": "type"
+}

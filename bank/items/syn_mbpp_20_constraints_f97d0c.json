@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_20_constraints_f97d0c",
+ "source": "candidates",
+ "entry": "is_woodall",
+ "spec": "Define `is_woodall(value)` to check Woodall numbers of the form k*2^k - 1 for an integer k >= 1, with explicit hard cases: None and empty iterables return False; a single negative or non-integer value returns False; an iterable input returns True only when it is non-empty, contains no duplicate values, and every element is a Woodall number; large integers are handled by increasing k until k*2^k - 1 meets or exceeds the value.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "f97d0cb17ed395f2",
+ "test_digest": "e29a8056fae9abf9",
+ "tests": "assert is_woodall(None) is False\nassert is_woodall([]) is False\nassert is_woodall([1, 1]) is False\nassert is_woodall(-1) is False\nassert is_woodall(20 * 2**20 - 1) is True\nassert is_woodall(2) is False",
+ "parent": "mbpp_20",
+ "operator": "constraints"
+}

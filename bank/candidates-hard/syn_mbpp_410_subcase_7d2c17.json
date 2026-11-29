@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_410_subcase_7d2c17",
+ "band": "candidate",
+ "parent": "mbpp_410",
+ "operator": "subcase",
+ "entry": "min_numeric",
+ "spec": "Write a function `min_numeric(values)` that returns the smallest numeric value in a heterogeneous list. Numeric values are ints and floats, but bool values are not considered numeric even though bool is a subclass of int; ignore all non-numeric values. If the list contains no numeric values, return None.",
+ "reference": "def min_numeric(values):\n    result = None\n    for v in values:\n        if isinstance(v, (int, float)) and not isinstance(v, bool):\n            if result is None or v < result:\n                result = v\n    return result",
+ "tests": "assert min_numeric([3, 'a', 1.5, None]) == 1.5\nassert min_numeric([]) is None\nassert min_numeric(['x', None, True, False]) is None\nassert min_numeric([True, 2, -1.5]) == -1.5\nassert min_numeric([5, 2.0, -3, 4]) == -3\nassert min_numeric([10, 9.5, 9, 9.0]) == 9",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "7d2c1746fdffec31"
+}

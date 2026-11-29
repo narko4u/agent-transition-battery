@@ -1,0 +1,13 @@
+{
+ "id": "syn_top_k_type_f8bef1",
+ "source": "candidates",
+ "entry": "top_k_indices",
+ "spec": "Write top_k_indices(nums, k) -> list. Return the indices of the k largest numbers in nums, ordered by decreasing value. Break ties by choosing the smaller index first. If k <= 0, return []. If k exceeds the length of nums, return all indices in that same descending-value order.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "f8bef15fa5da3588",
+ "test_digest": "babb62de960e30ac",
+ "tests": "assert top_k_indices([3, 1, 4, 1, 5], 2) == [4, 2]\nassert top_k_indices([3, 1, 4, 1, 5], 0) == []\nassert top_k_indices([3, 1, 4, 1, 5], 10) == [4, 2, 0, 1, 3]\nassert top_k_indices([2, 2, 1], 2) == [0, 1]\nassert top_k_indices([-1, -3, -2], 2) == [0, 2]\nassert top_k_indices([1, 1], 5) == [0, 1]",
+ "parent": "top_k",
+ "operator": "type"
+}

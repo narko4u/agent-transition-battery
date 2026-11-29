@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_17_constraints_ea01cc",
+ "source": "candidates",
+ "entry": "square_perimeter",
+ "spec": "Define `square_perimeter(sides)` to compute the total perimeter of one or more squares. `sides` may be a single number, a list or tuple of numbers, or `None`; treat `None` and an empty list/tuple as total perimeter 0. Every occurrence in a list/tuple counts separately, so duplicate side lengths are included. Negative side lengths are ignored (treated as zero). Return 4 times the sum of the remaining side lengths, and support large integer inputs.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "ea01cc1fe498ca2d",
+ "test_digest": "f94c4eb44824fee7",
+ "tests": "assert square_perimeter(3) == 12\nassert square_perimeter(None) == 0\nassert square_perimeter([]) == 0\nassert square_perimeter([2, 2, 5]) == 36\nassert square_perimeter([4, -1, 2]) == 24\nassert square_perimeter(10**12) == 4000000000000",
+ "parent": "mbpp_17",
+ "operator": "constraints"
+}

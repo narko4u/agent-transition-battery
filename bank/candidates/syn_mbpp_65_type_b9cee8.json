@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_65_type_b9cee8",
+ "band": "candidate",
+ "parent": "mbpp_65",
+ "operator": "type",
+ "entry": "recursive_list_max_path",
+ "spec": "Write `recursive_list_max_path(data)`, which takes an arbitrarily nested list of integers, possibly containing empty lists. It should return a tuple `(maximum, path)`, where `maximum` is the largest integer found and `path` is the list of indices from the outer list to the first occurrence of that maximum in depth-first left-to-right order. If the nested structure contains no integers, return `(None, [])`.",
+ "reference": "def recursive_list_max_path(data):\n    best_value = None\n    best_path = []\n\n    def walk(node, path):\n        nonlocal best_value, best_path\n        if isinstance(node, list):\n            for i, child in enumerate(node):\n                walk(child, path + [i])\n        else:\n            if best_value is None or node > best_value:\n                best_value = node\n                best_path = path\n\n    walk(data, [])\n    return best_value, best_path\n",
+ "tests": "assert recursive_list_max_path([1, 2, 3]) == (3, [2])\nassert recursive_list_max_path([[1, 9], [9, 2]]) == (9, [0, 1])\nassert recursive_list_max_path([]) == (None, [])\nassert recursive_list_max_path([[], [-5, [-10, -3]], []]) == (-3, [1, 1, 1])\nassert recursive_list_max_path([[7], 7, [7]]) == (7, [0, 0])\nassert recursive_list_max_path([[-1], [-2, [-3]], -4]) == (-1, [0, 0])",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "b9cee843125c98a1"
+}

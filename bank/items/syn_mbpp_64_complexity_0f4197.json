@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_64_complexity_0f4197",
+ "source": "candidates",
+ "entry": "subject_marks",
+ "spec": "Define subject_marks(records) that sorts a given list of (label, mark) tuples in ascending order by mark, without using sorted(), list.sort(), or any other built-in sorting helper. It must sort the list in place using O(1) extra space and return the same list; equal marks must keep their original relative order.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "0f4197b86784d05d",
+ "test_digest": "087ed292cecd3202",
+ "tests": "assert subject_marks([]) == []\nassert subject_marks([(1, 5)]) == [(1, 5)]\nassert subject_marks([('a', 3), ('b', 1), ('c', 2)]) == [('b', 1), ('c', 2), ('a', 3)]\nassert subject_marks([(1, 2), (2, 1), (3, 2), (4, 1)]) == [(2, 1), (4, 1), (1, 2), (3, 2)]\nassert subject_marks([(5, 0), (4, -1), (3, 0)]) == [(4, -1), (5, 0), (3, 0)]\nassert subject_marks([(10, 9), (20, 8), (30, 7), (40, 6)]) == [(40, 6), (30, 7), (20, 8), (10, 9)]",
+ "parent": "mbpp_64",
+ "operator": "complexity"
+}

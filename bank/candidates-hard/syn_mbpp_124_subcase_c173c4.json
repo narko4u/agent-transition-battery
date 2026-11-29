@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_124_subcase_c173c4",
+ "band": "candidate",
+ "parent": "mbpp_124",
+ "operator": "subcase",
+ "entry": "argument_from_parts",
+ "spec": "Define `argument_from_parts(real, imag)` to return the polar angle in radians of the point `(real, imag)`, measured counterclockwise from the positive real axis and normalized to the interval `[0, 2*pi)`; the zero vector `(0, 0)` has angle `0.0`.",
+ "reference": "import math\n\ndef argument_from_parts(real, imag):\n    if real == 0.0 and imag == 0.0:\n        return 0.0\n    angle = math.atan2(imag, real)\n    if angle < 0.0:\n        angle += 2.0 * math.pi\n    return angle\n",
+ "tests": "assert argument_from_parts(1.0, 0.0) == 0.0\nassert abs(argument_from_parts(0.0, 1.0) - 1.5707963267948966) < 1e-12\nassert abs(argument_from_parts(-1.0, 0.0) - 3.141592653589793) < 1e-12\nassert abs(argument_from_parts(-1.0, -1.0) - 3.9269908169872414) < 1e-12\nassert abs(argument_from_parts(1.0, -1.0) - 5.497787143782138) < 1e-12\nassert argument_from_parts(0.0, 0.0) == 0.0",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "c173c42db6d1aed9"
+}

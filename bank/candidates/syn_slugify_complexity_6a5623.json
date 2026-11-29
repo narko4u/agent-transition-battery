@@ -1,0 +1,13 @@
+{
+ "id": "syn_slugify_complexity_6a5623",
+ "band": "candidate",
+ "parent": "slugify",
+ "operator": "complexity",
+ "entry": "slugify",
+ "spec": "Write slugify(text) -> str. Lowercase ASCII A-Z to a-z; treat every character that is not an ASCII letter (A-Z/a-z) or digit (0-9) as a separator; collapse each maximal run of separators to one hyphen; omit leading/trailing hyphens; return '' if nothing remains. Implement it in one left-to-right pass without re, split, join on the input, strip, lower, isalnum, translate, or other built-ins that perform the slugification for you; you may use ord/chr, a result list, and a final ''.join(result).",
+ "reference": "def slugify(text):\n    out = []\n    pending_hyphen = False\n    for ch in text:\n        code = ord(ch)\n        if 65 <= code <= 90:\n            if pending_hyphen and out:\n                out.append('-')\n            out.append(chr(code + 32))\n            pending_hyphen = False\n        elif 97 <= code <= 122 or 48 <= code <= 57:\n            if pending_hyphen and out:\n                out.append('-')\n            out.append(ch)\n            pending_hyphen = False\n        else:\n            if out:\n                pending_hyphen = True\n    return ''.join(out)",
+ "tests": "assert slugify(\"Hello, World!\") == \"hello-world\"\nassert slugify(\"  --A__B??C  \") == \"a-b-c\"\nassert slugify(\"!!!\") == \"\"\nassert slugify(\"\") == \"\"\nassert slugify(\"X1_Y2\") == \"x1-y2\"\nassert slugify(\"\u00c4\u00d6\u00dc 123 caf\u00e9\") == \"123-caf\"",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "6a562317eaee565d"
+}

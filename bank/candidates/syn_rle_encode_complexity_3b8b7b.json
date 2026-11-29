@@ -1,0 +1,13 @@
+{
+ "id": "syn_rle_encode_complexity_3b8b7b",
+ "band": "candidate",
+ "parent": "rle_encode",
+ "operator": "complexity",
+ "entry": "rle_encode",
+ "spec": "Write rle_encode(s) -> str. Run-length encode: each maximal run of one character becomes that character followed by its decimal count, including runs of length one, and the empty string returns empty. Use a manual single left-to-right scan (no itertools.groupby, re, or other library grouping helpers) and avoid an auxiliary per-character list; building a small list of completed run chunks is acceptable.",
+ "reference": "def rle_encode(s):\n    if not s:\n        return \"\"\n    out = []\n    prev = s[0]\n    count = 1\n    for ch in s[1:]:\n        if ch == prev:\n            count += 1\n        else:\n            out.append(prev + str(count))\n            prev = ch\n            count = 1\n    out.append(prev + str(count))\n    return \"\".join(out)\n",
+ "tests": "assert rle_encode(\"\") == \"\"\nassert rle_encode(\"a\") == \"a1\"\nassert rle_encode(\"aaabb\") == \"a3b2\"\nassert rle_encode(\"abcc\") == \"a1b1c2\"\nassert rle_encode(\"aaaaaaaaaa\") == \"a10\"\nassert rle_encode(\"aabbaa\") == \"a2b2a2\"",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "3b8b7bb514aad306"
+}

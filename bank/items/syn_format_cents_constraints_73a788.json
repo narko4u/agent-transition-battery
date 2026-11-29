@@ -1,0 +1,13 @@
+{
+ "id": "syn_format_cents_constraints_73a788",
+ "source": "candidates",
+ "entry": "format_cents",
+ "spec": "Write format_cents(c) -> str. c may be an integer number of cents, None, an empty string, or a list/tuple of integers; None, the empty string, and empty sequences all format as \"$0.00\". For a list/tuple, sum its values, so duplicate entries count multiple times. Format the total as dollars with two decimals and comma grouping in the whole part, putting any minus before the dollar sign. Handle negative totals and large totals without scientific notation.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "73a78829a90e9f72",
+ "test_digest": "e680dfa26beb9029",
+ "tests": "assert format_cents(None) == \"$0.00\"\nassert format_cents(\"\") == \"$0.00\"\nassert format_cents([]) == \"$0.00\"\nassert format_cents([123, 123]) == \"$2.46\"\nassert format_cents(-123) == \"-$1.23\"\nassert format_cents(123456789012345) == \"$1,234,567,890,123.45\"",
+ "parent": "format_cents",
+ "operator": "constraints"
+}

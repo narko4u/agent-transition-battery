@@ -56,7 +56,9 @@ def seed_scores():
     """Measured seed outcomes per item, from the devpool sweep."""
     out = {}
     for path in ('/home/vault/work/seed-scores-devpool.json',
-                 '/home/vault/work/bank-unbanded-scores.json'):
+                 '/home/vault/work/bank-unbanded-scores.json',
+                 '/home/vault/work/bank-candidates-scores.json',
+                 '/home/vault/work/bank-candhard-scores.json'):
         p = Path(path)
         if not p.exists():
             continue
@@ -128,6 +130,28 @@ def main():
             (items_dir / ('%s.json' % t['id'])).write_text(json.dumps(item, indent=1))
             index.append({k: item[k] for k in ('id', 'source', 'entry', 'band', 'seed_score',
                                                'digest', 'test_digest')})
+
+    # synthesised candidates carry their own reference solution and tests, so they enter as candidates
+    for cand_dir in (out / 'candidates', out / 'candidates-hard'):
+        if not cand_dir.exists():
+            continue
+        for f in sorted(cand_dir.glob('*.json')):
+            c = json.loads(f.read_text())
+            tests_src = c.get('tests', '')
+            key = digest(c['spec'] + tests_src)
+            if key in seen:
+                duplicate_of.append({'id': c['id'], 'source': 'candidates', 'duplicate_of': seen[key]})
+                continue
+            seen[key] = 'candidates/%s' % c['id']
+            score = scores.get(c['id'])
+            item = {'id': c['id'], 'source': 'candidates', 'entry': c.get('entry'), 'spec': c['spec'],
+                    'band': band_for(score) if score is not None else 'candidate',
+                    'seed_score': score, 'digest': key,
+                    'test_digest': digest(tests_src), 'tests': tests_src,
+                    'parent': c.get('parent'), 'operator': c.get('operator')}
+            (items_dir / ('%s.json' % c['id'])).write_text(json.dumps(item, indent=1))
+            index.append({k: item.get(k) for k in ('id', 'source', 'entry', 'band', 'seed_score',
+                                                   'digest', 'test_digest')})
 
     counts = {}
     for i in index:

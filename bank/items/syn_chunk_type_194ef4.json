@@ -1,0 +1,13 @@
+{
+ "id": "syn_chunk_type_194ef4",
+ "source": "candidates",
+ "entry": "chunk_ranges",
+ "spec": "Write chunk_ranges(seq, n) -> list of (start, stop) index pairs. Each pair describes a consecutive chunk of seq of length n, using a half-open range where stop is exclusive; the final pair may be shorter. n must be a positive int, otherwise raise ValueError. chunk_ranges([], 3) is [] and chunk_ranges('abcde', 2) is [(0, 2), (2, 4), (4, 5)].",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "194ef40050092ed2",
+ "test_digest": "22e8f1d6c8908be3",
+ "tests": "assert chunk_ranges([], 3) == []\nassert chunk_ranges([10, 20, 30, 40, 50], 2) == [(0, 2), (2, 4), (4, 5)]\nassert chunk_ranges(\"abcde\", 2) == [(0, 2), (2, 4), (4, 5)]\nassert chunk_ranges([1, 2, 3], 3) == [(0, 3)]\nassert chunk_ranges([1, 2, 3], 5) == [(0, 3)]\nassert chunk_ranges(range(7), 4) == [(0, 4), (4, 7)]",
+ "parent": "chunk",
+ "operator": "type"
+}

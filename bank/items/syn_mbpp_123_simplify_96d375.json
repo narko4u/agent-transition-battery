@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_123_simplify_96d375",
+ "source": "candidates",
+ "entry": "perfect_numbers_sum",
+ "spec": "Define `perfect_numbers_sum(limit)` to return the sum of all perfect numbers between 1 and `limit`, inclusive. A perfect number is a positive integer equal to the sum of its proper positive divisors (divisors smaller than itself). For example, 6 and 28 are perfect because 1+2+3=6 and 1+2+4+7+14=28.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "96d37524480cc05b",
+ "test_digest": "09482b1963a784ac",
+ "tests": "assert perfect_numbers_sum(1) == 0\nassert perfect_numbers_sum(5) == 0\nassert perfect_numbers_sum(6) == 6\nassert perfect_numbers_sum(27) == 6\nassert perfect_numbers_sum(28) == 34\nassert perfect_numbers_sum(1000) == 530",
+ "parent": "mbpp_123",
+ "operator": "simplify"
+}

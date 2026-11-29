@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_20_complexity_35399a",
+ "band": "candidate",
+ "parent": "mbpp_20",
+ "operator": "complexity",
+ "entry": "is_woodall",
+ "spec": "Write a function is_woodall(n) that returns True exactly when n = k*2**k - 1 for some integer k >= 1. To make it harder, use a single forward loop that advances k by 1, and use constant extra space only; do not use math.log, pow, bit_length, string conversion, binary search on k, or precomputed tables.",
+ "reference": "def is_woodall(n):\n    if n < 1:\n        return False\n    k = 1\n    value = 1\n    while value < n:\n        k += 1\n        value = (k << k) - 1\n    return value == n\n",
+ "tests": "assert is_woodall(1) is True\nassert is_woodall(7) is True\nassert is_woodall(23) is True\nassert is_woodall(63) is True\nassert is_woodall(0) is False\nassert is_woodall(15) is False",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "35399a7879493061"
+}

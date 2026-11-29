@@ -7,10 +7,10 @@
   "families/text-basics",
   "families/list-basics"
  ],
- "items": 463,
+ "items": 644,
  "bands": {
-  "easy": 354,
-  "hard": 104,
+  "easy": 529,
+  "hard": 110,
   "middle": 5
  },
  "duplicates_rejected": 427,
@@ -4283,6 +4283,1635 @@
    "seed_score": 1.0,
    "digest": "30f3dc20b79d72fe",
    "test_digest": "d2549ec92655c2cf"
+  },
+  {
+   "id": "syn_chunk_complexity_db8e61",
+   "source": "candidates",
+   "entry": "chunk",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "db8e61dac70033ca",
+   "test_digest": "e9da52aab6c93d47"
+  },
+  {
+   "id": "syn_chunk_constraints_a58318",
+   "source": "candidates",
+   "entry": "chunk",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a58318e8d969a195",
+   "test_digest": "14b9bd04aec39eb9"
+  },
+  {
+   "id": "syn_chunk_type_194ef4",
+   "source": "candidates",
+   "entry": "chunk_ranges",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "194ef40050092ed2",
+   "test_digest": "22e8f1d6c8908be3"
+  },
+  {
+   "id": "syn_clamp_constraints_dd93c0",
+   "source": "candidates",
+   "entry": "clamp",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "dd93c0601de8a5b4",
+   "test_digest": "d608b33543d9a4e2"
+  },
+  {
+   "id": "syn_clamp_type_08ce9f",
+   "source": "candidates",
+   "entry": "clamp_info",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "08ce9f992cadbda0",
+   "test_digest": "58f0b839049da29b"
+  },
+  {
+   "id": "syn_dedupe_constraints_e74412",
+   "source": "candidates",
+   "entry": "dedupe",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e744128473b1cd75",
+   "test_digest": "505259e9bd6b44fe"
+  },
+  {
+   "id": "syn_dedupe_type_067f28",
+   "source": "candidates",
+   "entry": "dedupe_indices",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "067f28cff6e3008b",
+   "test_digest": "409be22d2ff3ad9a"
+  },
+  {
+   "id": "syn_format_cents_constraints_73a788",
+   "source": "candidates",
+   "entry": "format_cents",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "73a78829a90e9f72",
+   "test_digest": "e680dfa26beb9029"
+  },
+  {
+   "id": "syn_format_cents_type_f1ab28",
+   "source": "candidates",
+   "entry": "format_cents_info",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f1ab28567243a538",
+   "test_digest": "8cc5a1dbebe21cb1"
+  },
+  {
+   "id": "syn_human_bytes_type_cd2a3a",
+   "source": "candidates",
+   "entry": "human_bytes_parts",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "cd2a3ae316c2855e",
+   "test_digest": "74ff1f9a9119c74e"
+  },
+  {
+   "id": "syn_is_palindrome_complexity_3e27a1",
+   "source": "candidates",
+   "entry": "is_palindrome",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3e27a1efd3d14dc5",
+   "test_digest": "88b6b91ec41531cc"
+  },
+  {
+   "id": "syn_is_palindrome_constraints_8a33f8",
+   "source": "candidates",
+   "entry": "is_palindrome",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8a33f8f6e698f164",
+   "test_digest": "688d61f0747ecc0f"
+  },
+  {
+   "id": "syn_is_palindrome_type_3c0404",
+   "source": "candidates",
+   "entry": "first_mismatch",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3c0404ce0df1dcc7",
+   "test_digest": "da9440bbc63e2969"
+  },
+  {
+   "id": "syn_mbpp_12_complexity_ea430f",
+   "source": "candidates",
+   "entry": "sort_matrix",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ea430f824d423d6c",
+   "test_digest": "cb3250bc21367b66"
+  },
+  {
+   "id": "syn_mbpp_12_constraints_e9a67b",
+   "source": "candidates",
+   "entry": "sort_matrix",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e9a67b92a85cbedc",
+   "test_digest": "cd5aabfb5bb0e8b3"
+  },
+  {
+   "id": "syn_mbpp_16_complexity_f68bf6",
+   "source": "candidates",
+   "entry": "text_lowercase_underscore",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f68bf6ac8f9b5763",
+   "test_digest": "93872b653020d675"
+  },
+  {
+   "id": "syn_mbpp_16_constraints_5256e1",
+   "source": "candidates",
+   "entry": "text_lowercase_underscore",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "5256e1be36b4a7ee",
+   "test_digest": "653a67f84100d985"
+  },
+  {
+   "id": "syn_mbpp_16_type_8e70ea",
+   "source": "candidates",
+   "entry": "text_lowercase_underscore_indices",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8e70ea0def1a53b3",
+   "test_digest": "a04a1913cc160671"
+  },
+  {
+   "id": "syn_mbpp_17_complexity_b7083f",
+   "source": "candidates",
+   "entry": "scale_sides_to_perimeters",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b7083f9ff0ee9489",
+   "test_digest": "2db484b6188a7a78"
+  },
+  {
+   "id": "syn_mbpp_17_constraints_ea01cc",
+   "source": "candidates",
+   "entry": "square_perimeter",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ea01cc1fe498ca2d",
+   "test_digest": "f94c4eb44824fee7"
+  },
+  {
+   "id": "syn_mbpp_17_type_fd424d",
+   "source": "candidates",
+   "entry": "square_metrics",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "fd424d56f46793bd",
+   "test_digest": "0f4a7790d5422f1e"
+  },
+  {
+   "id": "syn_mbpp_19_complexity_87874b",
+   "source": "candidates",
+   "entry": "test_duplicate",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "87874bdaba32e389",
+   "test_digest": "6cf54c2ff28a5a39"
+  },
+  {
+   "id": "syn_mbpp_19_constraints_903c55",
+   "source": "candidates",
+   "entry": "test_duplicate",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "903c55824660d8cd",
+   "test_digest": "642fbc1417bbb36a"
+  },
+  {
+   "id": "syn_mbpp_19_type_41118f",
+   "source": "candidates",
+   "entry": "first_duplicate_indices",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "41118f21bf1304af",
+   "test_digest": "a3711d77ee6434a3"
+  },
+  {
+   "id": "syn_mbpp_20_complexity_35399a",
+   "source": "candidates",
+   "entry": "is_woodall",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "35399a7879493061",
+   "test_digest": "b2e11c7349d17df8"
+  },
+  {
+   "id": "syn_mbpp_20_constraints_f97d0c",
+   "source": "candidates",
+   "entry": "is_woodall",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "f97d0cb17ed395f2",
+   "test_digest": "e29a8056fae9abf9"
+  },
+  {
+   "id": "syn_mbpp_20_type_335ffb",
+   "source": "candidates",
+   "entry": "woodall_index",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "335ffb886d84dd79",
+   "test_digest": "ecacc4c790b8f179"
+  },
+  {
+   "id": "syn_mbpp_2_complexity_05bfdf",
+   "source": "candidates",
+   "entry": "similar_elements",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "05bfdf235d4eb2aa",
+   "test_digest": "509bfb0b109d1aa2"
+  },
+  {
+   "id": "syn_mbpp_2_constraints_37d4d7",
+   "source": "candidates",
+   "entry": "similar_elements",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "37d4d7278b1437c4",
+   "test_digest": "88ef8362383a3741"
+  },
+  {
+   "id": "syn_mbpp_3_complexity_e9bf3b",
+   "source": "candidates",
+   "entry": "is_not_prime",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e9bf3b94a022f97b",
+   "test_digest": "d32fdef8ffd13573"
+  },
+  {
+   "id": "syn_mbpp_3_constraints_763278",
+   "source": "candidates",
+   "entry": "is_not_prime",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "76327847894586c0",
+   "test_digest": "ffe49b3cf4a24c56"
+  },
+  {
+   "id": "syn_mbpp_4_complexity_515a4c",
+   "source": "candidates",
+   "entry": "heap_queue_largest",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "515a4cd1097ea98b",
+   "test_digest": "15e1f277e8a9d22e"
+  },
+  {
+   "id": "syn_mbpp_4_constraints_99799f",
+   "source": "candidates",
+   "entry": "heap_queue_largest",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "99799f98e814a09b",
+   "test_digest": "dded928ef8bbe988"
+  },
+  {
+   "id": "syn_mbpp_58_constraints_46a4d0",
+   "source": "candidates",
+   "entry": "opposite_signs",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "46a4d00a77dcc8b0",
+   "test_digest": "43b39c20356af006"
+  },
+  {
+   "id": "syn_mbpp_59_complexity_473047",
+   "source": "candidates",
+   "entry": "is_octagonal",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "473047b38dbf770c",
+   "test_digest": "4bacf6190f93b147"
+  },
+  {
+   "id": "syn_mbpp_59_constraints_b4bbfe",
+   "source": "candidates",
+   "entry": "is_octagonal",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b4bbfe3d28493189",
+   "test_digest": "3b9a1f316cfb933c"
+  },
+  {
+   "id": "syn_mbpp_59_type_2f9c65",
+   "source": "candidates",
+   "entry": "octagonal_count",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "2f9c650d05158a41",
+   "test_digest": "ce33dd1171f2f411"
+  },
+  {
+   "id": "syn_mbpp_62_constraints_01d9a2",
+   "source": "candidates",
+   "entry": "smallest_num",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "01d9a23a5e6ff35e",
+   "test_digest": "40edafcdbb8d9964"
+  },
+  {
+   "id": "syn_mbpp_62_type_a1449f",
+   "source": "candidates",
+   "entry": "smallest_indices",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a1449f1772b9ceff",
+   "test_digest": "61bc0d413be7421a"
+  },
+  {
+   "id": "syn_mbpp_63_complexity_68b365",
+   "source": "candidates",
+   "entry": "max_difference",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "68b365cec15182fa",
+   "test_digest": "eb04b3db5cf321f0"
+  },
+  {
+   "id": "syn_mbpp_63_type_b542a0",
+   "source": "candidates",
+   "entry": "max_difference",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b542a09e906a326c",
+   "test_digest": "ffee5efb1229fa28"
+  },
+  {
+   "id": "syn_mbpp_64_complexity_0f4197",
+   "source": "candidates",
+   "entry": "subject_marks",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "0f4197b86784d05d",
+   "test_digest": "087ed292cecd3202"
+  },
+  {
+   "id": "syn_mbpp_64_constraints_fa51c7",
+   "source": "candidates",
+   "entry": "subject_marks",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "fa51c7c0cbb4bb06",
+   "test_digest": "ec58152a97292b5e"
+  },
+  {
+   "id": "syn_mbpp_64_type_07dbcc",
+   "source": "candidates",
+   "entry": "subject_marks",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "07dbcc358689578b",
+   "test_digest": "9f8d0873913b79d4"
+  },
+  {
+   "id": "syn_mbpp_65_complexity_848cba",
+   "source": "candidates",
+   "entry": "recursive_list_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "848cbab915f63411",
+   "test_digest": "50094e595747c0bf"
+  },
+  {
+   "id": "syn_mbpp_65_type_b9cee8",
+   "source": "candidates",
+   "entry": "recursive_list_max_path",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b9cee843125c98a1",
+   "test_digest": "87f7b9781fbfd35a"
+  },
+  {
+   "id": "syn_mbpp_66_complexity_f0d3cb",
+   "source": "candidates",
+   "entry": "pos_count",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f0d3cbb64d220266",
+   "test_digest": "87eb999bbe04c40b"
+  },
+  {
+   "id": "syn_mbpp_66_constraints_6167fc",
+   "source": "candidates",
+   "entry": "pos_count",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "6167fc1b821391b2",
+   "test_digest": "cfa6913a6b081c2b"
+  },
+  {
+   "id": "syn_mbpp_67_complexity_106d70",
+   "source": "candidates",
+   "entry": "bell_number",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "106d70b793eaa3a2",
+   "test_digest": "f7ef8e8c19456bd9"
+  },
+  {
+   "id": "syn_mbpp_68_type_1ffaa6",
+   "source": "candidates",
+   "entry": "monotonic_report",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "1ffaa6eefe5563d0",
+   "test_digest": "623954cc0b98902a"
+  },
+  {
+   "id": "syn_mbpp_69_complexity_97a62f",
+   "source": "candidates",
+   "entry": "is_sublist",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "97a62f3dad648e45",
+   "test_digest": "80cfa03e6359b364"
+  },
+  {
+   "id": "syn_mbpp_69_constraints_11401e",
+   "source": "candidates",
+   "entry": "is_sublist",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "11401e1fa5535a71",
+   "test_digest": "56c646a92bc800d1"
+  },
+  {
+   "id": "syn_mbpp_69_type_46e31b",
+   "source": "candidates",
+   "entry": "is_sublist_indices",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "46e31b04df9cea64",
+   "test_digest": "2389e86c6862d5b8"
+  },
+  {
+   "id": "syn_mbpp_71_complexity_85a452",
+   "source": "candidates",
+   "entry": "comb_sort",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "85a4525852c35a06",
+   "test_digest": "61034b18647be743"
+  },
+  {
+   "id": "syn_mbpp_71_type_e5bc0c",
+   "source": "candidates",
+   "entry": "comb_sort",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e5bc0c74b76d0337",
+   "test_digest": "ffd165c1102c438e"
+  },
+  {
+   "id": "syn_mbpp_74_constraints_398b8b",
+   "source": "candidates",
+   "entry": "is_samepatterns",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "398b8b2b19a034a3",
+   "test_digest": "2ea8a9d36f12fb8c"
+  },
+  {
+   "id": "syn_mbpp_74_type_632a93",
+   "source": "candidates",
+   "entry": "is_samepatterns",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "632a9356261bbec6",
+   "test_digest": "b4c517fc3a306ddb"
+  },
+  {
+   "id": "syn_mbpp_75_complexity_71317c",
+   "source": "candidates",
+   "entry": "find_tuples",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "71317c78e57ede40",
+   "test_digest": "55a9d91bd748f4c3"
+  },
+  {
+   "id": "syn_mbpp_75_constraints_0adf83",
+   "source": "candidates",
+   "entry": "find_tuples",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "0adf83c7df89f01e",
+   "test_digest": "9a637c3f08587773"
+  },
+  {
+   "id": "syn_mbpp_75_type_8f0113",
+   "source": "candidates",
+   "entry": "find_tuples",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8f0113b27745c41b",
+   "test_digest": "3a48516ecaba3179"
+  },
+  {
+   "id": "syn_mbpp_79_complexity_61046b",
+   "source": "candidates",
+   "entry": "word_len",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "61046ba62297fe27",
+   "test_digest": "0be98778ade59ddf"
+  },
+  {
+   "id": "syn_mbpp_79_constraints_64c247",
+   "source": "candidates",
+   "entry": "word_len",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "64c247a949d6f1ef",
+   "test_digest": "876160d813e61d21"
+  },
+  {
+   "id": "syn_mbpp_79_type_313c89",
+   "source": "candidates",
+   "entry": "word_len",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "313c89d2885f78c2",
+   "test_digest": "60ab0e09b854b0fe"
+  },
+  {
+   "id": "syn_mbpp_7_complexity_c1713b",
+   "source": "candidates",
+   "entry": "find_char_long",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c1713bc85546c29f",
+   "test_digest": "b95deb0aa2413aec"
+  },
+  {
+   "id": "syn_mbpp_80_complexity_998e0b",
+   "source": "candidates",
+   "entry": "tetrahedral_number",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "998e0b79b5b946f2",
+   "test_digest": "f3f2eb038ffc53f7"
+  },
+  {
+   "id": "syn_mbpp_82_complexity_090226",
+   "source": "candidates",
+   "entry": "volume_sphere",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "09022688c32de26c",
+   "test_digest": "9017b337b8294007"
+  },
+  {
+   "id": "syn_mbpp_82_constraints_83f2fd",
+   "source": "candidates",
+   "entry": "volume_sphere",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "83f2fd61ca75b185",
+   "test_digest": "27cfe89107b6d7ae"
+  },
+  {
+   "id": "syn_mbpp_82_type_538394",
+   "source": "candidates",
+   "entry": "volume_sphere",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "53839449127bdfd5",
+   "test_digest": "64207ba44e6650fe"
+  },
+  {
+   "id": "syn_mbpp_85_complexity_f3612a",
+   "source": "candidates",
+   "entry": "surfacearea_sphere",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f3612a810eb6e121",
+   "test_digest": "bb56f33b2c546fef"
+  },
+  {
+   "id": "syn_mbpp_85_constraints_6f105c",
+   "source": "candidates",
+   "entry": "surfacearea_sphere",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "6f105c2ee1e247aa",
+   "test_digest": "d1ef8ca16dbc632f"
+  },
+  {
+   "id": "syn_mbpp_85_type_2a6077",
+   "source": "candidates",
+   "entry": "surfacearea_sphere",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "2a60771ec9faf2bb",
+   "test_digest": "55d258caa365aa93"
+  },
+  {
+   "id": "syn_mbpp_86_constraints_3a0ab3",
+   "source": "candidates",
+   "entry": "centered_hexagonal_number",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "3a0ab385c437790b",
+   "test_digest": "eb9cf1d178a24c5f"
+  },
+  {
+   "id": "syn_mbpp_88_type_e10fbd",
+   "source": "candidates",
+   "entry": "freq_count",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e10fbdeec369b3a8",
+   "test_digest": "5493950d3d5553e2"
+  },
+  {
+   "id": "syn_mbpp_89_complexity_dad3a0",
+   "source": "candidates",
+   "entry": "closest_num",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "dad3a00b84eaf168",
+   "test_digest": "7573181fe1b7ad83"
+  },
+  {
+   "id": "syn_mbpp_89_constraints_520845",
+   "source": "candidates",
+   "entry": "closest_num",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "52084561a494c7df",
+   "test_digest": "ec637d5d5d3e44d2"
+  },
+  {
+   "id": "syn_mbpp_8_complexity_28ec28",
+   "source": "candidates",
+   "entry": "square_nums_in_place",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "28ec28798131f2d2",
+   "test_digest": "9cdbd1119d852211"
+  },
+  {
+   "id": "syn_mbpp_8_constraints_aea4da",
+   "source": "candidates",
+   "entry": "square_nums",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "aea4da41d65f2aac",
+   "test_digest": "f1fc3b944cb222f0"
+  },
+  {
+   "id": "syn_mbpp_92_complexity_32e948",
+   "source": "candidates",
+   "entry": "is_undulating",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "32e948dbd1d0aabc",
+   "test_digest": "4b90910202beddce"
+  },
+  {
+   "id": "syn_mbpp_92_constraints_96d1f4",
+   "source": "candidates",
+   "entry": "is_undulating",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "96d1f4f64a5c329c",
+   "test_digest": "fd081c00a2cf58cb"
+  },
+  {
+   "id": "syn_mbpp_92_type_5df4a4",
+   "source": "candidates",
+   "entry": "is_undulating",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "5df4a4b4a199b0c4",
+   "test_digest": "faaccdbf2ac84774"
+  },
+  {
+   "id": "syn_mbpp_93_complexity_6244e0",
+   "source": "candidates",
+   "entry": "power",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "6244e02dc5dcf24c",
+   "test_digest": "6e91506ca97e8c6b"
+  },
+  {
+   "id": "syn_mbpp_93_constraints_a41470",
+   "source": "candidates",
+   "entry": "power",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a4147078228fe91b",
+   "test_digest": "c624f92514d40765"
+  },
+  {
+   "id": "syn_mbpp_93_type_06f7a2",
+   "source": "candidates",
+   "entry": "power_digit_count",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "06f7a2e580e86658",
+   "test_digest": "a0cdd37733a29eb1"
+  },
+  {
+   "id": "syn_mbpp_94_complexity_8a4df4",
+   "source": "candidates",
+   "entry": "index_minimum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8a4df46442798b72",
+   "test_digest": "0e8fec4df676cded"
+  },
+  {
+   "id": "syn_mbpp_96_complexity_e0efd6",
+   "source": "candidates",
+   "entry": "divisor",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e0efd62dfa7127cf",
+   "test_digest": "ca4b55a9b8c79457"
+  },
+  {
+   "id": "syn_mbpp_96_constraints_a91fa9",
+   "source": "candidates",
+   "entry": "divisor",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a91fa972bc53e870",
+   "test_digest": "242a2ed5ed15a704"
+  },
+  {
+   "id": "syn_mbpp_96_type_0d53d0",
+   "source": "candidates",
+   "entry": "divisor",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "0d53d0b71158f218",
+   "test_digest": "df3b84ac648d25b6"
+  },
+  {
+   "id": "syn_mbpp_97_complexity_3626c8",
+   "source": "candidates",
+   "entry": "frequency_lists",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3626c821e68654d4",
+   "test_digest": "fb98223bcd2df5ca"
+  },
+  {
+   "id": "syn_mbpp_97_constraints_39caaa",
+   "source": "candidates",
+   "entry": "frequency_lists",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "39caaa7358a48a2c",
+   "test_digest": "79edf928c766542b"
+  },
+  {
+   "id": "syn_mbpp_9_type_e19575",
+   "source": "candidates",
+   "entry": "rotation_summary",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e1957519562e102c",
+   "test_digest": "8fbab335338f5d1e"
+  },
+  {
+   "id": "syn_median_type_350d0f",
+   "source": "candidates",
+   "entry": "middle_indices",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "350d0f444950e488",
+   "test_digest": "0af15741f2d35a18"
+  },
+  {
+   "id": "syn_merge_intervals_constraints_01a437",
+   "source": "candidates",
+   "entry": "merge_intervals",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "01a437e65fb4bae1",
+   "test_digest": "3c2e2d88642a6222"
+  },
+  {
+   "id": "syn_merge_intervals_type_eef70b",
+   "source": "candidates",
+   "entry": "merge_intervals_groups",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "eef70b6f01fdd927",
+   "test_digest": "cf2ad40765d25cce"
+  },
+  {
+   "id": "syn_parse_duration_type_329c52",
+   "source": "candidates",
+   "entry": "parse_duration",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "329c52412ecaa5ab",
+   "test_digest": "aa45bd106655658a"
+  },
+  {
+   "id": "syn_parse_query_complexity_b939e5",
+   "source": "candidates",
+   "entry": "parse_query_single",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b939e5f20c5bedd7",
+   "test_digest": "1ef56ead21b35478"
+  },
+  {
+   "id": "syn_parse_query_constraints_f91752",
+   "source": "candidates",
+   "entry": "parse_query",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f91752c2776dfb7a",
+   "test_digest": "85064b3cb55dbe65"
+  },
+  {
+   "id": "syn_rle_decode_type_b3f6bf",
+   "source": "candidates",
+   "entry": "rle_decode_runs",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b3f6bf7b12f220d8",
+   "test_digest": "e0ec529ca5e0e402"
+  },
+  {
+   "id": "syn_rle_encode_complexity_3b8b7b",
+   "source": "candidates",
+   "entry": "rle_encode",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3b8b7bb514aad306",
+   "test_digest": "cda737ab68b75432"
+  },
+  {
+   "id": "syn_rle_encode_constraints_dba9d5",
+   "source": "candidates",
+   "entry": "rle_encode",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "dba9d5c1f2c0662a",
+   "test_digest": "50a1ffb723172a98"
+  },
+  {
+   "id": "syn_rotate_complexity_71397c",
+   "source": "candidates",
+   "entry": "rotate",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "71397c42c4d64b57",
+   "test_digest": "325f2cf54d9530cc"
+  },
+  {
+   "id": "syn_rotate_constraints_66e3de",
+   "source": "candidates",
+   "entry": "rotate",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "66e3dea447c9659f",
+   "test_digest": "286a396e4c746574"
+  },
+  {
+   "id": "syn_rotate_type_4108f6",
+   "source": "candidates",
+   "entry": "rotate_indices",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "4108f683b412ace7",
+   "test_digest": "fd7b84741c29f7dd"
+  },
+  {
+   "id": "syn_slugify_complexity_6a5623",
+   "source": "candidates",
+   "entry": "slugify",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "6a562317eaee565d",
+   "test_digest": "65eac83c4b067954"
+  },
+  {
+   "id": "syn_slugify_constraints_e7dc3d",
+   "source": "candidates",
+   "entry": "slugify",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e7dc3d80ecb742a3",
+   "test_digest": "4d9382a3525f6eaf"
+  },
+  {
+   "id": "syn_slugify_constraints_fae795",
+   "source": "candidates",
+   "entry": "slugify",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "fae7950e93e06f95",
+   "test_digest": "6252eee97726ceaa"
+  },
+  {
+   "id": "syn_slugify_type_3d24a6",
+   "source": "candidates",
+   "entry": "slugify_with_starts",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3d24a63980bd9ea8",
+   "test_digest": "7989e20a51a7e43a"
+  },
+  {
+   "id": "syn_top_k_complexity_caa8b4",
+   "source": "candidates",
+   "entry": "top_k",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "caa8b41785a7c517",
+   "test_digest": "f74d9678f2bff539"
+  },
+  {
+   "id": "syn_top_k_constraints_69cc99",
+   "source": "candidates",
+   "entry": "top_k",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "69cc99077a330790",
+   "test_digest": "b5ce860360f93094"
+  },
+  {
+   "id": "syn_top_k_type_f8bef1",
+   "source": "candidates",
+   "entry": "top_k_indices",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f8bef15fa5da3588",
+   "test_digest": "babb62de960e30ac"
+  },
+  {
+   "id": "syn_word_freq_constraints_cf6183",
+   "source": "candidates",
+   "entry": "word_freq",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "cf618360bb954ac5",
+   "test_digest": "8e51a5eefda8180f"
+  },
+  {
+   "id": "syn_word_freq_type_94ff2f",
+   "source": "candidates",
+   "entry": "word_ranks",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "94ff2f8f2a5c4ebb",
+   "test_digest": "b22869c0fc3307c8"
+  },
+  {
+   "id": "syn_mbpp_102_simplify_ac1277",
+   "source": "candidates",
+   "entry": "snake_to_camel",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ac1277eb09e4f179",
+   "test_digest": "fd085cf61b77bfa4"
+  },
+  {
+   "id": "syn_mbpp_106_simplify_7b42a8",
+   "source": "candidates",
+   "entry": "add_lists",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7b42a80194a70ad4",
+   "test_digest": "15a753fc200bc827"
+  },
+  {
+   "id": "syn_mbpp_106_subcase_99b43a",
+   "source": "candidates",
+   "entry": "append_list_to_tuple",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "99b43abcffe5f116",
+   "test_digest": "ac5702d685bcbd76"
+  },
+  {
+   "id": "syn_mbpp_117_simplify_53bce2",
+   "source": "candidates",
+   "entry": "list_to_float",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "53bce2666678d886",
+   "test_digest": "985ddcc24040d4fb"
+  },
+  {
+   "id": "syn_mbpp_117_subcase_ab9de0",
+   "source": "candidates",
+   "entry": "convert_flat",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ab9de0025ed0cad7",
+   "test_digest": "5299704418017a01"
+  },
+  {
+   "id": "syn_mbpp_123_simplify_96d375",
+   "source": "candidates",
+   "entry": "perfect_numbers_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "96d37524480cc05b",
+   "test_digest": "09482b1963a784ac"
+  },
+  {
+   "id": "syn_mbpp_123_subcase_ee4ae1",
+   "source": "candidates",
+   "entry": "proper_divisor_sums",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ee4ae18155774fc7",
+   "test_digest": "7766e1453190d086"
+  },
+  {
+   "id": "syn_mbpp_124_simplify_95d8a0",
+   "source": "candidates",
+   "entry": "angle_complex",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "95d8a0864bf90f02",
+   "test_digest": "3d72e95b3b86d465"
+  },
+  {
+   "id": "syn_mbpp_124_subcase_c173c4",
+   "source": "candidates",
+   "entry": "argument_from_parts",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "c173c42db6d1aed9",
+   "test_digest": "c2a47ab245f4182b"
+  },
+  {
+   "id": "syn_mbpp_160_subcase_c6ac7b",
+   "source": "candidates",
+   "entry": "find_coprime_solution",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c6ac7b5155f0385c",
+   "test_digest": "414b77dbd7b4e8f5"
+  },
+  {
+   "id": "syn_mbpp_163_simplify_c02697",
+   "source": "candidates",
+   "entry": "area_polygon",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c02697ca6024e9c7",
+   "test_digest": "dd1f724106236557"
+  },
+  {
+   "id": "syn_mbpp_163_subcase_7059e3",
+   "source": "candidates",
+   "entry": "regular_polygon_sector_area",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7059e311fc9bebaa",
+   "test_digest": "c483a96f15c56cc8"
+  },
+  {
+   "id": "syn_mbpp_18_simplify_29ca31",
+   "source": "candidates",
+   "entry": "str_to_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "29ca31bc06085324",
+   "test_digest": "8a5752b9bbb4f46e"
+  },
+  {
+   "id": "syn_mbpp_18_subcase_1f6385",
+   "source": "candidates",
+   "entry": "str_to_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "1f63851e9774a941",
+   "test_digest": "e0d69c9d443d2209"
+  },
+  {
+   "id": "syn_mbpp_229_subcase_ddd898",
+   "source": "candidates",
+   "entry": "stable_negative_partition",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ddd8982c97b822ce",
+   "test_digest": "24da2d5386747df5"
+  },
+  {
+   "id": "syn_mbpp_235_simplify_f86136",
+   "source": "candidates",
+   "entry": "even_bit_set_number",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f8613693c381e8af",
+   "test_digest": "1098bdfd0750c7d7"
+  },
+  {
+   "id": "syn_mbpp_235_subcase_7eabc3",
+   "source": "candidates",
+   "entry": "set_even_bits_up_to_msb",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7eabc3582207037a",
+   "test_digest": "d35a610fee340dda"
+  },
+  {
+   "id": "syn_mbpp_237_simplify_95ab78",
+   "source": "candidates",
+   "entry": "check_occurences",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "95ab78a270c938c7",
+   "test_digest": "d7f79b96ed01e2b6"
+  },
+  {
+   "id": "syn_mbpp_239_simplify_227dc7",
+   "source": "candidates",
+   "entry": "get_total_number_of_sequences",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "227dc7b800fa6aa9",
+   "test_digest": "04cd6f2324b37aa2"
+  },
+  {
+   "id": "syn_mbpp_239_subcase_356eef",
+   "source": "candidates",
+   "entry": "count_growth_pairs",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "356eefe8a61fa2b2",
+   "test_digest": "ded245b0497ea281"
+  },
+  {
+   "id": "syn_mbpp_248_simplify_c26420",
+   "source": "candidates",
+   "entry": "harmonic_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c26420eb8baf6a10",
+   "test_digest": "6c73ae5cdca27051"
+  },
+  {
+   "id": "syn_mbpp_248_subcase_ad67aa",
+   "source": "candidates",
+   "entry": "harmonic_number",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ad67aa2e1e146102",
+   "test_digest": "11477ddce719a21d"
+  },
+  {
+   "id": "syn_mbpp_259_simplify_447f7d",
+   "source": "candidates",
+   "entry": "maximize_elements",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "447f7de5db303096",
+   "test_digest": "95607386732310d4"
+  },
+  {
+   "id": "syn_mbpp_259_subcase_2c1dbe",
+   "source": "candidates",
+   "entry": "maximize_pairs",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "2c1dbeb2c2d4a674",
+   "test_digest": "20f1972325254965"
+  },
+  {
+   "id": "syn_mbpp_260_subcase_883d8c",
+   "source": "candidates",
+   "entry": "is_nsw_prime",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "883d8cb24a8dd433",
+   "test_digest": "40c875ffb7de8056"
+  },
+  {
+   "id": "syn_mbpp_264_simplify_cac980",
+   "source": "candidates",
+   "entry": "dog_age",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "cac980349d136f84",
+   "test_digest": "7b6b08e80af19e5f"
+  },
+  {
+   "id": "syn_mbpp_264_subcase_b63ac5",
+   "source": "candidates",
+   "entry": "puppy_dog_age",
+   "band": "hard",
+   "seed_score": 0.1667,
+   "digest": "b63ac5fa82b7cffb",
+   "test_digest": "d8f628f65a2d2e88"
+  },
+  {
+   "id": "syn_mbpp_265_subcase_601627",
+   "source": "candidates",
+   "entry": "split_pairs",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "601627278d317d4a",
+   "test_digest": "d380deacd9c0a556"
+  },
+  {
+   "id": "syn_mbpp_286_simplify_457071",
+   "source": "candidates",
+   "entry": "max_sub_array_sum_repeated",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "457071525e51ea82",
+   "test_digest": "a5315858dbf3c404"
+  },
+  {
+   "id": "syn_mbpp_290_simplify_b26699",
+   "source": "candidates",
+   "entry": "max_length",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b26699b0a4b9ef1d",
+   "test_digest": "0e421dbc17da9a1a"
+  },
+  {
+   "id": "syn_mbpp_295_simplify_4f59ea",
+   "source": "candidates",
+   "entry": "sum_div",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "4f59ea16e4fdb8d4",
+   "test_digest": "418987ff44373768"
+  },
+  {
+   "id": "syn_mbpp_295_subcase_bf7c10",
+   "source": "candidates",
+   "entry": "sum_proper_divisors",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "bf7c108672278e5f",
+   "test_digest": "f49427afe68d1499"
+  },
+  {
+   "id": "syn_mbpp_299_subcase_30e120",
+   "source": "candidates",
+   "entry": "aggregate_tuples",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "30e120e2fa270fe8",
+   "test_digest": "debca9caf96fed1f"
+  },
+  {
+   "id": "syn_mbpp_301_simplify_fb674d",
+   "source": "candidates",
+   "entry": "dict_depth",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "fb674d7b9159b9c1",
+   "test_digest": "3361b0510cdeda33"
+  },
+  {
+   "id": "syn_mbpp_305_simplify_70dc01",
+   "source": "candidates",
+   "entry": "start_withp",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "70dc01b60bc98849",
+   "test_digest": "ef06bb4dc4fec8e5"
+  },
+  {
+   "id": "syn_mbpp_305_subcase_0522d5",
+   "source": "candidates",
+   "entry": "nth_p_word",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "0522d5cdda86c72d",
+   "test_digest": "839f18c6ead06da8"
+  },
+  {
+   "id": "syn_mbpp_307_simplify_55419f",
+   "source": "candidates",
+   "entry": "colon_tuplex",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "55419f9bef80ac7a",
+   "test_digest": "c39064b9a6600b2f"
+  },
+  {
+   "id": "syn_mbpp_307_subcase_80e858",
+   "source": "candidates",
+   "entry": "first_column",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "80e858f067fdff8e",
+   "test_digest": "1e1cb17374cd0093"
+  },
+  {
+   "id": "syn_mbpp_310_simplify_c848e2",
+   "source": "candidates",
+   "entry": "list_to_tuple",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c848e228cede2243",
+   "test_digest": "2a2191edf7730ffa"
+  },
+  {
+   "id": "syn_mbpp_391_simplify_285d5f",
+   "source": "candidates",
+   "entry": "convert_list_dictionary",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "285d5f0e9b465457",
+   "test_digest": "fb8c6d4301f310c5"
+  },
+  {
+   "id": "syn_mbpp_391_subcase_de79a8",
+   "source": "candidates",
+   "entry": "lists_to_dict",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "de79a8418b5d22f7",
+   "test_digest": "4fd944e68fdcc126"
+  },
+  {
+   "id": "syn_mbpp_393_subcase_8a8a14",
+   "source": "candidates",
+   "entry": "first_longest_index",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8a8a14d97d8f4fa3",
+   "test_digest": "df674634e06c5827"
+  },
+  {
+   "id": "syn_mbpp_396_simplify_adf4fa",
+   "source": "candidates",
+   "entry": "check_char",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "adf4fa7e54c31bb8",
+   "test_digest": "5f09d586755f2fc4"
+  },
+  {
+   "id": "syn_mbpp_396_subcase_9f6a3f",
+   "source": "candidates",
+   "entry": "check_char_normalized",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "9f6a3fc14e0412b4",
+   "test_digest": "651aecfc1683b668"
+  },
+  {
+   "id": "syn_mbpp_398_simplify_ed5f4d",
+   "source": "candidates",
+   "entry": "sum_of_digits",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ed5f4d7674071f62",
+   "test_digest": "b325e72014a457c3"
+  },
+  {
+   "id": "syn_mbpp_398_subcase_7cca0c",
+   "source": "candidates",
+   "entry": "digit_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7cca0c5a35ea6ffd",
+   "test_digest": "3e820479827e641b"
+  },
+  {
+   "id": "syn_mbpp_400_simplify_88dd55",
+   "source": "candidates",
+   "entry": "extract_freq",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "88dd55d4b9b620df",
+   "test_digest": "f67014427c369b5e"
+  },
+  {
+   "id": "syn_mbpp_400_subcase_b983c0",
+   "source": "candidates",
+   "entry": "repeated_tuples",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b983c0c5441f7f09",
+   "test_digest": "2a99999f9b699ecb"
+  },
+  {
+   "id": "syn_mbpp_407_simplify_4a3168",
+   "source": "candidates",
+   "entry": "rearrange_bigger",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "4a316872c8a2d3e3",
+   "test_digest": "04bda9be371109d2"
+  },
+  {
+   "id": "syn_mbpp_407_subcase_c44f8c",
+   "source": "candidates",
+   "entry": "next_bigger_single_swap",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "c44f8c3d32a91a5d",
+   "test_digest": "98a47dfc61a2cb87"
+  },
+  {
+   "id": "syn_mbpp_410_simplify_d30f42",
+   "source": "candidates",
+   "entry": "min_val",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "d30f42195bc5424a",
+   "test_digest": "02fc81c26ecfc28b"
+  },
+  {
+   "id": "syn_mbpp_410_subcase_7d2c17",
+   "source": "candidates",
+   "entry": "min_numeric",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7d2c1746fdffec31",
+   "test_digest": "69e150926289a070"
+  },
+  {
+   "id": "syn_mbpp_411_subcase_830aae",
+   "source": "candidates",
+   "entry": "snake_to_pascal",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "830aae0004e0b10b",
+   "test_digest": "12fac8cb6f1c3de3"
+  },
+  {
+   "id": "syn_mbpp_417_simplify_3dc694",
+   "source": "candidates",
+   "entry": "group_tuples",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3dc694b7c5fe9e24",
+   "test_digest": "e8197348ff0e1821"
+  },
+  {
+   "id": "syn_mbpp_417_subcase_e49268",
+   "source": "candidates",
+   "entry": "count_first_elements",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e4926897c9949f4c",
+   "test_digest": "390227390f777fe9"
+  },
+  {
+   "id": "syn_mbpp_419_simplify_b1ff8d",
+   "source": "candidates",
+   "entry": "round_and_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b1ff8d735cdc8dd7",
+   "test_digest": "d82d709cb210d3a7"
+  },
+  {
+   "id": "syn_mbpp_419_subcase_38b84b",
+   "source": "candidates",
+   "entry": "rounded_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "38b84bdd2066b4c6",
+   "test_digest": "23a51df7e10e4686"
+  },
+  {
+   "id": "syn_mbpp_421_simplify_73380e",
+   "source": "candidates",
+   "entry": "concatenate_tuple",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "73380e133be333fb",
+   "test_digest": "b96eedf6a566febd"
+  },
+  {
+   "id": "syn_mbpp_421_subcase_f7f7fa",
+   "source": "candidates",
+   "entry": "concatenate_tuple",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f7f7fa131182edbd",
+   "test_digest": "f27dcd3a3ad653e0"
+  },
+  {
+   "id": "syn_mbpp_424_simplify_46adb5",
+   "source": "candidates",
+   "entry": "extract_initial",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "46adb5ab521709c4",
+   "test_digest": "bf7c5d7f5ffe79eb"
+  },
+  {
+   "id": "syn_mbpp_424_subcase_f27d0d",
+   "source": "candidates",
+   "entry": "extract_rear_from_string",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f27d0d2ab448804d",
+   "test_digest": "a15ce8fedd8b23dd"
+  },
+  {
+   "id": "syn_mbpp_56_subcase_707f67",
+   "source": "candidates",
+   "entry": "reverse_number",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "707f679bf097123b",
+   "test_digest": "662587a417bff8cc"
+  },
+  {
+   "id": "syn_mbpp_70_simplify_37aaa8",
+   "source": "candidates",
+   "entry": "find_equal_tuple",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "37aaa8ece71ee5da",
+   "test_digest": "125626aa641e1607"
+  },
+  {
+   "id": "syn_mbpp_83_subcase_61da1a",
+   "source": "candidates",
+   "entry": "ascii_mod_value",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "61da1a5d7e39b063",
+   "test_digest": "446facdfef2d4e21"
+  },
+  {
+   "id": "syn_mbpp_87_simplify_a0721e",
+   "source": "candidates",
+   "entry": "merge_dictionaries_three",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a0721ecf46a9f805",
+   "test_digest": "6df219beb483511a"
+  },
+  {
+   "id": "syn_mbpp_87_subcase_a66f88",
+   "source": "candidates",
+   "entry": "merge_dictionaries_two",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a66f889d41c6392c",
+   "test_digest": "4b584bfe46707fad"
+  },
+  {
+   "id": "syn_mbpp_90_simplify_aa932d",
+   "source": "candidates",
+   "entry": "len_log",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "aa932d22d68e8cb5",
+   "test_digest": "ce072d103e54c1ef"
+  },
+  {
+   "id": "syn_mbpp_90_subcase_89a6ae",
+   "source": "candidates",
+   "entry": "len_log",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "89a6aeeb8443485c",
+   "test_digest": "88bcdc86945004b4"
+  },
+  {
+   "id": "syn_mbpp_91_simplify_4fcb95",
+   "source": "candidates",
+   "entry": "find_substring",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "4fcb95835017a6cb",
+   "test_digest": "a29c08a6e272141e"
+  },
+  {
+   "id": "syn_mbpp_91_subcase_a19921",
+   "source": "candidates",
+   "entry": "find_substring_indices",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a19921c68831c9cb",
+   "test_digest": "bd6888aca0830d9a"
   }
  ]
 }

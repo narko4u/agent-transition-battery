@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_7_complexity_c1713b",
+ "source": "candidates",
+ "entry": "find_char_long",
+ "spec": "Write find_char_long(s) that returns a list of all maximal runs of ASCII letters A-Z or a-z whose length is at least 4, in their original order. You must process s in a single left-to-right scan and may not use str.split, re, partition, filter, or any built-in that finds or splits words; use only indices/counters and append each completed qualifying word to the result. The result list is the only allowed auxiliary storage.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "c1713bc85546c29f",
+ "test_digest": "b95deb0aa2413aec",
+ "tests": "assert find_char_long('This is a test of words') == ['This', 'test', 'words']\nassert find_char_long('abc abcd abcde') == ['abcd', 'abcde']\nassert find_char_long('hello, world! Python3 rocks') == ['hello', 'world', 'Python', 'rocks']\nassert find_char_long('') == []\nassert find_char_long('a bb ccc dddd') == ['dddd']\nassert find_char_long('___ abcd___efgh') == ['abcd', 'efgh']",
+ "parent": "mbpp_7",
+ "operator": "complexity"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_307_subcase_80e858",
+ "source": "candidates",
+ "entry": "first_column",
+ "spec": "Write a function first_column(rows) that takes a tuple of tuples and returns a tuple containing the first item from each row, in order. If rows is empty, return an empty tuple. If any row is empty, raise ValueError. Do not modify the input.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "80e858f067fdff8e",
+ "test_digest": "1e1cb17374cd0093",
+ "tests": "assert first_column(()) == ()\nassert first_column(((1, 2), (3, 4))) == (1, 3)\nassert first_column((('a',), ('b', 'c'))) == ('a', 'b')\nassert first_column(((0,), (-1,))) == (0, -1)\nassert first_column(((True, False), (False, True))) == (True, False)\nassert first_column(((9, 8), (7, 6), (5, 4))) == (9, 7, 5)",
+ "parent": "mbpp_307",
+ "operator": "subcase"
+}

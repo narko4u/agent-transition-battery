@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_93_complexity_6244e0",
+ "band": "candidate",
+ "parent": "mbpp_93",
+ "operator": "complexity",
+ "entry": "power",
+ "spec": "Implement `power(a, b)` to return `a` raised to the integer exponent `b`. Do not use the `**` operator, the built-in `pow`, imports, or library math helpers. Compute the result yourself using binary exponentiation in a single loop with constant extra space and O(log |b|) multiplications; support negative exponents by returning the reciprocal.",
+ "reference": "def power(a, b):\n    if b == 0:\n        return 1\n    negative = b < 0\n    if negative:\n        b = -b\n    result = 1\n    base = a\n    while b > 0:\n        if b & 1:\n            result *= base\n        base *= base\n        b >>= 1\n    if negative:\n        return 1 / result\n    return result",
+ "tests": "assert power(2, 10) == 1024\nassert power(-3, 3) == -27\nassert power(5, 0) == 1\nassert power(2, -3) == 0.125\nassert power(0, 5) == 0\nassert power(1.5, 2) == 2.25",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "6244e02dc5dcf24c"
+}

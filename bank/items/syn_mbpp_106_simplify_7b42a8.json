@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_106_simplify_7b42a8",
+ "source": "candidates",
+ "entry": "add_lists",
+ "spec": "Write a function add_lists(tup, lst) that returns a new tuple containing all elements of the tuple tup followed by all elements of the list lst. The original inputs should not be modified.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "7b42a80194a70ad4",
+ "test_digest": "15a753fc200bc827",
+ "tests": "assert add_lists((1, 2), [3, 4]) == (1, 2, 3, 4)\nassert add_lists((), [1]) == (1,)\nassert add_lists(('a',), []) == ('a',)\nassert add_lists((1,), ['x', 2]) == (1, 'x', 2)\nassert add_lists((True,), [False]) == (True, False)\nassert add_lists((1, 2, 3), [4, 5, 6]) == (1, 2, 3, 4, 5, 6)",
+ "parent": "mbpp_106",
+ "operator": "simplify"
+}

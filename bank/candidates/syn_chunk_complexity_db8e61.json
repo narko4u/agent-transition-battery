@@ -1,0 +1,13 @@
+{
+ "id": "syn_chunk_complexity_db8e61",
+ "band": "candidate",
+ "parent": "chunk",
+ "operator": "complexity",
+ "entry": "chunk",
+ "spec": "Define chunk(seq, n) -> list of lists. Split seq into consecutive lists of length n, with the last list shorter if needed. n must be a positive int, otherwise raise ValueError. chunk([], 3) is []. The input may be any iterable and must be consumed in one pass only. Do not use slicing, len(), range(), enumerate(), zip(), list comprehensions, or itertools; use only O(1) auxiliary state besides the returned lists and the current chunk. The entry function is chunk.",
+ "reference": "def chunk(seq, n):\n    if type(n) is not int or n <= 0:\n        raise ValueError\n    it = iter(seq)\n    out = []\n    while True:\n        part = []\n        count = 0\n        while count < n:\n            try:\n                part.append(next(it))\n            except StopIteration:\n                if part:\n                    out.append(part)\n                return out\n            count += 1\n        out.append(part)\n",
+ "tests": "assert chunk([], 3) == []\nassert chunk([1, 2, 3, 4, 5], 2) == [[1, 2], [3, 4], [5]]\nassert chunk((1, 2, 3), 3) == [[1, 2, 3]]\nassert chunk(iter([1, 2, 3, 4]), 3) == [[1, 2, 3], [4]]\nassert chunk([1, 2], 1) == [[1], [2]]\nassert chunk(iter(()), 5) == []",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "db8e61dac70033ca"
+}

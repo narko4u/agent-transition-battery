@@ -1,0 +1,13 @@
+{
+ "id": "syn_is_palindrome_type_3c0404",
+ "band": "candidate",
+ "parent": "is_palindrome",
+ "operator": "type",
+ "entry": "first_mismatch",
+ "spec": "Write first_mismatch(text) -> tuple[int, int]. Consider only the ASCII letters and digits in text, comparing them case-insensitively from the outside inward. Return the original string indices of the first pair of kept characters, at equal distance from the ends, whose lowercase forms differ, as (left_index, right_index). If every compared pair matches, or fewer than two characters are kept, return (-1, -1).",
+ "reference": "def first_mismatch(text):\n    kept = []\n    for i, ch in enumerate(text):\n        if ('a' <= ch <= 'z') or ('A' <= ch <= 'Z') or ('0' <= ch <= '9'):\n            kept.append((i, ch.lower()))\n    left = 0\n    right = len(kept) - 1\n    while left < right:\n        if kept[left][1] != kept[right][1]:\n            return (kept[left][0], kept[right][0])\n        left += 1\n        right -= 1\n    return (-1, -1)",
+ "tests": "assert first_mismatch(\"\") == (-1, -1)\nassert first_mismatch(\"A man, a plan, a canal: Panama\") == (-1, -1)\nassert first_mismatch(\"aB, cA\") == (1, 4)\nassert first_mismatch(\"abc\") == (0, 2)\nassert first_mismatch(\"x\") == (-1, -1)\nassert first_mismatch(\"12-21\") == (-1, -1)",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "3c0404ce0df1dcc7"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_235_simplify_f86136",
+ "band": "candidate",
+ "parent": "mbpp_235",
+ "operator": "simplify",
+ "entry": "even_bit_set_number",
+ "spec": "Write a Python function `even_bit_set_number(n)` that treats `n` as an 8-bit value (0 <= n <= 255) and returns a new integer with all even bit positions (0, 2, 4, 6) forced to 1 while leaving odd bit positions unchanged.",
+ "reference": "def even_bit_set_number(n):\n    return n | 0x55",
+ "tests": "assert even_bit_set_number(0) == 85\nassert even_bit_set_number(1) == 85\nassert even_bit_set_number(2) == 87\nassert even_bit_set_number(64) == 85\nassert even_bit_set_number(128) == 213\nassert even_bit_set_number(255) == 255",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "f8613693c381e8af"
+}

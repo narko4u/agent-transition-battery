@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_2_constraints_37d4d7",
+ "band": "candidate",
+ "parent": "mbpp_2",
+ "operator": "constraints",
+ "entry": "similar_elements",
+ "spec": "Define `similar_elements(a, b)` to return a new list of the distinct values that appear in both input lists, sorted in ascending order. Treat `None` for either argument as an empty list; empty inputs produce `[]`. Duplicate values in either input must be ignored, negative and zero values are allowed, and the function should handle large inputs efficiently, for example by using set intersection.",
+ "reference": "def similar_elements(a, b):\n    if a is None:\n        a = []\n    if b is None:\n        b = []\n    return sorted(set(a) & set(b))",
+ "tests": "assert similar_elements([1,2,3], [2,3,4]) == [2,3]\nassert similar_elements([], [1,2,3]) == []\nassert similar_elements(None, [1,2]) == []\nassert similar_elements([1,1,2,2,3], [2,2,3,3,4]) == [2,3]\nassert similar_elements([-3,-1,0,2], [-1,0,4]) == [-1,0]\nassert similar_elements(list(range(10000)), list(range(5000, 15000))) == list(range(5000,10000))",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "37d4d7278b1437c4"
+}

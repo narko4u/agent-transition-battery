@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_93_type_06f7a2",
+ "band": "candidate",
+ "parent": "mbpp_93",
+ "operator": "type",
+ "entry": "power_digit_count",
+ "spec": "Write a function `power_digit_count(a, b)` that calculates a raised to the power b for a positive integer a and a non-negative integer b, and returns the number of decimal digits in the result. For example, 2**10 = 1024 has 4 digits, and any a**0 = 1 has 1 digit.",
+ "reference": "def power_digit_count(a, b):\n    return len(str(a ** b))\n",
+ "tests": "assert power_digit_count(2, 10) == 4\nassert power_digit_count(3, 0) == 1\nassert power_digit_count(10, 3) == 4\nassert power_digit_count(9, 5) == 5\nassert power_digit_count(1, 100) == 1\nassert power_digit_count(7, 4) == 4",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "06f7a2e580e86658"
+}

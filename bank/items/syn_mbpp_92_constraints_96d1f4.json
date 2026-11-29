@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_92_constraints_96d1f4",
+ "source": "candidates",
+ "entry": "is_undulating",
+ "spec": "Define `is_undulating(value)`, which returns True only when the input represents an undulating decimal number: after accepting an int (using its absolute value) or a string (stripped of surrounding whitespace and with an optional leading + or - ignored), the digit string must contain at least three digits, the first two digits must differ, and every digit from the third onward must equal the digit two positions before it; return False for None, empty strings, non-digit strings, and numbers with fewer than three digits.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "96d1f4f64a5c329c",
+ "test_digest": "fd081c00a2cf58cb",
+ "tests": "assert is_undulating(\"\") is False\nassert is_undulating(None) is False\nassert is_undulating(111) is False\nassert is_undulating(-121) is True\nassert is_undulating(\"1212121212121212121212121\") is True\nassert is_undulating(\"1234567890123456789012345\") is False",
+ "parent": "mbpp_92",
+ "operator": "constraints"
+}

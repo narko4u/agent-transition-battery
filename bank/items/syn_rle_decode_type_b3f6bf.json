@@ -1,0 +1,13 @@
+{
+ "id": "syn_rle_decode_type_b3f6bf",
+ "source": "candidates",
+ "entry": "rle_decode_runs",
+ "spec": "Write rle_decode_runs(s) -> list[tuple[str, int, int]]. Parse a run-length encoded string where each run is a letter followed by a positive decimal count. Return one tuple (letter, start_index, run_length) per encoded run, in order, where start_index is the 0-based starting position of that run in the fully decoded string and run_length is the count. The empty string returns []. A malformed input, including a missing count or a count of zero, raises ValueError.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b3f6bf7b12f220d8",
+ "test_digest": "e0ec529ca5e0e402",
+ "tests": "assert rle_decode_runs('') == []\nassert rle_decode_runs('a3b2') == [('a', 0, 3), ('b', 3, 2)]\nassert rle_decode_runs('Q1') == [('Q', 0, 1)]\nassert rle_decode_runs('a2a3') == [('a', 0, 2), ('a', 2, 3)]\nassert rle_decode_runs('x12y1') == [('x', 0, 12), ('y', 12, 1)]\nassert rle_decode_runs('m1n2o10') == [('m', 0, 1), ('n', 1, 2), ('o', 3, 10)]",
+ "parent": "rle_decode",
+ "operator": "type"
+}

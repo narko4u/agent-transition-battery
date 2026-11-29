@@ -1,0 +1,13 @@
+{
+ "id": "syn_parse_duration_type_329c52",
+ "source": "candidates",
+ "entry": "parse_duration",
+ "spec": "Write parse_duration(text) -> tuple[int, tuple[str, ...]]: parse an optional sequence of <int><unit> where unit is h, m or s, in that order, each at most once. Return a pair (total_seconds, units_present), where units_present is a tuple of the unit letters in the order they appeared. An empty string returns (0, ()). Any other form, including a bad unit, repeated unit, or out-of-order unit, raises ValueError.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "329c52412ecaa5ab",
+ "test_digest": "aa45bd106655658a",
+ "tests": "assert parse_duration(\"\") == (0, ())\nassert parse_duration(\"90s\") == (90, (\"s\",))\nassert parse_duration(\"2m\") == (120, (\"m\",))\nassert parse_duration(\"1h45s\") == (3645, (\"h\", \"s\"))\nassert parse_duration(\"1h30m45s\") == (5445, (\"h\", \"m\", \"s\"))\nassert parse_duration(\"0h0m0s\") == (0, (\"h\", \"m\", \"s\"))",
+ "parent": "parse_duration",
+ "operator": "type"
+}

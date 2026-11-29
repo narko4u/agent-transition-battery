@@ -1,0 +1,13 @@
+{
+ "id": "syn_chunk_constraints_a58318",
+ "band": "candidate",
+ "parent": "chunk",
+ "operator": "constraints",
+ "entry": "chunk",
+ "spec": "Write chunk(seq, n) -> list of lists. Split seq into consecutive lists of length n, with the last list shorter if needed. If seq is None or empty, return []. seq may contain duplicate values, negative numbers, or be large. n must be a positive int (not bool); otherwise raise ValueError.",
+ "reference": "def chunk(seq, n):\n    if isinstance(n, bool) or not isinstance(n, int) or n <= 0:\n        raise ValueError\n    if seq is None:\n        return []\n    return [list(seq[i:i+n]) for i in range(0, len(seq), n)]",
+ "tests": "assert chunk([], 3) == []\nassert chunk(None, 2) == []\nassert chunk([1, 1, 2, 2, 2], 2) == [[1, 1], [2, 2], [2]]\nassert chunk([-1, -2, -3, -4, -5], 3) == [[-1, -2, -3], [-4, -5]]\nassert chunk(list(range(1000)), 300) == [list(range(0, 300)), list(range(300, 600)), list(range(600, 900)), list(range(900, 1000))]\nassert chunk((1, 2, 3, 4, 5), 2) == [[1, 2], [3, 4], [5]]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "a58318e8d969a195"
+}

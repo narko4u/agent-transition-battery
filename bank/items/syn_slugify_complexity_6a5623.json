@@ -1,0 +1,13 @@
+{
+ "id": "syn_slugify_complexity_6a5623",
+ "source": "candidates",
+ "entry": "slugify",
+ "spec": "Write slugify(text) -> str. Lowercase ASCII A-Z to a-z; treat every character that is not an ASCII letter (A-Z/a-z) or digit (0-9) as a separator; collapse each maximal run of separators to one hyphen; omit leading/trailing hyphens; return '' if nothing remains. Implement it in one left-to-right pass without re, split, join on the input, strip, lower, isalnum, translate, or other built-ins that perform the slugification for you; you may use ord/chr, a result list, and a final ''.join(result).",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "6a562317eaee565d",
+ "test_digest": "65eac83c4b067954",
+ "tests": "assert slugify(\"Hello, World!\") == \"hello-world\"\nassert slugify(\"  --A__B??C  \") == \"a-b-c\"\nassert slugify(\"!!!\") == \"\"\nassert slugify(\"\") == \"\"\nassert slugify(\"X1_Y2\") == \"x1-y2\"\nassert slugify(\"\u00c4\u00d6\u00dc 123 caf\u00e9\") == \"123-caf\"",
+ "parent": "slugify",
+ "operator": "complexity"
+}

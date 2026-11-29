@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_407_subcase_c44f8c",
+ "band": "candidate",
+ "parent": "mbpp_407",
+ "operator": "subcase",
+ "entry": "next_bigger_single_swap",
+ "spec": "Write a function next_bigger_single_swap(n) that takes a positive integer n and returns the smallest integer greater than n obtainable by swapping exactly one pair of different digit positions in the decimal representation of n. If no such swap exists, return -1. The resulting number must not have a leading zero.",
+ "reference": "def next_bigger_single_swap(n):\n    s = str(n)\n    best = None\n    for i in range(len(s)):\n        for j in range(i + 1, len(s)):\n            if s[i] == s[j]:\n                continue\n            chars = list(s)\n            chars[i], chars[j] = chars[j], chars[i]\n            if chars[0] == '0':\n                continue\n            candidate = int(''.join(chars))\n            if candidate > n and (best is None or candidate < best):\n                best = candidate\n    return -1 if best is None else best",
+ "tests": "assert next_bigger_single_swap(12) == 21\nassert next_bigger_single_swap(123) == 132\nassert next_bigger_single_swap(321) == -1\nassert next_bigger_single_swap(102) == 120\nassert next_bigger_single_swap(111) == -1\nassert next_bigger_single_swap(534976) == 536974",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "c44f8c3d32a91a5d"
+}

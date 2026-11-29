@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_79_complexity_61046b",
+ "band": "candidate",
+ "parent": "mbpp_79",
+ "operator": "complexity",
+ "entry": "word_len",
+ "spec": "Write a Python function `word_len(word)` that returns True exactly when the length of `word` is odd, and False when it is even. To make the usual shortcut unacceptable, do not use `len()`, `sum()`, `enumerate()`, slicing, list/tuple conversion, or recursion. The function must make a single left-to-right pass over the input and use O(1) extra space.",
+ "reference": "def word_len(word):\n    odd = False\n    for _ in word:\n        odd = not odd\n    return odd\n",
+ "tests": "assert word_len(\"\") is False\nassert word_len(\"a\") is True\nassert word_len(\"ab\") is False\nassert word_len(\"abc\") is True\nassert word_len(\"hello\") is True\nassert word_len(\"worlds\") is False",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "61046ba62297fe27"
+}

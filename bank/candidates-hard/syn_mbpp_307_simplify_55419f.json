@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_307_simplify_55419f",
+ "band": "candidate",
+ "parent": "mbpp_307",
+ "operator": "simplify",
+ "entry": "colon_tuplex",
+ "spec": "Define a function `colon_tuplex(values, start, stop)` that returns the part of the tuple `values` from index `start` up to but not including index `stop`, using ordinary two-index tuple slicing. It does not need to handle a step argument.",
+ "reference": "def colon_tuplex(values, start, stop):\n    return values[start:stop]",
+ "tests": "assert colon_tuplex((1, 2, 3, 4), 0, 1) == (1,)\nassert colon_tuplex((1, 2, 3, 4), 2, 4) == (3, 4)\nassert colon_tuplex((1, 2, 3, 4), 1, 3) == (2, 3)\nassert colon_tuplex((1, 2, 3), 0, 3) == (1, 2, 3)\nassert colon_tuplex((1, 2, 3), 1, 1) == ()\nassert colon_tuplex((), 0, 0) == ()",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "55419f9bef80ac7a"
+}

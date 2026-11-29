@@ -1,0 +1,13 @@
+{
+ "id": "syn_rotate_type_4108f6",
+ "band": "candidate",
+ "parent": "rotate",
+ "operator": "type",
+ "entry": "rotate_indices",
+ "spec": "Write rotate_indices(items, k) -> list. Rotate the sequence right by k places (a negative k rotates left, and k may exceed the length), but instead of returning the rotated values, return the list of original indices of the elements in their new positions: result[i] is the index in items of the element that ends up at position i. An empty sequence returns [].",
+ "reference": "def rotate_indices(items, k):\n    n = len(items)\n    if n == 0:\n        return []\n    k %= n\n    return [(i - k) % n for i in range(n)]\n",
+ "tests": "assert rotate_indices([10,20,30,40],1)==[3,0,1,2]\nassert rotate_indices([1,2,3],-1)==[1,2,0]\nassert rotate_indices([1,2,3],5)==[1,2,0]\nassert rotate_indices([],3)==[]\nassert rotate_indices([7],100)==[0]\nassert rotate_indices(['a','b','c','d','e'],-2)==[2,3,4,0,1]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "4108f683b412ace7"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_64_type_07dbcc",
+ "band": "candidate",
+ "parent": "mbpp_64",
+ "operator": "type",
+ "entry": "subject_marks",
+ "spec": "Write a function subject_marks(records) that takes a list of (item, score) tuples and returns a list of the original 0-based indices ordered by increasing score; when scores tie, preserve the original index order. Do not return the tuples themselves.",
+ "reference": "def subject_marks(records):\n    return [i for i, _ in sorted(enumerate(records), key=lambda pair: pair[1][1])]\n",
+ "tests": "assert subject_marks([]) == []\nassert subject_marks([('a', 3)]) == [0]\nassert subject_marks([('a', 3), ('b', 1), ('c', 2)]) == [1, 2, 0]\nassert subject_marks([('a', 2), ('b', 2), ('c', 1)]) == [2, 0, 1]\nassert subject_marks([('x', -1), ('y', 0), ('z', -1)]) == [0, 2, 1]\nassert subject_marks([('math', 90), ('art', 85), ('chem', 90), ('bio', 70)]) == [3, 1, 0, 2]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "07dbcc358689578b"
+}

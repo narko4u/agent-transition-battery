@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_106_subcase_99b43a",
+ "source": "candidates",
+ "entry": "append_list_to_tuple",
+ "spec": "Define `append_list_to_tuple(tup, lst)` that returns a new tuple containing the elements of `tup` followed by the elements of `lst` in order. It should not modify either argument and should work for empty inputs as well.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "99b43abcffe5f116",
+ "test_digest": "ac5702d685bcbd76",
+ "tests": "assert append_list_to_tuple((1, 2), [3, 4]) == (1, 2, 3, 4)\nassert append_list_to_tuple((), [1]) == (1,)\nassert append_list_to_tuple((1,), []) == (1,)\nassert append_list_to_tuple((\"a\", \"b\"), [\"c\"]) == (\"a\", \"b\", \"c\")\nassert append_list_to_tuple((1, 2), [2, 1]) == (1, 2, 2, 1)\nassert append_list_to_tuple((None,), [False]) == (None, False)",
+ "parent": "mbpp_106",
+ "operator": "subcase"
+}

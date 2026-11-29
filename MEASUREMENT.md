@@ -333,3 +333,37 @@ a memory, they are an index of one task each.
 One incidental measurement worth keeping: identical code scored 13/20 on tasks 0-20 and 17/20 on tasks 20-40
 of the same family. Twenty-task blocks differ by twenty points in difficulty, which is the quantitative case
 for the evaluation bank.
+
+## Synthesis: difficulty is not linguistic
+
+Two synthesis passes attempted to fill the empty middle band. Both failed in the same direction.
+
+| direction | parents | accepted | seed solved | landed |
+|---|---|---|---|---|
+| extend easy parents, four operators | 60 | 109 of 111 | 108 of 111 (0.973) | all easy |
+| descend from hard parents, three operators | 45 | 70 of 70 | 67 of 70 (0.957) | all easy |
+
+Final bank distribution after 644 items: 529 easy, 110 hard, 5 middle.
+
+The operators were not careless. Easy parents were made harder by adding explicit edge cases, changing the
+return type, forbidding the obvious route and composing two steps. Hard parents were made easier by removing
+one source of difficulty, reducing to the natural sub-case and shrinking the input domain. In both directions
+roughly ninety-six per cent came back inside the seed's comfort zone.
+
+The explanation is in the earlier devpool audit: seventy-nine of eighty-seven failures are wrong algorithms
+rather than formatting. Difficulty in this family lives in whether the model knows the algorithm, and wording
+does not change that. A task either needs an idea the model has or it does not. Rewording moves the prose and
+leaves the idea where it was.
+
+Two consequences worth stating plainly.
+
+A middle band cannot be manufactured by rewording public benchmark tasks. It needs items whose algorithm sits
+at the edge of the model's knowledge, which means a generator that knows the algorithm and can control its
+complexity, not one that knows the wording.
+
+And a middle band is not required to measure progress. The 110 hard items support a continuous metric instead
+of a binary one: partial credit from the tests that pass, and attempts-to-solve over k samples. A route that
+moves partial credit on tasks the model fails outright is showing a real gradient, which is exactly the signal
+a saturated easy band cannot give.
+
+Recorded so the next synthesis attempt starts from the algorithm, not the adjectives.

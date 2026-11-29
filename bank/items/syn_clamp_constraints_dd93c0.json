@@ -1,0 +1,13 @@
+{
+ "id": "syn_clamp_constraints_dd93c0",
+ "source": "candidates",
+ "entry": "clamp",
+ "spec": "Write clamp(x, lo, hi) -> number, list, or None. Raise ValueError when lo > hi. If x is None, return None. If x is an empty list, return []. If x is a list of numbers, return a new list where each value is limited to the inclusive range [lo, hi], preserving order and duplicate values. If x is a number, return it limited to [lo, hi]. Handle negative bounds, duplicate input values, and very large integers.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "dd93c0601de8a5b4",
+ "test_digest": "d608b33543d9a4e2",
+ "tests": "assert clamp(5, 1, 10) == 5\nassert clamp(-5, -3, 2) == -3\nassert clamp([], 0, 1) == []\nassert clamp(None, 0, 1) is None\nassert clamp([2, 2, -5, 10], 0, 3) == [2, 2, 0, 3]\nassert clamp(10**100, -(10**50), 10**50) == 10**50",
+ "parent": "clamp",
+ "operator": "constraints"
+}

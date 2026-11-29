@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_96_complexity_e0efd6",
+ "band": "candidate",
+ "parent": "mbpp_96",
+ "operator": "complexity",
+ "entry": "divisor",
+ "spec": "Write a function divisor(n) that returns the number of positive divisors of a positive integer n. The solution must make a single pass over candidate divisors up to the square root, use only constant extra space (a few integer variables), and avoid imports, collections/Counter, precomputed divisor lists, factorization tables, or built-ins that compute the answer for you.",
+ "reference": "def divisor(n):\n    count = 0\n    i = 1\n    while i * i <= n:\n        if n % i == 0:\n            if i * i == n:\n                count += 1\n            else:\n                count += 2\n        i += 1\n    return count\n",
+ "tests": "assert divisor(1) == 1\nassert divisor(2) == 2\nassert divisor(12) == 6\nassert divisor(36) == 9\nassert divisor(97) == 2\nassert divisor(100) == 9",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "e0efd62dfa7127cf"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_64_constraints_fa51c7",
+ "source": "candidates",
+ "entry": "subject_marks",
+ "spec": "Write the function subject_marks(items) that returns a new list of the given (name, score) tuples sorted by score ascending, using stable sorting so tuples with equal scores keep their original relative order. If items is None, return []; if items is empty, return []. Scores may be negative, duplicate scores are allowed, and the function should handle large input lists efficiently without modifying the input list.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "fa51c7c0cbb4bb06",
+ "test_digest": "ec58152a97292b5e",
+ "tests": "assert subject_marks([]) == []\nassert subject_marks(None) == []\nassert subject_marks([('a', 2), ('b', 1), ('c', 2), ('d', 1)]) == [('b', 1), ('d', 1), ('a', 2), ('c', 2)]\nassert subject_marks([('x', -5), ('y', 0), ('z', -10)]) == [('z', -10), ('x', -5), ('y', 0)]\nassert subject_marks([('q', -1), ('r', 3), ('s', -1), ('t', 3)]) == [('q', -1), ('s', -1), ('r', 3), ('t', 3)]\nassert subject_marks([(i, -i) for i in range(1000)]) == [(i, -i) for i in range(999, -1, -1)]",
+ "parent": "mbpp_64",
+ "operator": "constraints"
+}

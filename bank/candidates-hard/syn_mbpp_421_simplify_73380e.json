@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_421_simplify_73380e",
+ "band": "candidate",
+ "parent": "mbpp_421",
+ "operator": "simplify",
+ "entry": "concatenate_tuple",
+ "spec": "Write a function `concatenate_tuple(items, delimiter)` that joins a tuple of strings using the given string delimiter and returns the resulting string. The tuple may be empty; all tuple elements and the delimiter are guaranteed to be strings.",
+ "reference": "def concatenate_tuple(items, delimiter):\n    return delimiter.join(items)\n",
+ "tests": "assert concatenate_tuple((\"a\", \"b\", \"c\"), \"-\") == \"a-b-c\"\nassert concatenate_tuple((), \"-\") == \"\"\nassert concatenate_tuple((\"hello\",), \",\") == \"hello\"\nassert concatenate_tuple((\"x\", \"y\"), \"\") == \"xy\"\nassert concatenate_tuple((\"one\", \"two\", \"three\"), \"::\") == \"one::two::three\"\nassert concatenate_tuple((\"\", \"a\", \"\"), \",\") == \",a,\"",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "73380e133be333fb"
+}

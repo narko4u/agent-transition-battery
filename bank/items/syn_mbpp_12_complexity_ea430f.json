@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_12_complexity_ea430f",
+ "source": "candidates",
+ "entry": "sort_matrix",
+ "spec": "Write a function `sort_matrix(matrix)` that sorts the rows of a matrix in ascending order by the sum of each row. The sort must be stable for rows with equal sums and must be performed in place using only constant extra space; do not use `sorted`, `sum`, or any other built-in that performs the ordering or row-summing for you. Return the same matrix object after sorting it.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "ea430f824d423d6c",
+ "test_digest": "cb3250bc21367b66",
+ "tests": "assert sort_matrix([[3, 1], [1, 1], [2, 2]]) == [[1, 1], [3, 1], [2, 2]]\nassert sort_matrix([[5], [1, 2], [0, 0, 0], [-1, 0]]) == [[-1, 0], [0, 0, 0], [1, 2], [5]]\nassert sort_matrix([]) == []\nassert sort_matrix([[]]) == [[]]\nassert sort_matrix([[1, -1], [2, -2], [3, -3]]) == [[1, -1], [2, -2], [3, -3]]\nassert sort_matrix([[4, 1], [2], [1, 1, 1], [3, 0]]) == [[2], [1, 1, 1], [3, 0], [4, 1]]",
+ "parent": "mbpp_12",
+ "operator": "complexity"
+}

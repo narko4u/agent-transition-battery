@@ -1,0 +1,13 @@
+{
+ "id": "syn_median_type_350d0f",
+ "source": "candidates",
+ "entry": "middle_indices",
+ "spec": "Write middle_indices(nums) -> tuple[int, ...]. Return the 0-based indices of the element(s) that would be the median if nums were sorted in ascending order. For odd length, return a 1-tuple containing the index of the median element. For even length, return a 2-tuple containing the indices of the two middle elements, lower median first. Assume all numbers in nums are distinct. An empty sequence raises ValueError.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "350d0f444950e488",
+ "test_digest": "0af15741f2d35a18",
+ "tests": "assert middle_indices([3, 1, 2]) == (2,)\nassert middle_indices([40, 10, 30, 20]) == (3, 2)\nassert middle_indices([5]) == (0,)\nassert middle_indices([-3, -1, -2]) == (2,)\nassert middle_indices([2, 4, 6, 8, 10]) == (2,)\nassert middle_indices([100, -100, 0, 50, -50, 25]) == (2, 5)",
+ "parent": "median",
+ "operator": "type"
+}

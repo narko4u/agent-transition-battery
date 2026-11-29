@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_74_constraints_398b8b",
+ "band": "candidate",
+ "parent": "mbpp_74",
+ "operator": "constraints",
+ "entry": "is_samepatterns",
+ "spec": "Define is_samepatterns(seq, patterns) to return True exactly when both arguments are not None, have equal length, and have the same equality pattern: for every pair of indices i and j, seq[i] == seq[j] if and only if patterns[i] == patterns[j]. Empty inputs are valid and match another empty input; None returns False; duplicate values, negative numbers, and large inputs must be handled correctly, ideally in linear time.",
+ "reference": "def is_samepatterns(seq, patterns):\n    if seq is None or patterns is None:\n        return False\n    if len(seq) != len(patterns):\n        return False\n    seq_to_pat = {}\n    pat_to_seq = {}\n    for s, p in zip(seq, patterns):\n        if s in seq_to_pat:\n            if seq_to_pat[s] != p:\n                return False\n        else:\n            seq_to_pat[s] = p\n        if p in pat_to_seq:\n            if pat_to_seq[p] != s:\n                return False\n        else:\n            pat_to_seq[p] = s\n    return True",
+ "tests": "assert is_samepatterns([], []) is True\nassert is_samepatterns(None, [1]) is False\nassert is_samepatterns([1, 1, 2], ['a', 'a', 'b']) is True\nassert is_samepatterns([-1, -1, -2], ['a', 'b', 'b']) is False\nassert is_samepatterns([-1, 2, -1], ['x', 'y', 'x']) is True\nassert is_samepatterns(list(range(1000)), list(range(1000))) is True",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "398b8b2b19a034a3"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_398_simplify_ed5f4d",
+ "source": "candidates",
+ "entry": "sum_of_digits",
+ "spec": "Write a function `sum_of_digits` that takes a single non-negative integer and returns the sum of its decimal digits. For 0, return 0.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "ed5f4d7674071f62",
+ "test_digest": "b325e72014a457c3",
+ "tests": "assert sum_of_digits(0) == 0\nassert sum_of_digits(7) == 7\nassert sum_of_digits(123) == 6\nassert sum_of_digits(909) == 18\nassert sum_of_digits(1000) == 1\nassert sum_of_digits(987654321) == 45",
+ "parent": "mbpp_398",
+ "operator": "simplify"
+}

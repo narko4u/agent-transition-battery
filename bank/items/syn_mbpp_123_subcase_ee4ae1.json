@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_123_subcase_ee4ae1",
+ "source": "candidates",
+ "entry": "proper_divisor_sums",
+ "spec": "Write a function `proper_divisor_sums(limit)` that returns a list `s` of length `limit + 1`, where `s[i]` is the sum of all positive proper divisors of `i` (divisors strictly less than `i`). Set `s[0] = 0` and `s[1] = 0`. If `limit` is negative, return an empty list. The solution should use an efficient sieve-like approach suitable for limits up to 100000.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "ee4ae18155774fc7",
+ "test_digest": "7766e1453190d086",
+ "tests": "assert proper_divisor_sums(-1) == []\nassert proper_divisor_sums(0) == [0]\nassert proper_divisor_sums(1) == [0, 0]\nassert proper_divisor_sums(6) == [0, 0, 1, 1, 3, 1, 6]\nassert proper_divisor_sums(10)[10] == 8\nassert proper_divisor_sums(30)[30] == 42",
+ "parent": "mbpp_123",
+ "operator": "subcase"
+}

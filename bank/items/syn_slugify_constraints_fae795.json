@@ -1,0 +1,13 @@
+{
+ "id": "syn_slugify_constraints_fae795",
+ "source": "candidates",
+ "entry": "slugify",
+ "spec": "Write slugify(text) -> str. Treat None as empty and convert any non-string input with str(text) before processing. Lowercase the result, replace every maximal run of characters that are not ASCII letters or digits with a single hyphen, strip leading and trailing hyphens, and return '' when nothing remains. Thus empty input and None return '', duplicate values such as 'dup dup' become 'dup-dup', repeated separators collapse, negative numbers such as -42 become '42', and large inputs are handled in linear time.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "fae7950e93e06f95",
+ "test_digest": "6252eee97726ceaa",
+ "tests": "assert slugify('') == ''\nassert slugify(None) == ''\nassert slugify('Hello, World!!') == 'hello-world'\nassert slugify('dup dup---x__x') == 'dup-dup-x-x'\nassert slugify(-42) == '42'\nassert slugify('Z'*10000 + '---' + 'Z'*10000) == 'z'*10000 + '-' + 'z'*10000",
+ "parent": "slugify",
+ "operator": "constraints"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_17_constraints_ea01cc",
+ "band": "candidate",
+ "parent": "mbpp_17",
+ "operator": "constraints",
+ "entry": "square_perimeter",
+ "spec": "Define `square_perimeter(sides)` to compute the total perimeter of one or more squares. `sides` may be a single number, a list or tuple of numbers, or `None`; treat `None` and an empty list/tuple as total perimeter 0. Every occurrence in a list/tuple counts separately, so duplicate side lengths are included. Negative side lengths are ignored (treated as zero). Return 4 times the sum of the remaining side lengths, and support large integer inputs.",
+ "reference": "def square_perimeter(sides):\n    if sides is None:\n        return 0\n    if isinstance(sides, (int, float)):\n        if sides <= 0:\n            return 0\n        return 4 * sides\n    total = 0\n    for side in sides:\n        if side > 0:\n            total += side\n    return 4 * total\n",
+ "tests": "assert square_perimeter(3) == 12\nassert square_perimeter(None) == 0\nassert square_perimeter([]) == 0\nassert square_perimeter([2, 2, 5]) == 36\nassert square_perimeter([4, -1, 2]) == 24\nassert square_perimeter(10**12) == 4000000000000",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "ea01cc1fe498ca2d"
+}

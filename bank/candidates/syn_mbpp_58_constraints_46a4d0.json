@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_58_constraints_46a4d0",
+ "band": "candidate",
+ "parent": "mbpp_58",
+ "operator": "constraints",
+ "entry": "opposite_signs",
+ "spec": "Define `opposite_signs(a=None, b=None)` returning True only when both arguments are integers excluding booleans and exactly one is strictly positive while the other is strictly negative; otherwise return False. This handles empty/missing input, None, duplicate or equal values including zero, negative numbers, and very large integers without relying on multiplication.",
+ "reference": "def opposite_signs(a=None, b=None):\n    if isinstance(a, bool) or isinstance(b, bool):\n        return False\n    if not isinstance(a, int) or not isinstance(b, int):\n        return False\n    return (a > 0 and b < 0) or (a < 0 and b > 0)\n",
+ "tests": "assert opposite_signs(-5, 10) is True\nassert opposite_signs(10**100, -(10**100)) is True\nassert opposite_signs(-7, -7) is False\nassert opposite_signs(0, 0) is False\nassert opposite_signs() is False\nassert opposite_signs(None, -3) is False",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "46a4d00a77dcc8b0"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_69_type_46e31b",
+ "source": "candidates",
+ "entry": "is_sublist_indices",
+ "spec": "Write a function `is_sublist_indices(seq, sub)` that returns a tuple of every starting index where `sub` occurs as a contiguous sublist within `seq`, including overlapping occurrences. If `sub` is empty, it occurs at every boundary position and the result should be `tuple(range(len(seq) + 1))`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "46e31b04df9cea64",
+ "test_digest": "2389e86c6862d5b8",
+ "tests": "assert is_sublist_indices([1, 2, 3, 4, 3, 4], [3, 4]) == (2, 4)\nassert is_sublist_indices([1, 2, 3], [4]) == ()\nassert is_sublist_indices([1, 1, 1, 1], [1, 1]) == (0, 1, 2)\nassert is_sublist_indices([], []) == (0,)\nassert is_sublist_indices([1, 2, 1, 2, 1], [1, 2, 1]) == (0, 2)\nassert is_sublist_indices([], [1]) == ()",
+ "parent": "mbpp_69",
+ "operator": "type"
+}

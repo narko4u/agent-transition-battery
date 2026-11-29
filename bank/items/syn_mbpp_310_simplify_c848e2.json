@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_310_simplify_c848e2",
+ "source": "candidates",
+ "entry": "list_to_tuple",
+ "spec": "Write a function named `list_to_tuple` that takes a list of characters and returns a tuple containing the same characters in the same order. This is a simplified version of converting a string to a tuple because the input is already a list, removing the need to treat a string as an iterable of characters.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "c848e228cede2243",
+ "test_digest": "2a2191edf7730ffa",
+ "tests": "assert list_to_tuple([]) == ()\nassert list_to_tuple(['a']) == ('a',)\nassert list_to_tuple(['a', 'b']) == ('a', 'b')\nassert list_to_tuple(['x', 'y', 'z']) == ('x', 'y', 'z')\nassert list_to_tuple([' ']) == (' ',)\nassert list_to_tuple(['1', '2', '3']) == ('1', '2', '3')",
+ "parent": "mbpp_310",
+ "operator": "simplify"
+}

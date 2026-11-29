@@ -1,0 +1,13 @@
+{
+ "id": "syn_merge_intervals_constraints_01a437",
+ "source": "candidates",
+ "entry": "merge_intervals",
+ "spec": "Write merge_intervals(intervals) -> list. Each interval is a two-item sequence [start, end] with start <= end. Treat intervals=None as empty input and return []; an empty list also returns []. Merge all overlapping and touching intervals, collapse duplicate or nested intervals, allow negative coordinates, and return the merged intervals sorted by start as lists. The function must handle large inputs efficiently, so avoid quadratic merging.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "01a437e65fb4bae1",
+ "test_digest": "3c2e2d88642a6222",
+ "tests": "assert merge_intervals([]) == []\nassert merge_intervals(None) == []\nassert merge_intervals([[1, 2], [1, 2], [2, 3]]) == [[1, 3]]\nassert merge_intervals([[-5, -3], [-4, -2], [-1, 0]]) == [[-5, -2], [-1, 0]]\nassert merge_intervals([[5, 7], [1, 2], [2, 4], [6, 9], [-2, 0]]) == [[-2, 0], [1, 4], [5, 9]]\nassert merge_intervals([[i, i + 1] for i in range(10000)]) == [[0, 10000]]",
+ "parent": "merge_intervals",
+ "operator": "constraints"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_305_subcase_0522d5",
+ "source": "candidates",
+ "entry": "nth_p_word",
+ "spec": "Define a function nth_p_word(words, n) that returns the n-th (1-based) string in words whose first character is 'p' or 'P'. Ignore non-string entries and empty strings. If n is not a positive integer, or if there are fewer than n matching words, return None.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "0522d5cdda86c72d",
+ "test_digest": "839f18c6ead06da8",
+ "tests": "assert nth_p_word([\"apple\", \"pear\", \"plum\", \"fig\"], 1) == \"pear\"\nassert nth_p_word([\"apple\", \"pear\", \"plum\", \"fig\"], 2) == \"plum\"\nassert nth_p_word([\"apple\", \"pear\", \"plum\", \"fig\"], 3) is None\nassert nth_p_word([\"Piano\", \"apple\", \"PENCIL\", \"paper\"], 2) == \"PENCIL\"\nassert nth_p_word([], 1) is None\nassert nth_p_word([\"pear\", 42, \"\", \"Plum\"], 2) == \"Plum\"",
+ "parent": "mbpp_305",
+ "operator": "subcase"
+}

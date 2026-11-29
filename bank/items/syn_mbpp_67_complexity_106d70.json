@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_67_complexity_106d70",
+ "source": "candidates",
+ "entry": "bell_number",
+ "spec": "Write a function bell_number(n) that returns the n-th Bell number, with B_0 = 1. To keep the route non-obvious, compute it by advancing one row of the Bell triangle per step, left-to-right, in a single pass per row: start with [1], and for each step build the next row whose first value is the previous row's last value and whose remaining values are the running sum of the new row's previous value plus the previous row's corresponding value. Do not use factorial, binomial, Stirling-number formulas, math.comb, itertools, functools, recursion/memoisation, or precomputed Bell tables; auxiliary storage should be only the current triangle row.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "106d70b793eaa3a2",
+ "test_digest": "f7ef8e8c19456bd9",
+ "tests": "assert bell_number(0) == 1\nassert bell_number(1) == 1\nassert bell_number(2) == 2\nassert bell_number(3) == 5\nassert bell_number(10) == 115975\nassert bell_number(15) == 1382958545",
+ "parent": "mbpp_67",
+ "operator": "complexity"
+}

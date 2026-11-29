@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_65_type_b9cee8",
+ "source": "candidates",
+ "entry": "recursive_list_max_path",
+ "spec": "Write `recursive_list_max_path(data)`, which takes an arbitrarily nested list of integers, possibly containing empty lists. It should return a tuple `(maximum, path)`, where `maximum` is the largest integer found and `path` is the list of indices from the outer list to the first occurrence of that maximum in depth-first left-to-right order. If the nested structure contains no integers, return `(None, [])`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b9cee843125c98a1",
+ "test_digest": "87f7b9781fbfd35a",
+ "tests": "assert recursive_list_max_path([1, 2, 3]) == (3, [2])\nassert recursive_list_max_path([[1, 9], [9, 2]]) == (9, [0, 1])\nassert recursive_list_max_path([]) == (None, [])\nassert recursive_list_max_path([[], [-5, [-10, -3]], []]) == (-3, [1, 1, 1])\nassert recursive_list_max_path([[7], 7, [7]]) == (7, [0, 0])\nassert recursive_list_max_path([[-1], [-2, [-3]], -4]) == (-1, [0, 0])",
+ "parent": "mbpp_65",
+ "operator": "type"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_407_simplify_4a3168",
+ "source": "candidates",
+ "entry": "rearrange_bigger",
+ "spec": "Write a function rearrange_bigger(n) that returns the next larger integer formed by rearranging the decimal digits of n, assuming all digits of n are distinct. If no larger rearrangement of the digits exists, return -1. For example, rearrange_bigger(123) returns 132, while rearrange_bigger(321) returns -1.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "4a316872c8a2d3e3",
+ "test_digest": "04bda9be371109d2",
+ "tests": "assert rearrange_bigger(12) == 21\nassert rearrange_bigger(21) == -1\nassert rearrange_bigger(123) == 132\nassert rearrange_bigger(132) == 213\nassert rearrange_bigger(120) == 201\nassert rearrange_bigger(987654) == -1",
+ "parent": "mbpp_407",
+ "operator": "simplify"
+}

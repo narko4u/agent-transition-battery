@@ -1,0 +1,13 @@
+{
+ "id": "syn_is_palindrome_complexity_3e27a1",
+ "band": "candidate",
+ "parent": "is_palindrome",
+ "operator": "complexity",
+ "entry": "is_palindrome",
+ "spec": "Implement is_palindrome(text) -> bool that returns True when the sequence of ASCII letters and digits in text, compared case-insensitively, reads the same forwards and backwards; ignore every character that is not an ASCII letter or digit and treat an empty relevant sequence as True. The intended solution must use a single inward two-index scan with O(1) extra space, must not build a filtered or normalized copy, and must avoid slicing, reversed(), join(), filter(), or whole-string case conversion.",
+ "reference": "def is_ascii_alnum(ch):\n    o = ord(ch)\n    return (48 <= o <= 57) or (65 <= o <= 90) or (97 <= o <= 122)\n\ndef lower_ascii(ch):\n    o = ord(ch)\n    if 65 <= o <= 90:\n        return chr(o + 32)\n    return ch\n\ndef is_palindrome(text):\n    i = 0\n    j = len(text) - 1\n    while i < j:\n        while i < j and not is_ascii_alnum(text[i]):\n            i += 1\n        while i < j and not is_ascii_alnum(text[j]):\n            j -= 1\n        if i < j:\n            if lower_ascii(text[i]) != lower_ascii(text[j]):\n                return False\n            i += 1\n            j -= 1\n    return True",
+ "tests": "assert is_palindrome('') is True\nassert is_palindrome('A man, a plan, a canal: Panama') is True\nassert is_palindrome('race a car') is False\nassert is_palindrome(\"No 'x' in Nixon\") is True\nassert is_palindrome('12,21') is True\nassert is_palindrome('abc\u00e9 cba') is True",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "3e27a1efd3d14dc5"
+}

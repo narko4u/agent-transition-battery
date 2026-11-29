@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_265_subcase_601627",
+ "band": "candidate",
+ "parent": "mbpp_265",
+ "operator": "subcase",
+ "entry": "split_pairs",
+ "spec": "Write a function `split_pairs` that takes a list and returns a new list containing consecutive two-element sublists. If the input has an odd number of elements, the final sublist contains the single remaining element. The input list must not be modified.",
+ "reference": "def split_pairs(items):\n    result = []\n    for i in range(0, len(items), 2):\n        result.append(items[i:i+2])\n    return result",
+ "tests": "assert split_pairs([]) == []\nassert split_pairs([1]) == [[1]]\nassert split_pairs([1, 2]) == [[1, 2]]\nassert split_pairs([1, 2, 3]) == [[1, 2], [3]]\nassert split_pairs(['a', 'b', 'c', 'd']) == [['a', 'b'], ['c', 'd']]\nassert split_pairs([None, False, 0]) == [[None, False], [0]]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "601627278d317d4a"
+}

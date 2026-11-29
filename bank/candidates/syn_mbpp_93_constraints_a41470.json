@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_93_constraints_a41470",
+ "band": "candidate",
+ "parent": "mbpp_93",
+ "operator": "constraints",
+ "entry": "power",
+ "spec": "Define a function `power(pairs)` that calculates powers from an input collection of `(a, b)` pairs and returns a list of `a ** b` values in the same order. If `pairs` is None or empty, return `[]`. Skip any input item that is None or any pair whose base or exponent is None. Do not remove duplicate pairs; duplicate values should appear as duplicate results. Negative exponents are allowed and follow Python's normal float exponentiation, and large exponents should work by using Python's built-in `**` operation.",
+ "reference": "def power(pairs):\n    if pairs is None:\n        return []\n    result = []\n    for pair in pairs:\n        if pair is None:\n            continue\n        try:\n            base, exponent = pair\n        except (TypeError, ValueError):\n            continue\n        if base is None or exponent is None:\n            continue\n        result.append(base ** exponent)\n    return result",
+ "tests": "assert power([]) == []\nassert power(None) == []\nassert power([(2, 3), (2, 3)]) == [8, 8]\nassert power([(-2, 3), (-2, -2)]) == [-8, 0.25]\nassert power([(10, 100)]) == [10 ** 100]\nassert power([(2, None), None, (None, 3), (5, 0)]) == [1]",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "a4147078228fe91b"
+}

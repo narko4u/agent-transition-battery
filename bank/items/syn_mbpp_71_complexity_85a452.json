@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_71_complexity_85a452",
+ "source": "candidates",
+ "entry": "comb_sort",
+ "spec": "Implement `comb_sort(nums)` which sorts a list of comparable elements in place using the comb-sort algorithm (shrinking gap, compare/swap at distance gap) and returns the same list object. The function must use O(1) auxiliary space, must not copy the whole list, and must not call built-in sorting or heap helpers such as sorted, list.sort, heapq, or min/max-based selection; handle empty lists, duplicates, and already sorted inputs.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "85a4525852c35a06",
+ "test_digest": "61034b18647be743",
+ "tests": "assert comb_sort([]) == []\nassert comb_sort([7]) == [7]\nassert comb_sort([3, 1, 2]) == [1, 2, 3]\nassert comb_sort([5, -1, 5, 0, 5]) == [-1, 0, 5, 5, 5]\nassert comb_sort([9, 8, 7, 6, 5, 4, 3, 2, 1]) == [1, 2, 3, 4, 5, 6, 7, 8, 9]\nassert (a := [4, 2, 3, 1]) == [4, 2, 3, 1] and comb_sort(a) is a and a == [1, 2, 3, 4]",
+ "parent": "mbpp_71",
+ "operator": "complexity"
+}

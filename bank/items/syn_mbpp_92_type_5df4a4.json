@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_92_type_5df4a4",
+ "source": "candidates",
+ "entry": "is_undulating",
+ "spec": "Write a function `is_undulating(n)` that determines whether the decimal representation of the non-negative integer `n` is undulating: it must have at least three digits and alternate between two distinct digits. Instead of returning just a boolean, return a tuple `(True, (a, b))` when it is undulating, where `a` and `b` are the two alternating digits in the order they first appear, or `(False, None)` otherwise.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "5df4a4b4a199b0c4",
+ "test_digest": "faaccdbf2ac84774",
+ "tests": "assert is_undulating(1212) == (True, (1, 2))\nassert is_undulating(909) == (True, (9, 0))\nassert is_undulating(212) == (True, (2, 1))\nassert is_undulating(123) == (False, None)\nassert is_undulating(111) == (False, None)\nassert is_undulating(12) == (False, None)",
+ "parent": "mbpp_92",
+ "operator": "type"
+}

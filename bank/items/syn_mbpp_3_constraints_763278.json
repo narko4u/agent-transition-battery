@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_3_constraints_763278",
+ "source": "candidates",
+ "entry": "is_not_prime",
+ "spec": "Define `is_not_prime(numbers)` where `numbers` is either None or an iterable of integers. Return a new list containing every integer from `numbers` that is not prime, preserving original order and duplicate values. Treat None and an empty iterable as returning `[]`. Every integer less than or equal to 1, including negative numbers, is considered non-prime. For positive integers greater than 1, use primality testing that works for large values such as 10**12, with trial division only up to the integer square root.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "76327847894586c0",
+ "test_digest": "ffe49b3cf4a24c56",
+ "tests": "assert is_not_prime([]) == []\nassert is_not_prime(None) == []\nassert is_not_prime([2, 3, 5, 7, 11]) == []\nassert is_not_prime([4, 4, 9, 4, 15]) == [4, 4, 9, 4, 15]\nassert is_not_prime([-7, -1, 0, 1, 2, 13, 15, 21]) == [-7, -1, 0, 1, 15, 21]\nassert is_not_prime([10**12, 10**12, 1000000007, 1000000007, 10**12 + 2]) == [10**12, 10**12, 10**12 + 2]",
+ "parent": "mbpp_3",
+ "operator": "constraints"
+}

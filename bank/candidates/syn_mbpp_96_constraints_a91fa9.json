@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_96_constraints_a91fa9",
+ "band": "candidate",
+ "parent": "mbpp_96",
+ "operator": "constraints",
+ "entry": "divisor",
+ "spec": "Write a Python function `divisor(data)` that returns the number of positive divisors of a single integer, or for a list/tuple returns a list of divisor counts in the same order preserving duplicates. If data is None, return None; an empty list/tuple returns []; None elements inside a list/tuple count as 0 divisor count. For negative integers use their absolute value, and define the divisor count of 0 as 0. The implementation should handle large integers efficiently by checking only up to the integer square root.",
+ "reference": "import math\n\ndef divisor(data):\n    def count(n):\n        if n == 0:\n            return 0\n        total = 0\n        root = math.isqrt(n)\n        for i in range(1, root + 1):\n            if n % i == 0:\n                total += 1 if i * i == n else 2\n        return total\n\n    if data is None:\n        return None\n    if isinstance(data, (list, tuple)):\n        return [0 if x is None else count(abs(x)) for x in data]\n    return count(abs(data))",
+ "tests": "assert divisor(None) is None\nassert divisor([]) == []\nassert divisor(-36) == 9\nassert divisor([6, 6, -12, None]) == [4, 4, 6, 0]\nassert divisor((0, -1, 1)) == [0, 1, 1]\nassert divisor(10 ** 12) == 169",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "a91fa972bc53e870"
+}

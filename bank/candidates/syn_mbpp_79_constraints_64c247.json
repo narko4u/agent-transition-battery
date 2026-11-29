@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_79_constraints_64c247",
+ "band": "candidate",
+ "parent": "mbpp_79",
+ "operator": "constraints",
+ "entry": "word_len",
+ "spec": "Write a Python function `word_len(word)` that returns True exactly when the length of `word` is odd and False otherwise. Treat None as an input with even length by returning False. For any non-string input, measure its string representation via `str(word)`, so negative numbers are handled predictably; duplicate characters count normally, empty strings have length 0 and return False, and very large strings must be supported without special limits.",
+ "reference": "def word_len(word):\n    if word is None:\n        return False\n    if not isinstance(word, str):\n        word = str(word)\n    return len(word) % 2 == 1\n",
+ "tests": "assert word_len(\"\") is False\nassert word_len(None) is False\nassert word_len(\"aabb\") is False\nassert word_len(\"aab\") is True\nassert word_len(-123) is False\nassert word_len(\"x\" * 1000001) is True",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "64c247a949d6f1ef"
+}

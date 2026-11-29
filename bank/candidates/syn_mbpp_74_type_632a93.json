@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_74_type_632a93",
+ "band": "candidate",
+ "parent": "mbpp_74",
+ "operator": "type",
+ "entry": "is_samepatterns",
+ "spec": "Define a function `is_samepatterns(patterns, sequence)` that returns the 0-based index of the first position where `sequence` fails to follow the same one-to-one repetition pattern as `patterns`, or `-1` if the pattern matches completely. At each paired position, a previously seen pattern value must map to the same sequence value, and a previously seen sequence value must map back to the same pattern value. If all paired positions match but the inputs have different lengths, return `min(len(patterns), len(sequence))` as the first failure position.",
+ "reference": "def is_samepatterns(patterns, sequence):\n    p_to_s = {}\n    s_to_p = {}\n    for i, (p, s) in enumerate(zip(patterns, sequence)):\n        if p in p_to_s:\n            if p_to_s[p] != s:\n                return i\n        else:\n            if s in s_to_p and s_to_p[s] != p:\n                return i\n            p_to_s[p] = s\n            s_to_p[s] = p\n    if len(patterns) != len(sequence):\n        return min(len(patterns), len(sequence))\n    return -1",
+ "tests": "assert is_samepatterns([1, 2, 1, 2], ['a', 'b', 'a', 'b']) == -1\nassert is_samepatterns([1, 1, 2], ['a', 'b', 'b']) == 1\nassert is_samepatterns([1, 2, 2], ['a', 'a', 'b']) == 1\nassert is_samepatterns([1, 2, 3], ['a', 'b']) == 2\nassert is_samepatterns(['x', 'y', 'x'], ['red', 'blue', 'green']) == 2\nassert is_samepatterns([], []) == -1",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "632a9356261bbec6"
+}

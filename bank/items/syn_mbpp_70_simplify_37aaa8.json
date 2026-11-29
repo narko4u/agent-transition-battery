@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_70_simplify_37aaa8",
+ "source": "candidates",
+ "entry": "find_equal_tuple",
+ "spec": "Write a function find_equal_tuple(a, b) that takes exactly two tuples and returns True if they have the same length, otherwise False.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "37aaa8ece71ee5da",
+ "test_digest": "125626aa641e1607",
+ "tests": "assert find_equal_tuple((), ()) is True\nassert find_equal_tuple((1,), (2,)) is True\nassert find_equal_tuple((1,), ()) is False\nassert find_equal_tuple((1, 2), (3, 4)) is True\nassert find_equal_tuple((1, 2), (3,)) is False\nassert find_equal_tuple((1, 2, 3), (4, 5, 6)) is True",
+ "parent": "mbpp_70",
+ "operator": "simplify"
+}

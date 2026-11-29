@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_69_constraints_11401e",
+ "band": "candidate",
+ "parent": "mbpp_69",
+ "operator": "constraints",
+ "entry": "is_sublist",
+ "spec": "Define a function is_sublist(seq, sub) that returns True exactly when sub appears as a contiguous sublist of seq using == element comparisons. If either seq or sub is None, return False. An empty sub is contained in any non-None seq, including an empty list. Otherwise compare all possible contiguous slices, including cases with duplicate values, negative numbers, and large inputs.",
+ "reference": "def is_sublist(seq, sub):\n    if seq is None or sub is None:\n        return False\n    n = len(sub)\n    if n == 0:\n        return True\n    m = len(seq)\n    if n > m:\n        return False\n    for i in range(m - n + 1):\n        if seq[i:i + n] == sub:\n            return True\n    return False",
+ "tests": "assert is_sublist([], []) is True\nassert is_sublist([], [0]) is False\nassert is_sublist(None, []) is False\nassert is_sublist([1, 2], None) is False\nassert is_sublist([1, 2, 1, 2, 1], [2, 1, 2]) is True\nassert is_sublist([0] * 10000 + [-1, -2, -1, -2] + [0] * 10000, [-1, -2, -1]) is True",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "11401e1fa5535a71"
+}

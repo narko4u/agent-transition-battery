@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_96_type_0d53d0",
+ "source": "candidates",
+ "entry": "divisor",
+ "spec": "Write a Python function `divisor(n)` that takes a positive integer `n` and returns a tuple `(count, total)`, where `count` is the number of positive divisors of `n` and `total` is the sum of all positive divisors of `n`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "0d53d0b71158f218",
+ "test_digest": "df3b84ac648d25b6",
+ "tests": "assert divisor(1) == (1, 1)\nassert divisor(2) == (2, 3)\nassert divisor(6) == (4, 12)\nassert divisor(12) == (6, 28)\nassert divisor(16) == (5, 31)\nassert divisor(97) == (2, 98)",
+ "parent": "mbpp_96",
+ "operator": "type"
+}

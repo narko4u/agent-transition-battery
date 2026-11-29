@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_398_subcase_7cca0c",
+ "band": "candidate",
+ "parent": "mbpp_398",
+ "operator": "subcase",
+ "entry": "digit_sum",
+ "spec": "Write a function `digit_sum(n)` that returns the sum of the decimal digits of a single non-negative integer `n`, returning 0 when `n` is 0.",
+ "reference": "def digit_sum(n):\n    total = 0\n    while n > 0:\n        total += n % 10\n        n //= 10\n    return total\n",
+ "tests": "assert digit_sum(0) == 0\nassert digit_sum(7) == 7\nassert digit_sum(10) == 1\nassert digit_sum(12345) == 15\nassert digit_sum(9999) == 36\nassert digit_sum(1000000) == 1",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "7cca0c5a35ea6ffd"
+}

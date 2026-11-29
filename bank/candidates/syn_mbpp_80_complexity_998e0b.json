@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_80_complexity_998e0b",
+ "band": "candidate",
+ "parent": "mbpp_80",
+ "operator": "complexity",
+ "entry": "tetrahedral_number",
+ "spec": "Define tetrahedral_number(n) to return the nth tetrahedral number, with tetrahedral_number(0) == 0. To forbid the usual closed-form shortcut, compute the result with one forward pass over i = 1..n: keep a running triangular number and a running tetrahedral total, adding the current triangular number into the total each step. Use only addition and a constant number of scalar variables; do not use multiplication, division, exponentiation, sum(), math.comb, or any other built-in/helper that directly computes the value.",
+ "reference": "def tetrahedral_number(n):\n    total = 0\n    triangular = 0\n    i = 1\n    while i <= n:\n        triangular += i\n        total += triangular\n        i += 1\n    return total\n",
+ "tests": "assert tetrahedral_number(0) == 0\nassert tetrahedral_number(1) == 1\nassert tetrahedral_number(2) == 4\nassert tetrahedral_number(3) == 10\nassert tetrahedral_number(5) == 35\nassert tetrahedral_number(10) == 220",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "998e0b79b5b946f2"
+}

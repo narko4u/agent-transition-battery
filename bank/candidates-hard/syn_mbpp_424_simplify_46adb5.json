@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_424_simplify_46adb5",
+ "band": "candidate",
+ "parent": "mbpp_424",
+ "operator": "simplify",
+ "entry": "extract_initial",
+ "spec": "Write a function `extract_initial` that takes a tuple of non-empty strings and returns a tuple containing only the first character of each string.",
+ "reference": "def extract_initial(words):\n    return tuple(word[0] for word in words)",
+ "tests": "assert extract_initial((\"apple\", \"banana\")) == (\"a\", \"b\")\nassert extract_initial((\"cat\",)) == (\"c\",)\nassert extract_initial(()) == ()\nassert extract_initial((\"hello\", \"world\", \"!\")) == (\"h\", \"w\", \"!\")\nassert extract_initial((\"x\", \"yz\")) == (\"x\", \"y\")\nassert extract_initial((\"Python\", \"Java\")) == (\"P\", \"J\")",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "46adb5ab521709c4"
+}

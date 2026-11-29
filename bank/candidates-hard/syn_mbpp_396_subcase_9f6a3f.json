@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_396_subcase_9f6a3f",
+ "band": "candidate",
+ "parent": "mbpp_396",
+ "operator": "subcase",
+ "entry": "check_char_normalized",
+ "spec": "Define `check_char_normalized(s)` to return True when, after removing leading and trailing whitespace and comparing case-insensitively, the resulting text is non-empty and its first and last characters are equal; return False for an empty or whitespace-only string. A single remaining character counts as matching itself.",
+ "reference": "def check_char_normalized(s):\n    t = s.strip().lower()\n    if not t:\n        return False\n    return t[0] == t[-1]\n",
+ "tests": "assert check_char_normalized(\"A...a\") == True\nassert check_char_normalized(\"  A  \") == True\nassert check_char_normalized(\"abc\") == False\nassert check_char_normalized(\"  \") == False\nassert check_char_normalized(\"x\") == True\nassert check_char_normalized(\" Hello \") == False",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "9f6a3fc14e0412b4"
+}

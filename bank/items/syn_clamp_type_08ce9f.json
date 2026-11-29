@@ -1,0 +1,13 @@
+{
+ "id": "syn_clamp_type_08ce9f",
+ "source": "candidates",
+ "entry": "clamp_info",
+ "spec": "Write clamp_info(x, lo, hi) -> tuple. Return a 2-tuple (y, direction) where y is x limited to the inclusive range [lo, hi], and direction is -1 if x was below lo, 1 if x was above hi, and 0 if x was already inside the range. Raise ValueError when lo > hi.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "08ce9f992cadbda0",
+ "test_digest": "58f0b839049da29b",
+ "tests": "assert clamp_info(5, 1, 10) == (5, 0)\nassert clamp_info(-3, 1, 10) == (1, -1)\nassert clamp_info(42, 1, 10) == (10, 1)\nassert clamp_info(1, 1, 10) == (1, 0)\nassert clamp_info(10, 1, 10) == (10, 0)\nassert clamp_info(7, 7, 7) == (7, 0)",
+ "parent": "clamp",
+ "operator": "type"
+}

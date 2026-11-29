@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_239_simplify_227dc7",
+ "band": "candidate",
+ "parent": "mbpp_239",
+ "operator": "simplify",
+ "entry": "get_total_number_of_sequences",
+ "spec": "Write a function that takes positive integers m and n and returns the number of sequences of length n such that each element is a positive integer at most m and each element is greater than or equal to the previous element. Define the function as `get_total_number_of_sequences`.",
+ "reference": "import math\n\ndef get_total_number_of_sequences(m, n):\n    return math.comb(m + n - 1, n)\n",
+ "tests": "assert get_total_number_of_sequences(1, 1) == 1\nassert get_total_number_of_sequences(1, 5) == 1\nassert get_total_number_of_sequences(2, 2) == 3\nassert get_total_number_of_sequences(3, 2) == 6\nassert get_total_number_of_sequences(2, 3) == 4\nassert get_total_number_of_sequences(3, 3) == 10",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "227dc7b800fa6aa9"
+}

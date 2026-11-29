@@ -1,0 +1,13 @@
+{
+ "id": "syn_slugify_constraints_fae795",
+ "band": "candidate",
+ "parent": "slugify",
+ "operator": "constraints",
+ "entry": "slugify",
+ "spec": "Write slugify(text) -> str. Treat None as empty and convert any non-string input with str(text) before processing. Lowercase the result, replace every maximal run of characters that are not ASCII letters or digits with a single hyphen, strip leading and trailing hyphens, and return '' when nothing remains. Thus empty input and None return '', duplicate values such as 'dup dup' become 'dup-dup', repeated separators collapse, negative numbers such as -42 become '42', and large inputs are handled in linear time.",
+ "reference": "import re\ndef slugify(text):\n    if text is None:\n        return ''\n    if not isinstance(text, str):\n        text = str(text)\n    text = text.lower()\n    text = re.sub(r'[^a-z0-9]+', '-', text)\n    return text.strip('-')",
+ "tests": "assert slugify('') == ''\nassert slugify(None) == ''\nassert slugify('Hello, World!!') == 'hello-world'\nassert slugify('dup dup---x__x') == 'dup-dup-x-x'\nassert slugify(-42) == '42'\nassert slugify('Z'*10000 + '---' + 'Z'*10000) == 'z'*10000 + '-' + 'z'*10000",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "fae7950e93e06f95"
+}

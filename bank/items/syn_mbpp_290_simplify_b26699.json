@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_290_simplify_b26699",
+ "source": "candidates",
+ "entry": "max_length",
+ "spec": "Write a function `max_length` that takes a list of lists and returns the length of the longest sublist as an integer. If the outer list is empty, return 0.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b26699b0a4b9ef1d",
+ "test_digest": "0e421dbc17da9a1a",
+ "tests": "assert max_length([[1, 2, 3], [4, 5]]) == 3\nassert max_length([[1], [2, 3], [4, 5, 6]]) == 3\nassert max_length([[]]) == 0\nassert max_length([[1, 2], [3, 4]]) == 2\nassert max_length([]) == 0\nassert max_length([[], [1], []]) == 1",
+ "parent": "mbpp_290",
+ "operator": "simplify"
+}

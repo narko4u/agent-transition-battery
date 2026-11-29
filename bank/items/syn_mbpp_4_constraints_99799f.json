@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_4_constraints_99799f",
+ "source": "candidates",
+ "entry": "heap_queue_largest",
+ "spec": "Write a function `heap_queue_largest(nums, n)` that returns the `n` largest integers from `nums` in descending order. Return `[]` when `nums` is `None` or empty, or when `n <= 0`; if `n` is larger than the number of values, return all values sorted descending. Duplicate values count separately, negative numbers are allowed, and the implementation should be efficient for large inputs, preferably avoiding a full sort when `n` is small.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "99799f98e814a09b",
+ "test_digest": "dded928ef8bbe988",
+ "tests": "assert heap_queue_largest([], 3) == []\nassert heap_queue_largest(None, 2) == []\nassert heap_queue_largest([5, 1, 5, 3, 5], 3) == [5, 5, 5]\nassert heap_queue_largest([-10, -2, -5, -2, -7], 4) == [-2, -2, -5, -7]\nassert heap_queue_largest([4, 1, 9, 2], 10) == [9, 4, 2, 1]\nassert heap_queue_largest(list(range(10000)), 5) == [9999, 9998, 9997, 9996, 9995]",
+ "parent": "mbpp_4",
+ "operator": "constraints"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_chunk_complexity_db8e61",
+ "source": "candidates",
+ "entry": "chunk",
+ "spec": "Define chunk(seq, n) -> list of lists. Split seq into consecutive lists of length n, with the last list shorter if needed. n must be a positive int, otherwise raise ValueError. chunk([], 3) is []. The input may be any iterable and must be consumed in one pass only. Do not use slicing, len(), range(), enumerate(), zip(), list comprehensions, or itertools; use only O(1) auxiliary state besides the returned lists and the current chunk. The entry function is chunk.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "db8e61dac70033ca",
+ "test_digest": "e9da52aab6c93d47",
+ "tests": "assert chunk([], 3) == []\nassert chunk([1, 2, 3, 4, 5], 2) == [[1, 2], [3, 4], [5]]\nassert chunk((1, 2, 3), 3) == [[1, 2, 3]]\nassert chunk(iter([1, 2, 3, 4]), 3) == [[1, 2, 3], [4]]\nassert chunk([1, 2], 1) == [[1], [2]]\nassert chunk(iter(()), 5) == []",
+ "parent": "chunk",
+ "operator": "complexity"
+}

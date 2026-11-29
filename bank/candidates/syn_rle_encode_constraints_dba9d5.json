@@ -1,0 +1,13 @@
+{
+ "id": "syn_rle_encode_constraints_dba9d5",
+ "band": "candidate",
+ "parent": "rle_encode",
+ "operator": "constraints",
+ "entry": "rle_encode",
+ "spec": "Write rle_encode(items) -> str. If items is None, treat it as empty; otherwise accept a string or any iterable of values (including integers, negative integers, and duplicates). Return a run-length encoding of maximal consecutive equal values: for each run append str(value) + ':' + decimal run length + ';', including runs of length one, and return '' for empty input. The function must handle None, empty inputs, negative integers, repeated values, and large iterables. Examples: rle_encode('aaabb') == 'a:3;b:2;' and rle_encode([-2, -2, 7]) == '-2:2;7:1;'.",
+ "reference": "def rle_encode(items):\n    if items is None:\n        return ''\n    it = iter(items)\n    try:\n        current = next(it)\n    except StopIteration:\n        return ''\n    count = 1\n    out = []\n    for item in it:\n        if item == current:\n            count += 1\n        else:\n            out.append(str(current) + ':' + str(count) + ';')\n            current = item\n            count = 1\n    out.append(str(current) + ':' + str(count) + ';')\n    return ''.join(out)",
+ "tests": "assert rle_encode('') == ''\nassert rle_encode(None) == ''\nassert rle_encode([]) == ''\nassert rle_encode('aaabb') == 'a:3;b:2;'\nassert rle_encode([-2, -2, 7, -2]) == '-2:2;7:1;-2:1;'\nassert rle_encode([5] * 1000) == '5:1000;'",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "dba9d5c1f2c0662a"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_chunk_constraints_a58318",
+ "source": "candidates",
+ "entry": "chunk",
+ "spec": "Write chunk(seq, n) -> list of lists. Split seq into consecutive lists of length n, with the last list shorter if needed. If seq is None or empty, return []. seq may contain duplicate values, negative numbers, or be large. n must be a positive int (not bool); otherwise raise ValueError.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "a58318e8d969a195",
+ "test_digest": "14b9bd04aec39eb9",
+ "tests": "assert chunk([], 3) == []\nassert chunk(None, 2) == []\nassert chunk([1, 1, 2, 2, 2], 2) == [[1, 1], [2, 2], [2]]\nassert chunk([-1, -2, -3, -4, -5], 3) == [[-1, -2, -3], [-4, -5]]\nassert chunk(list(range(1000)), 300) == [list(range(0, 300)), list(range(300, 600)), list(range(600, 900)), list(range(900, 1000))]\nassert chunk((1, 2, 3, 4, 5), 2) == [[1, 2], [3, 4], [5]]",
+ "parent": "chunk",
+ "operator": "constraints"
+}

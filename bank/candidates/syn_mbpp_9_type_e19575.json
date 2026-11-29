@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_9_type_e19575",
+ "band": "candidate",
+ "parent": "mbpp_9",
+ "operator": "type",
+ "entry": "rotation_summary",
+ "spec": "Write a Python function `rotation_summary(s)` that returns a tuple `(k, c)`. The value `k` is the smallest positive rotation amount for which rotating `s` left by `k` characters produces the same string, and `c` is the number of positive rotation amounts from 1 through `len(s)` that produce the same string. For example, `rotation_summary('abcabc')` returns `(3, 2)` and `rotation_summary('aaaa')` returns `(1, 4)`.",
+ "reference": "def rotation_summary(s):\n    n = len(s)\n    if n == 0:\n        return (0, 0)\n    for k in range(1, n + 1):\n        if s[k:] + s[:k] == s:\n            return (k, n // k)\n    return (n, 1)",
+ "tests": "assert rotation_summary('abc') == (3, 1)\nassert rotation_summary('aaaa') == (1, 4)\nassert rotation_summary('abab') == (2, 2)\nassert rotation_summary('abcabc') == (3, 2)\nassert rotation_summary('ababab') == (2, 3)\nassert rotation_summary('aabaab') == (3, 2)",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "e1957519562e102c"
+}

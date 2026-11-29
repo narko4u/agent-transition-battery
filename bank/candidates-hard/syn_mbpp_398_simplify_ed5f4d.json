@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_398_simplify_ed5f4d",
+ "band": "candidate",
+ "parent": "mbpp_398",
+ "operator": "simplify",
+ "entry": "sum_of_digits",
+ "spec": "Write a function `sum_of_digits` that takes a single non-negative integer and returns the sum of its decimal digits. For 0, return 0.",
+ "reference": "def sum_of_digits(n):\n    total = 0\n    while n > 0:\n        total += n % 10\n        n //= 10\n    return total",
+ "tests": "assert sum_of_digits(0) == 0\nassert sum_of_digits(7) == 7\nassert sum_of_digits(123) == 6\nassert sum_of_digits(909) == 18\nassert sum_of_digits(1000) == 1\nassert sum_of_digits(987654321) == 45",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "ed5f4d7674071f62"
+}

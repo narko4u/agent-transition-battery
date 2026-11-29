@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_16_complexity_f68bf6",
+ "source": "candidates",
+ "entry": "text_lowercase_underscore",
+ "spec": "Implement `text_lowercase_underscore(s)` to return True exactly when the string contains a substring made of one or more lowercase ASCII letters, then one underscore, then one or more lowercase ASCII letters. Use a single left-to-right scan and O(1) extra space; do not use regular expressions, substring-search helpers, split/find/replace, or any built-in that performs the matching for you.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "f68bf6ac8f9b5763",
+ "test_digest": "93872b653020d675",
+ "tests": "assert text_lowercase_underscore(\"abc_def\") is True\nassert text_lowercase_underscore(\"a_b\") is True\nassert text_lowercase_underscore(\"a_b_c\") is True\nassert text_lowercase_underscore(\"abc\") is False\nassert text_lowercase_underscore(\"abc_\") is False\nassert text_lowercase_underscore(\"a__b\") is False",
+ "parent": "mbpp_16",
+ "operator": "complexity"
+}

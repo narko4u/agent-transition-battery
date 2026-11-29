@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_66_constraints_6167fc",
+ "band": "candidate",
+ "parent": "mbpp_66",
+ "operator": "constraints",
+ "entry": "pos_count",
+ "spec": "Write a Python function `pos_count(values)` that returns the number of elements in `values` that are strictly positive. If `values` is `None`, return 0; an empty input also returns 0. Duplicate positive values are counted once per occurrence, while negative numbers and zero are ignored. The function should handle large inputs efficiently in a single pass.",
+ "reference": "def pos_count(values):\n    if values is None:\n        return 0\n    return sum(1 for x in values if x > 0)\n",
+ "tests": "assert pos_count(None) == 0\nassert pos_count([]) == 0\nassert pos_count([1, -2, 0, 3, -4, 5]) == 3\nassert pos_count([2, 2, 2, -2, 0]) == 3\nassert pos_count([-1, -2, 0, -3]) == 0\nassert pos_count(range(-100000, 100001)) == 100000",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "6167fc1b821391b2"
+}

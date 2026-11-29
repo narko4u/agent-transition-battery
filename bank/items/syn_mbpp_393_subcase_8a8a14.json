@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_393_subcase_8a8a14",
+ "source": "candidates",
+ "entry": "first_longest_index",
+ "spec": "Write a function `first_longest_index(lists)` that returns the index of the first sublist with the greatest length, or -1 when `lists` is empty. Ties go to the earlier sublist, and every element is assumed to be a sequence with a length.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "8a8a14d97d8f4fa3",
+ "test_digest": "df674634e06c5827",
+ "tests": "assert first_longest_index([]) == -1\nassert first_longest_index([[]]) == 0\nassert first_longest_index([[1, 2], [3], [4, 5, 6]]) == 2\nassert first_longest_index([[1], [2, 3], [4, 5]]) == 1\nassert first_longest_index([[1, 2, 3], [4, 5, 6]]) == 0\nassert first_longest_index([[], [9], [1, 2], [3, 4]]) == 2",
+ "parent": "mbpp_393",
+ "operator": "subcase"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_slugify_constraints_e7dc3d",
+ "band": "candidate",
+ "parent": "slugify",
+ "operator": "constraints",
+ "entry": "slugify",
+ "spec": "Write slugify(value) -> str. Accept None and non-string values: None yields \"\", other non-strings are converted with str(). Lowercase. Replace every run of characters that are not ASCII lowercase letters a-z or digits 0-9 with a single hyphen, collapse consecutive runs, strip leading and trailing hyphens, and return \"\" when nothing remains. The function must handle empty input, negative numbers such as -42 (returning \"42\"), repeated separators, and large inputs.",
+ "reference": "def slugify(value):\n    if value is None:\n        return \"\"\n    text = str(value).lower()\n    out = []\n    prev_hyphen = False\n    for ch in text:\n        if ('a' <= ch <= 'z') or ('0' <= ch <= '9'):\n            out.append(ch)\n            prev_hyphen = False\n        else:\n            if not prev_hyphen:\n                out.append('-')\n                prev_hyphen = True\n    return ''.join(out).strip('-')\n",
+ "tests": "assert slugify(\"\") == \"\"\nassert slugify(None) == \"\"\nassert slugify(-42) == \"42\"\nassert slugify(\"A---A\") == \"a-a\"\nassert slugify(\"  Hello, World!  \") == \"hello-world\"\nassert slugify(\"x\" * 10000) == \"x\" * 10000",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "e7dc3d80ecb742a3"
+}

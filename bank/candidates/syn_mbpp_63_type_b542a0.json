@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_63_type_b542a0",
+ "band": "candidate",
+ "parent": "mbpp_63",
+ "operator": "type",
+ "entry": "max_difference",
+ "spec": "Define `max_difference(pairs)` where `pairs` is a non-empty list of 2-tuples of numbers. For each pair `(a, b)`, compute its absolute difference `abs(a - b)`. Return a tuple `(idx, diff)` where `idx` is the index of the first pair achieving the largest difference and `diff` is that largest difference. If multiple pairs tie for the maximum, return the smallest index, and do not modify the input list.",
+ "reference": "def max_difference(pairs):\n    best_idx = 0\n    best_diff = abs(pairs[0][0] - pairs[0][1])\n    for idx in range(1, len(pairs)):\n        a, b = pairs[idx]\n        diff = abs(a - b)\n        if diff > best_diff:\n            best_idx = idx\n            best_diff = diff\n    return (best_idx, best_diff)",
+ "tests": "assert max_difference([(1, 5)]) == (0, 4)\nassert max_difference([(2, 9), (10, 1), (4, 4)]) == (1, 9)\nassert max_difference([(1, 5), (10, 2), (0, 8), (2, 3)]) == (1, 8)\nassert max_difference([(-2, 3), (-10, -1), (5, 5)]) == (1, 9)\nassert max_difference([(1.5, 2.0), (4.0, 1.0), (3.0, 3.0)]) == (1, 3.0)\nassert max_difference([(2, 2), (5, 5), (9, 9)]) == (0, 0)",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "b542a09e906a326c"
+}

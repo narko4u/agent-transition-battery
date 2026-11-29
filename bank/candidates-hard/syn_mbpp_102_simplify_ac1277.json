@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_102_simplify_ac1277",
+ "band": "candidate",
+ "parent": "mbpp_102",
+ "operator": "simplify",
+ "entry": "snake_to_camel",
+ "spec": "Write a function `snake_to_camel` that converts a valid snake_case string into lower camel case. The input is guaranteed to be non-empty and to consist of one or more lowercase ASCII words separated by exactly one underscore, with no leading or trailing underscore and no repeated underscores. The first word should remain lowercase, each later word should be capitalized, and all underscores should be removed.",
+ "reference": "def snake_to_camel(s):\n    parts = s.split('_')\n    return parts[0] + ''.join(word.capitalize() for word in parts[1:])\n",
+ "tests": "assert snake_to_camel(\"hello_world\") == \"helloWorld\"\nassert snake_to_camel(\"foo_bar_baz\") == \"fooBarBaz\"\nassert snake_to_camel(\"a_b\") == \"aB\"\nassert snake_to_camel(\"one_two_three_four\") == \"oneTwoThreeFour\"\nassert snake_to_camel(\"snake_case_string\") == \"snakeCaseString\"\nassert snake_to_camel(\"already_camel\") == \"alreadyCamel\"",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "ac1277eb09e4f179"
+}

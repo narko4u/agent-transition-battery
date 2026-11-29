@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_237_simplify_95ab78",
+ "band": "candidate",
+ "parent": "mbpp_237",
+ "operator": "simplify",
+ "entry": "check_occurences",
+ "spec": "Write a function `check_occurences` that takes a list of strings and returns a dictionary mapping each unique string to the number of times it appears in the list.",
+ "reference": "def check_occurences(items):\n    counts = {}\n    for item in items:\n        counts[item] = counts.get(item, 0) + 1\n    return counts",
+ "tests": "assert check_occurences([]) == {}\nassert check_occurences([\"a\"]) == {\"a\": 1}\nassert check_occurences([\"a\", \"b\", \"a\"]) == {\"a\": 2, \"b\": 1}\nassert check_occurences([\"x\", \"x\", \"x\"]) == {\"x\": 3}\nassert check_occurences([\"red\", \"blue\", \"red\", \"green\", \"blue\", \"red\"]) == {\"red\": 3, \"blue\": 2, \"green\": 1}\nassert check_occurences([\"\", \"a\", \"\"]) == {\"\": 2, \"a\": 1}",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "95ab78a270c938c7"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_20_type_335ffb",
+ "source": "candidates",
+ "entry": "woodall_index",
+ "spec": "Write a function woodall_index(n) that returns the positive integer k for which n = k * 2^k - 1, or -1 if n is not a Woodall number.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "335ffb886d84dd79",
+ "test_digest": "ecacc4c790b8f179",
+ "tests": "assert woodall_index(1) == 1\nassert woodall_index(7) == 2\nassert woodall_index(23) == 3\nassert woodall_index(63) == 4\nassert woodall_index(159) == 5\nassert woodall_index(100) == -1",
+ "parent": "mbpp_20",
+ "operator": "type"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_411_subcase_830aae",
+ "band": "candidate",
+ "parent": "mbpp_411",
+ "operator": "subcase",
+ "entry": "snake_to_pascal",
+ "spec": "Write a function `snake_to_pascal` that converts a snake case string to Pascal case. Underscores separate words; leading, trailing, and repeated underscores are ignored. For each non-empty word, uppercase its first character and lowercase the rest, leaving digits unchanged, then concatenate the words with no separator. An empty string or a string containing only underscores returns an empty string.",
+ "reference": "def snake_to_pascal(s):\n    words = [part for part in s.split('_') if part]\n    return ''.join(part[0].upper() + part[1:].lower() for part in words)\n",
+ "tests": "assert snake_to_pascal(\"\") == \"\"\nassert snake_to_pascal(\"foo_bar\") == \"FooBar\"\nassert snake_to_pascal(\"__foo__bar__\") == \"FooBar\"\nassert snake_to_pascal(\"FOO_BAR\") == \"FooBar\"\nassert snake_to_pascal(\"a1_b2\") == \"A1B2\"\nassert snake_to_pascal(\"_x_\") == \"X\"",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "830aae0004e0b10b"
+}

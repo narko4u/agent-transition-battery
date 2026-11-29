@@ -1,0 +1,13 @@
+{
+ "id": "syn_mbpp_17_type_fd424d",
+ "band": "candidate",
+ "parent": "mbpp_17",
+ "operator": "type",
+ "entry": "square_metrics",
+ "spec": "Write a function `square_metrics(side)` that takes a number representing the side length of a square and returns a 3-tuple `(perimeter, area, diagonal)`. The perimeter is `4 * side`, the area is `side * side`, and the diagonal is the side times the square root of 2, rounded to 2 decimal places. For a negative side length, return `(0, 0, 0.0)`.",
+ "reference": "def square_metrics(side):\n    if side < 0:\n        return (0, 0, 0.0)\n    return (4 * side, side * side, round(side * (2 ** 0.5), 2))\n",
+ "tests": "assert square_metrics(3) == (12, 9, 4.24)\nassert square_metrics(0) == (0, 0, 0.0)\nassert square_metrics(1.5) == (6.0, 2.25, 2.12)\nassert square_metrics(-2) == (0, 0, 0.0)\nassert square_metrics(10) == (40, 100, 14.14)\nassert square_metrics(2.5) == (10.0, 6.25, 3.54)",
+ "generator": "deepseek-flash",
+ "version": 1,
+ "digest": "fd424d56f46793bd"
+}

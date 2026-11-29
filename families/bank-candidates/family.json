@@ -1,0 +1,495 @@
+{
+ "name": "candidate",
+ "tasks": [
+  {
+   "id": "syn_mbpp_102_simplify_ac1277",
+   "entry": "snake_to_camel",
+   "spec": "Write a function `snake_to_camel` that converts a valid snake_case string into lower camel case. The input is guaranteed to be non-empty and to consist of one or more lowercase ASCII words separated by exactly one underscore, with no leading or trailing underscore and no repeated underscores. The first word should remain lowercase, each later word should be capitalized, and all underscores should be removed.",
+   "tests": "tests/test_syn_mbpp_102_simplify_ac1277.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_106_simplify_7b42a8",
+   "entry": "add_lists",
+   "spec": "Write a function add_lists(tup, lst) that returns a new tuple containing all elements of the tuple tup followed by all elements of the list lst. The original inputs should not be modified.",
+   "tests": "tests/test_syn_mbpp_106_simplify_7b42a8.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_106_subcase_99b43a",
+   "entry": "append_list_to_tuple",
+   "spec": "Define `append_list_to_tuple(tup, lst)` that returns a new tuple containing the elements of `tup` followed by the elements of `lst` in order. It should not modify either argument and should work for empty inputs as well.",
+   "tests": "tests/test_syn_mbpp_106_subcase_99b43a.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_117_simplify_53bce2",
+   "entry": "list_to_float",
+   "spec": "Write a function `list_to_float` that takes a list of lists in which every element is already convertible to a float, such as a number or a numeric string. Return a new list of lists with the same structure, where every element has been converted to a float.",
+   "tests": "tests/test_syn_mbpp_117_simplify_53bce2.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_117_subcase_ab9de0",
+   "entry": "convert_flat",
+   "spec": "Write a function `convert_flat` that returns a new list in which each element of the input list is replaced by `float(element)` when that conversion succeeds, and otherwise left unchanged. It should handle numbers, booleans, numeric strings with surrounding whitespace, and leave non-numeric strings, None, and other unconvertible objects unchanged.",
+   "tests": "tests/test_syn_mbpp_117_subcase_ab9de0.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_123_simplify_96d375",
+   "entry": "perfect_numbers_sum",
+   "spec": "Define `perfect_numbers_sum(limit)` to return the sum of all perfect numbers between 1 and `limit`, inclusive. A perfect number is a positive integer equal to the sum of its proper positive divisors (divisors smaller than itself). For example, 6 and 28 are perfect because 1+2+3=6 and 1+2+4+7+14=28.",
+   "tests": "tests/test_syn_mbpp_123_simplify_96d375.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_123_subcase_ee4ae1",
+   "entry": "proper_divisor_sums",
+   "spec": "Write a function `proper_divisor_sums(limit)` that returns a list `s` of length `limit + 1`, where `s[i]` is the sum of all positive proper divisors of `i` (divisors strictly less than `i`). Set `s[0] = 0` and `s[1] = 0`. If `limit` is negative, return an empty list. The solution should use an efficient sieve-like approach suitable for limits up to 100000.",
+   "tests": "tests/test_syn_mbpp_123_subcase_ee4ae1.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_124_simplify_95d8a0",
+   "entry": "angle_complex",
+   "spec": "Write a function `angle_complex(z)` that returns the argument in radians of a nonzero complex number `z` whose real part is positive. Since the input is guaranteed to lie in the right half-plane, the angle can be computed directly with `atan(z.imag / z.real)` without quadrant adjustment.",
+   "tests": "tests/test_syn_mbpp_124_simplify_95d8a0.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_124_subcase_c173c4",
+   "entry": "argument_from_parts",
+   "spec": "Define `argument_from_parts(real, imag)` to return the polar angle in radians of the point `(real, imag)`, measured counterclockwise from the positive real axis and normalized to the interval `[0, 2*pi)`; the zero vector `(0, 0)` has angle `0.0`.",
+   "tests": "tests/test_syn_mbpp_124_subcase_c173c4.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_160_subcase_c6ac7b",
+   "entry": "find_coprime_solution",
+   "spec": "Write a function `find_coprime_solution(a, b, n)` that returns any integer pair `(x, y)` satisfying `a*x + b*y = n` when `a` and `b` are positive and coprime. If `gcd(a, b) != 1`, return `None`. The result must be a tuple when a solution is returned.",
+   "tests": "tests/test_syn_mbpp_160_subcase_c6ac7b.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_163_simplify_c02697",
+   "entry": "area_polygon",
+   "spec": "Write a function `area_polygon` that calculates the area of a regular polygon given its number of sides, its side length, and its apothem. The area is computed with the formula `area = n * side * apothem / 2`.",
+   "tests": "tests/test_syn_mbpp_163_simplify_c02697.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_163_subcase_7059e3",
+   "entry": "regular_polygon_sector_area",
+   "spec": "Write a function `regular_polygon_sector_area(side, sides)` that returns the area of one of the `sides` congruent isosceles triangles formed by connecting the center of a regular `sides`-gon to two adjacent vertices, using `side` as the polygon edge length. Assume `sides` is an integer at least 3 and `side` is positive.",
+   "tests": "tests/test_syn_mbpp_163_subcase_7059e3.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_18_simplify_29ca31",
+   "entry": "str_to_list",
+   "spec": "Write a function str_to_list(s, ch) that returns a new string equal to s with every occurrence of the single character ch removed. It should work for any characters and return s unchanged if ch does not appear.",
+   "tests": "tests/test_syn_mbpp_18_simplify_29ca31.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_18_subcase_1f6385",
+   "entry": "str_to_list",
+   "spec": "Write a function str_to_list(s, ch) that returns a list of the characters of s in their original order, omitting every occurrence of the single character ch. If s is empty, return an empty list.",
+   "tests": "tests/test_syn_mbpp_18_subcase_1f6385.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_229_subcase_ddd898",
+   "entry": "stable_negative_partition",
+   "spec": "Write a function stable_negative_partition(values) that rearranges the given list in place so that every negative integer appears before every non-negative integer, while preserving the relative order of the negative integers and the relative order of the non-negative integers. The function must use O(1) extra space beyond the input list, must not allocate a new list or use slice assignment, and must return the number of negative integers in the list.",
+   "tests": "tests/test_syn_mbpp_229_subcase_ddd898.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_235_simplify_f86136",
+   "entry": "even_bit_set_number",
+   "spec": "Write a Python function `even_bit_set_number(n)` that treats `n` as an 8-bit value (0 <= n <= 255) and returns a new integer with all even bit positions (0, 2, 4, 6) forced to 1 while leaving odd bit positions unchanged.",
+   "tests": "tests/test_syn_mbpp_235_simplify_f86136.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_235_subcase_7eabc3",
+   "entry": "set_even_bits_up_to_msb",
+   "spec": "Write a Python function set_even_bits_up_to_msb(n) that returns n with every even-positioned bit set to 1, where bit positions are counted from 0 at the least significant bit, considering only positions up to and including the most significant set bit of n; odd-positioned bits and all higher bits remain unchanged, and for n equal to 0 return 0.",
+   "tests": "tests/test_syn_mbpp_235_subcase_7eabc3.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_237_simplify_95ab78",
+   "entry": "check_occurences",
+   "spec": "Write a function `check_occurences` that takes a list of strings and returns a dictionary mapping each unique string to the number of times it appears in the list.",
+   "tests": "tests/test_syn_mbpp_237_simplify_95ab78.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_239_simplify_227dc7",
+   "entry": "get_total_number_of_sequences",
+   "spec": "Write a function that takes positive integers m and n and returns the number of sequences of length n such that each element is a positive integer at most m and each element is greater than or equal to the previous element. Define the function as `get_total_number_of_sequences`.",
+   "tests": "tests/test_syn_mbpp_239_simplify_227dc7.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_239_subcase_356eef",
+   "entry": "count_growth_pairs",
+   "spec": "Write a function count_growth_pairs(m) that takes a positive integer m and returns the number of ordered pairs (a, b) of positive integers such that b is at least twice a and b is at most m.",
+   "tests": "tests/test_syn_mbpp_239_subcase_356eef.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_248_simplify_c26420",
+   "entry": "harmonic_sum",
+   "spec": "Write a function `harmonic_sum` that takes a positive integer n and returns the harmonic sum from 1 through n, i.e. 1 + 1/2 + ... + 1/n, as a float. The function should use the given n directly rather than subtracting one.",
+   "tests": "tests/test_syn_mbpp_248_simplify_c26420.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_248_subcase_ad67aa",
+   "entry": "harmonic_number",
+   "spec": "Write a function `harmonic_number(n)` that returns the sum of the reciprocals of the first n positive integers, i.e. 1 + 1/2 + ... + 1/n, as a float. If n is 0, return 0.0. You may assume n is a nonnegative integer.",
+   "tests": "tests/test_syn_mbpp_248_subcase_ad67aa.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_259_simplify_447f7d",
+   "entry": "maximize_elements",
+   "spec": "Write a function maximize_elements that takes two tuples of numbers of the same length and returns a new tuple containing the larger value from each corresponding pair. The input tuples will always have equal length.",
+   "tests": "tests/test_syn_mbpp_259_simplify_447f7d.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_259_subcase_2c1dbe",
+   "entry": "maximize_pairs",
+   "spec": "Write a function `maximize_pairs(first, second)` that takes two 2-tuples of integers and returns a new 2-tuple. The first element of the result must be the larger of the first elements of the inputs, and the second element must be the larger of the second elements. If the corresponding values are equal, use that shared value.",
+   "tests": "tests/test_syn_mbpp_259_subcase_2c1dbe.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_260_subcase_883d8c",
+   "entry": "is_nsw_prime",
+   "spec": "Define a function `is_nsw_prime(x)` that returns True exactly when `x` is a Newman\u2013Shanks\u2013Williams prime. The Newman\u2013Shanks\u2013Williams numbers satisfy S0=1, S1=1, and S_n=2*S_{n-1}+S_{n-2} for n>=2; an NSW prime is a number that occurs in this sequence and is prime. Return False for values below 3 and for sequence members that are composite.",
+   "tests": "tests/test_syn_mbpp_260_subcase_883d8c.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_264_simplify_cac980",
+   "entry": "dog_age",
+   "spec": "Write a function dog_age(human_years) that returns a dog's age in dog years using the simplified rule of 7 dog years for every human year. The function should accept a non-negative number and return human_years multiplied by 7.",
+   "tests": "tests/test_syn_mbpp_264_simplify_cac980.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_264_subcase_b63ac5",
+   "entry": "puppy_dog_age",
+   "spec": "Write a function that computes the dog-years contribution from a dog's first two calendar years, given its age in months. Each full 12 months counts as 10.5 dog years, any months beyond 24 are ignored, and the result is rounded to one decimal place. Define the function as `puppy_dog_age(months)`.",
+   "tests": "tests/test_syn_mbpp_264_subcase_b63ac5.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_265_subcase_601627",
+   "entry": "split_pairs",
+   "spec": "Write a function `split_pairs` that takes a list and returns a new list containing consecutive two-element sublists. If the input has an odd number of elements, the final sublist contains the single remaining element. The input list must not be modified.",
+   "tests": "tests/test_syn_mbpp_265_subcase_601627.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_286_simplify_457071",
+   "entry": "max_sub_array_sum_repeated",
+   "spec": "Write a function `max_sub_array_sum_repeated(nums, k)` that returns the largest possible sum of a non-empty contiguous subarray of the array obtained by repeating `nums` exactly `k` times. In this easier version, `k` is guaranteed to be 1 or 2, so you may build the repeated array directly and then scan it.",
+   "tests": "tests/test_syn_mbpp_286_simplify_457071.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_290_simplify_b26699",
+   "entry": "max_length",
+   "spec": "Write a function `max_length` that takes a list of lists and returns the length of the longest sublist as an integer. If the outer list is empty, return 0.",
+   "tests": "tests/test_syn_mbpp_290_simplify_b26699.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_295_simplify_4f59ea",
+   "entry": "sum_div",
+   "spec": "Write a function sum_div(n) that returns the sum of all positive divisors of n that are strictly less than n, also called the proper divisors. Assume n is a positive integer. For example, the proper divisors of 6 are 1, 2, and 3, so sum_div(6) returns 6.",
+   "tests": "tests/test_syn_mbpp_295_simplify_4f59ea.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_295_subcase_bf7c10",
+   "entry": "sum_proper_divisors",
+   "spec": "Write a function sum_proper_divisors(n) that returns the sum of all positive divisors of n that are strictly less than n. For n <= 1, return 0.",
+   "tests": "tests/test_syn_mbpp_295_subcase_bf7c10.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_299_subcase_30e120",
+   "entry": "aggregate_tuples",
+   "spec": "Write a function `aggregate_tuples(rows)` that returns a list containing the sum of each tuple in `rows`, preserving the original order. Each tuple contains numbers, and an empty input list should produce an empty output list.",
+   "tests": "tests/test_syn_mbpp_299_subcase_30e120.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_301_simplify_fb674d",
+   "entry": "dict_depth",
+   "spec": "Write a function `dict_depth` that returns the nesting depth of a dictionary in which each dictionary contains at most one dictionary-valued entry; all other values are non-dictionaries. A flat dictionary has depth 1, and each nested dictionary adds one level. You may assume every dictionary is non-empty.",
+   "tests": "tests/test_syn_mbpp_301_simplify_fb674d.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_305_simplify_70dc01",
+   "entry": "start_withp",
+   "spec": "Write a function `start_withp(words)` that returns a list of all words from the input list that begin with the lowercase letter 'p', preserving their original order.",
+   "tests": "tests/test_syn_mbpp_305_simplify_70dc01.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_305_subcase_0522d5",
+   "entry": "nth_p_word",
+   "spec": "Define a function nth_p_word(words, n) that returns the n-th (1-based) string in words whose first character is 'p' or 'P'. Ignore non-string entries and empty strings. If n is not a positive integer, or if there are fewer than n matching words, return None.",
+   "tests": "tests/test_syn_mbpp_305_subcase_0522d5.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_307_simplify_55419f",
+   "entry": "colon_tuplex",
+   "spec": "Define a function `colon_tuplex(values, start, stop)` that returns the part of the tuple `values` from index `start` up to but not including index `stop`, using ordinary two-index tuple slicing. It does not need to handle a step argument.",
+   "tests": "tests/test_syn_mbpp_307_simplify_55419f.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_307_subcase_80e858",
+   "entry": "first_column",
+   "spec": "Write a function first_column(rows) that takes a tuple of tuples and returns a tuple containing the first item from each row, in order. If rows is empty, return an empty tuple. If any row is empty, raise ValueError. Do not modify the input.",
+   "tests": "tests/test_syn_mbpp_307_subcase_80e858.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_310_simplify_c848e2",
+   "entry": "list_to_tuple",
+   "spec": "Write a function named `list_to_tuple` that takes a list of characters and returns a tuple containing the same characters in the same order. This is a simplified version of converting a string to a tuple because the input is already a list, removing the need to treat a string as an iterable of characters.",
+   "tests": "tests/test_syn_mbpp_310_simplify_c848e2.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_391_simplify_285d5f",
+   "entry": "convert_list_dictionary",
+   "spec": "Define convert_list_dictionary(keys, values) to accept two equally long lists and return a dictionary whose keys come from keys and whose values are one-level nested dictionaries with the single key 'value' mapped to the corresponding item from values. Pair items by position; if both lists are empty, return {}. Assume the two lists have equal length.",
+   "tests": "tests/test_syn_mbpp_391_simplify_285d5f.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_391_subcase_de79a8",
+   "entry": "lists_to_dict",
+   "spec": "Write a function `lists_to_dict(keys, values)` that combines two equally long lists into a dictionary. Each item from `keys` becomes a key whose corresponding value is the item at the same index in `values`. If a key appears more than once, the later value should overwrite the earlier one. Return an empty dictionary when both lists are empty, and do not modify either input list.",
+   "tests": "tests/test_syn_mbpp_391_subcase_de79a8.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_393_subcase_8a8a14",
+   "entry": "first_longest_index",
+   "spec": "Write a function `first_longest_index(lists)` that returns the index of the first sublist with the greatest length, or -1 when `lists` is empty. Ties go to the earlier sublist, and every element is assumed to be a sequence with a length.",
+   "tests": "tests/test_syn_mbpp_393_subcase_8a8a14.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_396_simplify_adf4fa",
+   "entry": "check_char",
+   "spec": "Write a function `check_char` that takes a non-empty string and returns True if its first character is the same as its last character, otherwise False. You may assume the input string is never empty.",
+   "tests": "tests/test_syn_mbpp_396_simplify_adf4fa.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_396_subcase_9f6a3f",
+   "entry": "check_char_normalized",
+   "spec": "Define `check_char_normalized(s)` to return True when, after removing leading and trailing whitespace and comparing case-insensitively, the resulting text is non-empty and its first and last characters are equal; return False for an empty or whitespace-only string. A single remaining character counts as matching itself.",
+   "tests": "tests/test_syn_mbpp_396_subcase_9f6a3f.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_398_simplify_ed5f4d",
+   "entry": "sum_of_digits",
+   "spec": "Write a function `sum_of_digits` that takes a single non-negative integer and returns the sum of its decimal digits. For 0, return 0.",
+   "tests": "tests/test_syn_mbpp_398_simplify_ed5f4d.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_398_subcase_7cca0c",
+   "entry": "digit_sum",
+   "spec": "Write a function `digit_sum(n)` that returns the sum of the decimal digits of a single non-negative integer `n`, returning 0 when `n` is 0.",
+   "tests": "tests/test_syn_mbpp_398_subcase_7cca0c.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_400_simplify_88dd55",
+   "entry": "extract_freq",
+   "spec": "Write a function extract_freq(items) that takes a list of integers and returns the number of distinct integer values it contains. Return 0 for an empty list, and do not modify the input list.",
+   "tests": "tests/test_syn_mbpp_400_simplify_88dd55.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_400_subcase_b983c0",
+   "entry": "repeated_tuples",
+   "spec": "Write a function `repeated_tuples(items)` that returns a list containing each tuple that appears at least twice in `items`, exactly once, in the order of its first appearance. The input is a list of tuples and may be empty. Only repeated tuples should appear in the result; tuples that occur once are omitted.",
+   "tests": "tests/test_syn_mbpp_400_subcase_b983c0.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_407_simplify_4a3168",
+   "entry": "rearrange_bigger",
+   "spec": "Write a function rearrange_bigger(n) that returns the next larger integer formed by rearranging the decimal digits of n, assuming all digits of n are distinct. If no larger rearrangement of the digits exists, return -1. For example, rearrange_bigger(123) returns 132, while rearrange_bigger(321) returns -1.",
+   "tests": "tests/test_syn_mbpp_407_simplify_4a3168.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_407_subcase_c44f8c",
+   "entry": "next_bigger_single_swap",
+   "spec": "Write a function next_bigger_single_swap(n) that takes a positive integer n and returns the smallest integer greater than n obtainable by swapping exactly one pair of different digit positions in the decimal representation of n. If no such swap exists, return -1. The resulting number must not have a leading zero.",
+   "tests": "tests/test_syn_mbpp_407_subcase_c44f8c.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_410_simplify_d30f42",
+   "entry": "min_val",
+   "spec": "Write a function min_val(values) that returns the minimum value in a non-empty list of numbers. The input list is homogeneous, containing only int or float values, so no mixed-type handling is required.",
+   "tests": "tests/test_syn_mbpp_410_simplify_d30f42.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_410_subcase_7d2c17",
+   "entry": "min_numeric",
+   "spec": "Write a function `min_numeric(values)` that returns the smallest numeric value in a heterogeneous list. Numeric values are ints and floats, but bool values are not considered numeric even though bool is a subclass of int; ignore all non-numeric values. If the list contains no numeric values, return None.",
+   "tests": "tests/test_syn_mbpp_410_subcase_7d2c17.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_411_subcase_830aae",
+   "entry": "snake_to_pascal",
+   "spec": "Write a function `snake_to_pascal` that converts a snake case string to Pascal case. Underscores separate words; leading, trailing, and repeated underscores are ignored. For each non-empty word, uppercase its first character and lowercase the rest, leaving digits unchanged, then concatenate the words with no separator. An empty string or a string containing only underscores returns an empty string.",
+   "tests": "tests/test_syn_mbpp_411_subcase_830aae.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_417_simplify_3dc694",
+   "entry": "group_tuples",
+   "spec": "Write a function group_tuples(tuples) that groups a list of tuples by their first element and returns a dictionary mapping each first element to the number of tuples that start with it. The input may be empty, and the order of keys in the returned dictionary does not matter.",
+   "tests": "tests/test_syn_mbpp_417_simplify_3dc694.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_417_subcase_e49268",
+   "entry": "count_first_elements",
+   "spec": "Write a function `count_first_elements` that takes a list of non-empty tuples and returns a dictionary mapping each tuple's first element to the number of tuples in the list that start with that element. The input list may be empty, in which case return an empty dictionary. First elements are assumed hashable; the order of dictionary keys does not matter.",
+   "tests": "tests/test_syn_mbpp_417_subcase_e49268.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_419_simplify_b1ff8d",
+   "entry": "round_and_sum",
+   "spec": "Write a function `round_and_sum` that takes a list of numbers, rounds each number, and returns the sum of the rounded numbers multiplied by the length of the list.",
+   "tests": "tests/test_syn_mbpp_419_simplify_b1ff8d.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_419_subcase_38b84b",
+   "entry": "rounded_sum",
+   "spec": "Write a function `rounded_sum(numbers)` that returns the sum of the numbers in the list after rounding each one to the nearest integer using Python's built-in `round`. The list may contain positive or negative floats, integers, and may be empty; an empty list should produce 0.",
+   "tests": "tests/test_syn_mbpp_419_subcase_38b84b.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_421_simplify_73380e",
+   "entry": "concatenate_tuple",
+   "spec": "Write a function `concatenate_tuple(items, delimiter)` that joins a tuple of strings using the given string delimiter and returns the resulting string. The tuple may be empty; all tuple elements and the delimiter are guaranteed to be strings.",
+   "tests": "tests/test_syn_mbpp_421_simplify_73380e.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_421_subcase_f7f7fa",
+   "entry": "concatenate_tuple",
+   "spec": "Define `concatenate_tuple(values, delimiter)` that returns a string formed by processing the tuple `values`: skip any `None` element, recursively process any element that is itself a tuple using the same delimiter, convert every other element to text with `str`, and finally join the processed pieces with `str(delimiter)`; an empty tuple yields the empty string, and an empty nested tuple contributes an empty piece.",
+   "tests": "tests/test_syn_mbpp_421_subcase_f7f7fa.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_424_simplify_46adb5",
+   "entry": "extract_initial",
+   "spec": "Write a function `extract_initial` that takes a tuple of non-empty strings and returns a tuple containing only the first character of each string.",
+   "tests": "tests/test_syn_mbpp_424_simplify_46adb5.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_424_subcase_f27d0d",
+   "entry": "extract_rear_from_string",
+   "spec": "Write a function `extract_rear_from_string(text)` that returns the final character of a single string. If the string is empty, return an empty string. The returned character should be preserved exactly, including spaces or punctuation.",
+   "tests": "tests/test_syn_mbpp_424_subcase_f27d0d.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_56_subcase_707f67",
+   "entry": "reverse_number",
+   "spec": "Write a Python function `reverse_number(n)` that returns the integer formed by reversing the decimal digits of a non-negative integer `n`. Leading zeros in the reversed result are dropped naturally, so `reverse_number(120)` returns `21` and `reverse_number(0)` returns `0`.",
+   "tests": "tests/test_syn_mbpp_56_subcase_707f67.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_70_simplify_37aaa8",
+   "entry": "find_equal_tuple",
+   "spec": "Write a function find_equal_tuple(a, b) that takes exactly two tuples and returns True if they have the same length, otherwise False.",
+   "tests": "tests/test_syn_mbpp_70_simplify_37aaa8.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_83_subcase_61da1a",
+   "entry": "ascii_mod_value",
+   "spec": "Write a Python function `ascii_mod_value(text)` that returns the integer remainder from 0 through 25 obtained by summing the ASCII values of every character in `text` and reducing that total modulo 26. For an empty string the result should be 0.",
+   "tests": "tests/test_syn_mbpp_83_subcase_61da1a.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_87_simplify_a0721e",
+   "entry": "merge_dictionaries_three",
+   "spec": "Write a function merge_dictionaries_three(d1, d2, d3) that returns a new dictionary containing all items from the three input dictionaries. The input dictionaries are guaranteed to have pairwise disjoint keys, so there are no key collisions to resolve; the function should not modify the inputs.",
+   "tests": "tests/test_syn_mbpp_87_simplify_a0721e.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_87_subcase_a66f88",
+   "entry": "merge_dictionaries_two",
+   "spec": "Write a function `merge_dictionaries_two(left, right)` that returns a new dictionary containing all key-value pairs from `left` and `right`. If a key occurs in both dictionaries, the value from `right` must be used. The input dictionaries must not be modified.",
+   "tests": "tests/test_syn_mbpp_87_subcase_a66f88.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_90_simplify_aa932d",
+   "entry": "len_log",
+   "spec": "Define a function `len_log(words)` that takes a non-empty list of words (strings) and returns the length of the longest word in the list. You may assume every element is a non-empty word and the list contains at least one word.",
+   "tests": "tests/test_syn_mbpp_90_simplify_aa932d.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_90_subcase_89a6ae",
+   "entry": "len_log",
+   "spec": "Write a Python function `len_log(text)` that returns the length of the longest contiguous sequence of ASCII letters in `text`. Any character that is not an ASCII letter separates words, and if there are no letters the function should return 0.",
+   "tests": "tests/test_syn_mbpp_90_subcase_89a6ae.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_91_simplify_4fcb95",
+   "entry": "find_substring",
+   "spec": "Write a function find_substring(s, values) that returns True if s is exactly equal to one of the strings in the list values, and False otherwise. This is like checking for a full-string match in the list, not whether s appears as a substring inside another string.",
+   "tests": "tests/test_syn_mbpp_91_simplify_4fcb95.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "syn_mbpp_91_subcase_a19921",
+   "entry": "find_substring_indices",
+   "spec": "Write a function `find_substring_indices(text, needle)` that returns a list of all starting indices where `needle` occurs as a contiguous substring of `text`, treating uppercase and lowercase letters as equal. Occurrences may overlap. If `needle` is empty, return an empty list.",
+   "tests": "tests/test_syn_mbpp_91_subcase_a19921.py",
+   "timeout_s": 60
+  }
+ ]
+}
