@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_590",
+ "source": "families/mbpp-basics",
+ "entry": "polar_rect",
+ "spec": "Write a function to convert polar coordinates to rectangular coordinates.\n\nDefine the function as `polar_rect`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "b39b68e907a0f3f1",
+ "test_digest": "2fa6c93abc3cd396",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import polar_rect  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert polar_rect(3,4)==((5.0, 0.9272952180016122), (-2+2.4492935982947064e-16j))\n        assert polar_rect(4,7)==((8.06225774829855, 1.0516502125483738), (-2+2.4492935982947064e-16j))\n        assert polar_rect(15,17)==((22.67156809750927, 0.8478169733934057), (-2+2.4492935982947064e-16j))\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

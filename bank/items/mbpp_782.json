@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_782",
+ "source": "families/mbpp-basics",
+ "entry": "odd_length_sum",
+ "spec": "Write a python function to find the sum of all odd length subarrays. https://www.geeksforgeeks.org/sum-of-all-odd-length-subarrays/\n\nDefine the function as `odd_length_sum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "03de6fed284a2b50",
+ "test_digest": "d605614a287ea9af",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import odd_length_sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert odd_length_sum([1,2,4]) == 14\n        assert odd_length_sum([1,2,1,2]) == 15\n        assert odd_length_sum([1,7]) == 8\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

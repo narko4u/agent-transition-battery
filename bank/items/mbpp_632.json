@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_632",
+ "source": "families/mbpp-basics",
+ "entry": "move_zero",
+ "spec": "Write a python function to move all zeroes to the end of the given list.\n\nDefine the function as `move_zero`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "5acf5633c5e213c4",
+ "test_digest": "6a7c02c0bc6db9f5",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import move_zero  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert move_zero([1,0,2,0,3,4]) == [1,2,3,4,0,0]\n        assert move_zero([2,3,2,0,0,4,0,5,0]) == [2,3,2,4,5,0,0,0,0]\n        assert move_zero([0,1,0,1,1]) == [1,1,1,0,0]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

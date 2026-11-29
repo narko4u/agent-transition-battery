@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_573",
+ "source": "families/mbpp-basics",
+ "entry": "unique_product",
+ "spec": "Write a python function to calculate the product of the unique numbers in a given list.\n\nDefine the function as `unique_product`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "f9b9def3013c79be",
+ "test_digest": "44e6a685b986a215",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import unique_product  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert unique_product([10, 20, 30, 40, 20, 50, 60, 40]) ==  720000000\n        assert unique_product([1, 2, 3, 1,]) == 6\n        assert unique_product([7, 8, 9, 0, 1, 1]) == 0\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_8",
+ "source": "families/mbpp-basics",
+ "entry": "square_nums",
+ "spec": "Write a function to find squares of individual elements in a list.\n\nDefine the function as `square_nums`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "827156cb713c18f9",
+ "test_digest": "514732aeee4ff0a9",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import square_nums  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert square_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])==[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]\n        assert square_nums([10,20,30])==([100,400,900])\n        assert square_nums([12,15])==([144,225])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

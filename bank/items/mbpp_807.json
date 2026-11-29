@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_807",
+ "source": "families/mbpp-basics",
+ "entry": "first_odd",
+ "spec": "Write a python function to find the first odd number in a given list of numbers.\n\nDefine the function as `first_odd`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "46d320c580ba7efc",
+ "test_digest": "3fd43ea80df1d182",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import first_odd  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert first_odd([1,3,5]) == 1\n        assert first_odd([2,4,1,3]) == 1\n        assert first_odd ([8,9,1]) == 9\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

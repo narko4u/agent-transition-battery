@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_404",
+ "source": "families/mbpp-basics",
+ "entry": "minimum",
+ "spec": "Write a python function to find the minimum of two numbers.\n\nDefine the function as `minimum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "db875233cbfd725c",
+ "test_digest": "09a36a4d2126e37b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import minimum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert minimum(1,2) == 1\n        assert minimum(-5,-4) == -5\n        assert minimum(0,0) == 0\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

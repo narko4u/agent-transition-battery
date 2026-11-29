@@ -1,0 +1,11 @@
+{
+ "id": "slugify",
+ "source": "families/python-basics",
+ "entry": "slugify",
+ "spec": "Write slugify(text) -> str.\nLowercase. Replace every run of characters that are not ASCII letters or digits with a single\nhyphen. Strip leading and trailing hyphens. Return \"\" when nothing remains.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "4ee963f6933e5d87",
+ "test_digest": "a32d7904737f55e3",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import slugify\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(slugify(\"Hello, World!\"), \"hello-world\")\n        self.assertEqual(slugify(\"  A  B  \"), \"a-b\")\n        self.assertEqual(slugify(\"Caf\u00e9 Ol\u00e9\"), \"caf-ol\")\n        self.assertEqual(slugify(\"!!!\"), \"\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

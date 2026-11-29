@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_597",
+ "source": "families/mbpp-basics",
+ "entry": "find_kth",
+ "spec": "Write a function to find kth element from the given two sorted arrays.\n\nDefine the function as `find_kth`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "83e04b0ef033913e",
+ "test_digest": "b181f9bcf9ce2b51",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_kth  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_kth([2, 3, 6, 7, 9], [1, 4, 8, 10], 5) == 6\n        assert find_kth([100, 112, 256, 349, 770], [72, 86, 113, 119, 265, 445, 892], 7) == 256\n        assert find_kth([3, 4, 7, 8, 10], [2, 5, 9, 11], 6) == 8\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

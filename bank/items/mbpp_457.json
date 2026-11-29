@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_457",
+ "source": "families/mbpp-basics",
+ "entry": "Find_Min",
+ "spec": "Write a python function to find the sublist having minimum length.\n\nDefine the function as `Find_Min`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "308c620496d22b9e",
+ "test_digest": "832b3a980a1771f2",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import Find_Min  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert Find_Min([[1],[1,2],[1,2,3]]) == [1]\n        assert Find_Min([[1,1],[1,1,1],[1,2,7,8]]) == [1,1]\n        assert Find_Min([['x'],['x','y'],['x','y','z']]) == ['x']\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

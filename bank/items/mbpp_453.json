@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_453",
+ "source": "families/mbpp-basics",
+ "entry": "sumofFactors",
+ "spec": "Write a python function to find the sum of even factors of a number.\n\nDefine the function as `sumofFactors`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "ef641dae99941f6e",
+ "test_digest": "c71211bcba9b97db",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sumofFactors  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sumofFactors(18) == 26\n        assert sumofFactors(30) == 48\n        assert sumofFactors(6) == 8\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

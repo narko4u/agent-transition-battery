@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_450",
+ "source": "families/mbpp-basics",
+ "entry": "extract_string",
+ "spec": "Write a function to extract specified size of strings from a given list of string values.\n\nDefine the function as `extract_string`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "191b88f00fbbc853",
+ "test_digest": "b81732b96300ab7b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import extract_string  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert extract_string(['Python', 'list', 'exercises', 'practice', 'solution'] ,8)==['practice', 'solution']\n        assert extract_string(['Python', 'list', 'exercises', 'practice', 'solution'] ,6)==['Python']\n        assert extract_string(['Python', 'list', 'exercises', 'practice', 'solution'] ,9)==['exercises']\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

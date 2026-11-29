@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_83",
+ "source": "families/mbpp-basics",
+ "entry": "get_Char",
+ "spec": "Write a python function to find the character made by adding the ASCII value of all the characters of the given string modulo 26.\n\nDefine the function as `get_Char`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "b1a2b666c9dfa2ea",
+ "test_digest": "19a5d767745e217c",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import get_Char  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert get_Char(\"abc\") == \"f\"\n        assert get_Char(\"gfg\") == \"t\"\n        assert get_Char(\"ab\") == \"c\"\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

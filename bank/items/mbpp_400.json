@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_400",
+ "source": "families/mbpp-basics",
+ "entry": "extract_freq",
+ "spec": "Write a function to extract the number of unique tuples in the given list.\n\nDefine the function as `extract_freq`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "1cad37badf4c8d47",
+ "test_digest": "95645934bd16766f",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import extract_freq  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert extract_freq([(3, 4), (1, 2), (4, 3), (5, 6)] ) == 3\n        assert extract_freq([(4, 15), (2, 3), (5, 4), (6, 7)] ) == 4\n        assert extract_freq([(5, 16), (2, 3), (6, 5), (6, 9)] ) == 4\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

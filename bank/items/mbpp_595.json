@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_595",
+ "source": "families/mbpp-basics",
+ "entry": "min_Swaps",
+ "spec": "Write a python function to count minimum number of swaps required to convert one binary number represented as a string to another.\n\nDefine the function as `min_Swaps`.",
+ "band": "hard",
+ "seed_score": 0.3333,
+ "digest": "df00a66a1a3d2a64",
+ "test_digest": "4e261a1ef8195f62",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import min_Swaps  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert min_Swaps(\"1101\",\"1110\") == 1\n        assert min_Swaps(\"111\",\"000\") == \"Not Possible\"\n        assert min_Swaps(\"111\",\"110\") == \"Not Possible\"\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

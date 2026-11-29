@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_732",
+ "source": "families/mbpp-basics",
+ "entry": "replace_specialchar",
+ "spec": "Write a function to replace all occurrences of spaces, commas, or dots with a colon.\n\nDefine the function as `replace_specialchar`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "66ebe6dd23673729",
+ "test_digest": "8f5dc84af0c4e013",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import replace_specialchar  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert replace_specialchar('Python language, Programming language.')==('Python:language::Programming:language:')\n        assert replace_specialchar('a b c,d e f')==('a:b:c:d:e:f')\n        assert replace_specialchar('ram reshma,ram rahim')==('ram:reshma:ram:rahim')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

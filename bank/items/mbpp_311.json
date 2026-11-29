@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_311",
+ "source": "families/mbpp-basics",
+ "entry": "set_left_most_unset_bit",
+ "spec": "Write a python function to set the left most unset bit.\n\nDefine the function as `set_left_most_unset_bit`.",
+ "band": "middle",
+ "seed_score": 0.6667,
+ "digest": "7234024af928abb2",
+ "test_digest": "e9d8e1aec75c9cb3",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import set_left_most_unset_bit  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert set_left_most_unset_bit(10) == 14\n        assert set_left_most_unset_bit(12) == 14\n        assert set_left_most_unset_bit(15) == 15\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

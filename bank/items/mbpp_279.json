@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_279",
+ "source": "families/mbpp-basics",
+ "entry": "is_num_decagonal",
+ "spec": "Write a function to find the nth decagonal number.\n\nDefine the function as `is_num_decagonal`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "243717ae82289f63",
+ "test_digest": "b7cb0e08a23d34b6",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import is_num_decagonal  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert is_num_decagonal(3) == 27\n        assert is_num_decagonal(7) == 175\n        assert is_num_decagonal(10) == 370\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

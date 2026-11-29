@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_461",
+ "source": "families/mbpp-basics",
+ "entry": "upper_ctr",
+ "spec": "Write a python function to count the upper case characters in a given string.\n\nDefine the function as `upper_ctr`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "deca021456ef1208",
+ "test_digest": "2018c3471bf190dc",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import upper_ctr  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert upper_ctr('PYthon') == 1\n        assert upper_ctr('BigData') == 1\n        assert upper_ctr('program') == 0\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

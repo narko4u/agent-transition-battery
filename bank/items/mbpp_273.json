@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_273",
+ "source": "families/mbpp-basics",
+ "entry": "substract_elements",
+ "spec": "Write a function that takes in two tuples and subtracts the elements of the first tuple by the elements of the second tuple with the same index.\n\nDefine the function as `substract_elements`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "2c6f516c2e605c41",
+ "test_digest": "c111830bb2354e41",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import substract_elements  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert substract_elements((10, 4, 5), (2, 5, 18)) == (8, -1, -13)\n        assert substract_elements((11, 2, 3), (24, 45 ,16)) == (-13, -43, -13)\n        assert substract_elements((7, 18, 9), (10, 11, 12)) == (-3, 7, -3)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_401",
+ "source": "families/mbpp-basics",
+ "entry": "add_nested_tuples",
+ "spec": "Write a function to perform index wise addition of tuple elements in the given two nested tuples.\n\nDefine the function as `add_nested_tuples`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "9a98a8d630ee4064",
+ "test_digest": "5d5248877af69da3",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import add_nested_tuples  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert add_nested_tuples(((1, 3), (4, 5), (2, 9), (1, 10)), ((6, 7), (3, 9), (1, 1), (7, 3))) == ((7, 10), (7, 14), (3, 10), (8, 13))\n        assert add_nested_tuples(((2, 4), (5, 6), (3, 10), (2, 11)), ((7, 8), (4, 10), (2, 2), (8, 4))) == ((9, 12), (9, 16), (5, 12), (10, 15))\n        assert add_nested_tuples(((3, 5), (6, 7), (4, 11), (3, 12)), ((8, 9), (5, 11), (3, 3), (9, 5))) == ((11, 14), (11, 18), (7, 14), (12, 17))\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

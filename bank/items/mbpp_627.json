@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_627",
+ "source": "families/mbpp-basics",
+ "entry": "find_First_Missing",
+ "spec": "Write a python function to find the smallest missing number from a sorted list of natural numbers.\n\nDefine the function as `find_First_Missing`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "69a9c93c0bd0acb5",
+ "test_digest": "8ced9d7f572fe9c8",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_First_Missing  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_First_Missing([0,1,2,3]) == 4\n        assert find_First_Missing([0,1,2,6,9]) == 3\n        assert find_First_Missing([2,3,5,8,9]) == 0\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

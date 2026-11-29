@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_77",
+ "source": "families/mbpp-basics",
+ "entry": "is_Diff",
+ "spec": "Write a python function to find whether a number is divisible by 11.\n\nDefine the function as `is_Diff`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "327b204ef8ab4a61",
+ "test_digest": "890d0e7dbfd5d62e",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import is_Diff  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert is_Diff (12345) == False\n        assert is_Diff(1212112) == True\n        assert is_Diff(1212) == False\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

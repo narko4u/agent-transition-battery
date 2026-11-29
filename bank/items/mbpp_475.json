@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_475",
+ "source": "families/mbpp-basics",
+ "entry": "sort_counter",
+ "spec": "Write a function to sort a dictionary by value.\n\nDefine the function as `sort_counter`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "2cf0ec95eaeed783",
+ "test_digest": "dbdd2cee5c3012f4",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sort_counter  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sort_counter({'Math':81, 'Physics':83, 'Chemistry':87})==[('Chemistry', 87), ('Physics', 83), ('Math', 81)]\n        assert sort_counter({'Math':400, 'Physics':300, 'Chemistry':250})==[('Math', 400), ('Physics', 300), ('Chemistry', 250)]\n        assert sort_counter({'Math':900, 'Physics':1000, 'Chemistry':1250})==[('Chemistry', 1250), ('Physics', 1000), ('Math', 900)]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

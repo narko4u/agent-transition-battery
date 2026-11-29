@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_247",
+ "source": "families/mbpp-basics",
+ "entry": "lps",
+ "spec": "Write a function to find the length of the longest palindromic subsequence in the given string.\n\nDefine the function as `lps`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "393f910b3961db45",
+ "test_digest": "c74d439576354d92",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import lps  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert lps(\"TENS FOR TENS\") == 5\n        assert lps(\"CARDIO FOR CARDS\") == 7\n        assert lps(\"PART OF THE JOURNEY IS PART\") == 9\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

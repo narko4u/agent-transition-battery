@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_759",
+ "source": "families/mbpp-basics",
+ "entry": "is_decimal",
+ "spec": "Write a function to check whether a given string is a decimal number with a precision of 2.\n\nDefine the function as `is_decimal`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "67f5ebab448c5d09",
+ "test_digest": "8f22b9b772ef3f3a",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import is_decimal  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert is_decimal('123.11')==True\n        assert is_decimal('e666.86')==False\n        assert is_decimal('3.124587')==False\n        assert is_decimal('1.11')==True\n        assert is_decimal('1.1.11')==False\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_593",
+ "source": "families/mbpp-basics",
+ "entry": "removezero_ip",
+ "spec": "Write a function to remove leading zeroes from an ip address.\n\nDefine the function as `removezero_ip`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "56aa4f6af1481d8b",
+ "test_digest": "89d3e42ae692824f",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import removezero_ip  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert removezero_ip(\"216.08.094.196\")==('216.8.94.196')\n        assert removezero_ip(\"12.01.024\")==('12.1.24')\n        assert removezero_ip(\"216.08.094.0196\")==('216.8.94.196')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

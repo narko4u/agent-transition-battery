@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_468",
+ "source": "families/mbpp-basics",
+ "entry": "max_product",
+ "spec": "Write a function to find the maximum product formed by multiplying numbers of an increasing subsequence of that array.\n\nDefine the function as `max_product`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "b4214a52ed2710a6",
+ "test_digest": "43b681c282bbb047",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import max_product  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert max_product([3, 100, 4, 5, 150, 6]) == 3000\n        assert max_product([4, 42, 55, 68, 80]) == 50265600\n        assert max_product([10, 22, 9, 33, 21, 50, 41, 60]) == 2460\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

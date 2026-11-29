@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_250",
+ "source": "families/mbpp-basics",
+ "entry": "count_X",
+ "spec": "Write a python function that takes in a tuple and an element and counts the occcurences of the element in the tuple.\n\nDefine the function as `count_X`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "3dbe2b3db599098c",
+ "test_digest": "a52f0ff688bd776e",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_X  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_X((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),4) == 0\n        assert count_X((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),10) == 3\n        assert count_X((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),8) == 4\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

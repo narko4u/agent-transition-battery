@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_808",
+ "source": "families/mbpp-basics",
+ "entry": "check_K",
+ "spec": "Write a function to check if the given tuples contain the k or not.\n\nDefine the function as `check_K`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "e89c73943746701d",
+ "test_digest": "63136fe4b5c42ae8",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import check_K  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert check_K((10, 4, 5, 6, 8), 6) == True\n        assert check_K((1, 2, 3, 4, 5, 6), 7) == False\n        assert check_K((7, 8, 9, 44, 11, 12), 11) == True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

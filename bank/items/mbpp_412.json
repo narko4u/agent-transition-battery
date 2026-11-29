@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_412",
+ "source": "families/mbpp-basics",
+ "entry": "remove_odd",
+ "spec": "Write a python function to remove odd numbers from a given list.\n\nDefine the function as `remove_odd`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "4cde5672ab922c02",
+ "test_digest": "7d1a821997382fdd",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import remove_odd  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert remove_odd([1,2,3]) == [2]\n        assert remove_odd([2,4,6]) == [2,4,6]\n        assert remove_odd([10,20,3]) == [10,20]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

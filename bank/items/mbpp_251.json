@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_251",
+ "source": "families/mbpp-basics",
+ "entry": "insert_element",
+ "spec": "Write a function that takes in a list and an element and inserts the element before each element in the list, and returns the resulting list.\n\nDefine the function as `insert_element`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "fdf6704a9c82a2af",
+ "test_digest": "edf6f9ef39709463",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import insert_element  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert insert_element(['Red', 'Green', 'Black'] ,'c')==['c', 'Red', 'c', 'Green', 'c', 'Black']\n        assert insert_element(['python', 'java'] ,'program')==['program', 'python', 'program', 'java']\n        assert insert_element(['happy', 'sad'] ,'laugh')==['laugh', 'happy', 'laugh', 'sad']\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

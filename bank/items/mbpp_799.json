@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_799",
+ "source": "families/mbpp-basics",
+ "entry": "left_rotate",
+ "spec": "Write a function to that rotate left bits by d bits a given number. We assume that the number is 32 bit.\n\nDefine the function as `left_rotate`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "3052142cdb6753d5",
+ "test_digest": "df7aafbfa8ba1344",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import left_rotate  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert left_rotate(16,2) == 64\n        assert left_rotate(10,2) == 40\n        assert left_rotate(99,3) == 792\n        assert left_rotate(99,3) == 792\n        assert left_rotate(0b0001,3) == 0b1000\n        assert left_rotate(0b0101,3) == 0b101000\n        assert left_rotate(0b11101,3) == 0b11101000\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

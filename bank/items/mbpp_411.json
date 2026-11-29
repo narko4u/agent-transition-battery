@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_411",
+ "source": "families/mbpp-basics",
+ "entry": "snake_to_camel",
+ "spec": "Write a function to convert the given snake case string to camel case string.\n\nDefine the function as `snake_to_camel`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "83f6f342c2c6986d",
+ "test_digest": "efcf24e19c52c377",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import snake_to_camel  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert snake_to_camel('android_tv') == 'AndroidTv'\n        assert snake_to_camel('google_pixel') == 'GooglePixel'\n        assert snake_to_camel('apple_watch') == 'AppleWatch'\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_396",
+ "source": "families/mbpp-basics",
+ "entry": "check_char",
+ "spec": "Write a function to check whether the given string starts and ends with the same character or not.\n\nDefine the function as `check_char`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "a898cfa7ec9ac838",
+ "test_digest": "fb25bd08d48d89e7",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import check_char  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert check_char(\"abba\") == \"Valid\"\n        assert check_char(\"a\") == \"Valid\"\n        assert check_char(\"abcd\") == \"Invalid\"\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

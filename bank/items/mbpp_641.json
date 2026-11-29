@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_641",
+ "source": "families/mbpp-basics",
+ "entry": "is_nonagonal",
+ "spec": "Write a function to find the nth nonagonal number.\n\nDefine the function as `is_nonagonal`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "836d2dd185e839b2",
+ "test_digest": "44031eb74a5c3ce1",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import is_nonagonal  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert is_nonagonal(10) == 325\n        assert is_nonagonal(15) == 750\n        assert is_nonagonal(18) == 1089\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

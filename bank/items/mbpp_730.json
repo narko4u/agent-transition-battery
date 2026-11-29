@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_730",
+ "source": "families/mbpp-basics",
+ "entry": "consecutive_duplicates",
+ "spec": "Write a function to remove consecutive duplicates of a given list.\n\nDefine the function as `consecutive_duplicates`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "06224f50e408eb49",
+ "test_digest": "e2c2f319463a9c67",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import consecutive_duplicates  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert consecutive_duplicates([0, 0, 1, 2, 3, 4, 4, 5, 6, 6, 6, 7, 8, 9, 4, 4 ])==[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 4]\n        assert consecutive_duplicates([10, 10, 15, 19, 18, 18, 17, 26, 26, 17, 18, 10])==[10, 15, 19, 18, 17, 26, 17, 18, 10]\n        assert consecutive_duplicates(['a', 'a', 'b', 'c', 'd', 'd'])==['a', 'b', 'c', 'd']\n        assert consecutive_duplicates(['a', 'a', 'b', 'c', 'd', 'd', 'a', 'a'])==['a', 'b', 'c', 'd', 'a']\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

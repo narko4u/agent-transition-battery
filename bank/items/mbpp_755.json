@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_755",
+ "source": "families/mbpp-basics",
+ "entry": "second_smallest",
+ "spec": "Write a function to find the second smallest number in a list.\n\nDefine the function as `second_smallest`.",
+ "band": "hard",
+ "seed_score": 0.25,
+ "digest": "b9411b5aed560ad7",
+ "test_digest": "adb4d28e9de85d1c",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import second_smallest  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert second_smallest([1, 2, -8, -2, 0, -2])==-2\n        assert second_smallest([1, 1, -0.5, 0, 2, -2, -2])==-0.5\n        assert second_smallest([2,2])==None\n        assert second_smallest([2,2,2])==None\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

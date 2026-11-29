@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_86",
+ "source": "families/mbpp-basics",
+ "entry": "centered_hexagonal_number",
+ "spec": "Write a function to find nth centered hexagonal number.\n\nDefine the function as `centered_hexagonal_number`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "b415d0445673728d",
+ "test_digest": "e513af1585f1b826",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import centered_hexagonal_number  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert centered_hexagonal_number(10) == 271\n        assert centered_hexagonal_number(2) == 7\n        assert centered_hexagonal_number(9) == 217\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

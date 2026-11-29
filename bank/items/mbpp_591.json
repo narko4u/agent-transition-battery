@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_591",
+ "source": "families/mbpp-basics",
+ "entry": "swap_List",
+ "spec": "Write a python function to interchange the first and last elements in a list.\n\nDefine the function as `swap_List`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "3986b326e9c7d547",
+ "test_digest": "9312e168231db44c",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import swap_List  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert swap_List([12, 35, 9, 56, 24]) == [24, 35, 9, 56, 12]\n        assert swap_List([1, 2, 3]) == [3, 2, 1]\n        assert swap_List([4, 5, 6]) == [6, 5, 4]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

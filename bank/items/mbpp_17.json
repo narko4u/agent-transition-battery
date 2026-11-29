@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_17",
+ "source": "families/mbpp-basics",
+ "entry": "square_perimeter",
+ "spec": "Write a function that returns the perimeter of a square given its side length as input.\n\nDefine the function as `square_perimeter`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "287c256db3d16fa7",
+ "test_digest": "020d4f90b3c4efba",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import square_perimeter  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert square_perimeter(10)==40\n        assert square_perimeter(5)==20\n        assert square_perimeter(4)==16\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

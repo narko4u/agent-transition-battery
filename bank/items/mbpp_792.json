@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_792",
+ "source": "families/mbpp-basics",
+ "entry": "count_list",
+ "spec": "Write a python function to count the number of lists in a given number of lists.\n\nDefine the function as `count_list`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "13c24f83bac58b4d",
+ "test_digest": "aec59c3e1ebc8e25",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_list  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_list([[1, 3], [5, 7], [9, 11], [13, 15, 17]]) == 4\n        assert count_list([[1,2],[2,3],[4,5]]) == 3\n        assert count_list([[1,0],[2,0]]) == 2\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

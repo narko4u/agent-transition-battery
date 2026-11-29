@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_798",
+ "source": "families/mbpp-basics",
+ "entry": "_sum",
+ "spec": "Write a python function to find the sum of an array.\n\nDefine the function as `_sum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "ccde6feb30aa41fb",
+ "test_digest": "04412e5892b47c6b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import _sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert _sum([1, 2, 3]) == 6\n        assert _sum([15, 12, 13, 10]) == 50\n        assert _sum([0, 1, 2]) == 3\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

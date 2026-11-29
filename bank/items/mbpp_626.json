@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_626",
+ "source": "families/mbpp-basics",
+ "entry": "triangle_area",
+ "spec": "Write a python function to find the area of the largest triangle that can be inscribed in a semicircle with a given radius.\n\nDefine the function as `triangle_area`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "9deabddd294669a0",
+ "test_digest": "22ec6756ffc66aa5",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import triangle_area  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert triangle_area(-1) == None\n        assert triangle_area(0) == 0\n        assert triangle_area(2) == 4\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

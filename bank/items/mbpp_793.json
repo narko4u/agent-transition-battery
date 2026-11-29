@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_793",
+ "source": "families/mbpp-basics",
+ "entry": "last",
+ "spec": "Write a python function to find the last position of an element in a sorted array.\n\nDefine the function as `last`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "130ffeb64ebda5ae",
+ "test_digest": "1ba88b50100e380f",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import last  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert last([1,2,3],1) == 0\n        assert last([1,1,1,2,3,4],1) == 2\n        assert last([2,3,2,3,6,8,9],3) == 3\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

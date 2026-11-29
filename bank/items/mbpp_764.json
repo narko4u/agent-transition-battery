@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_764",
+ "source": "families/mbpp-basics",
+ "entry": "number_ctr",
+ "spec": "Write a python function to count number of digits in a given string.\n\nDefine the function as `number_ctr`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "1957249c28d29bac",
+ "test_digest": "6220d738498a1f41",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import number_ctr  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert number_ctr('program2bedone') == 1\n        assert number_ctr('3wonders') == 1\n        assert number_ctr('123') == 3\n        assert number_ctr('3wond-1ers2') == 3\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

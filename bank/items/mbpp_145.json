@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_145",
+ "source": "families/mbpp-basics",
+ "entry": "max_Abs_Diff",
+ "spec": "Write a python function to find the maximum difference between any two elements in a given array.\n\nDefine the function as `max_Abs_Diff`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "21623620357acd4c",
+ "test_digest": "2f1c783c5d56d60a",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import max_Abs_Diff  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert max_Abs_Diff((2,1,5,3)) == 4\n        assert max_Abs_Diff((9,3,2,5,1)) == 8\n        assert max_Abs_Diff((3,2,1)) == 2\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

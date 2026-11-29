@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_296",
+ "source": "families/mbpp-basics",
+ "entry": "get_Inv_Count",
+ "spec": "Write a python function to count inversions in an array.\n\nDefine the function as `get_Inv_Count`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "6f72eb9e3a27b7e2",
+ "test_digest": "6658d045a9ebe138",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import get_Inv_Count  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert get_Inv_Count([1,20,6,4,5]) == 5\n        assert get_Inv_Count([1,2,1]) == 1\n        assert get_Inv_Count([1,2,5,6,1]) == 3\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_778",
+ "source": "families/mbpp-basics",
+ "entry": "pack_consecutive_duplicates",
+ "spec": "Write a function to pack consecutive duplicates of a given list elements into sublists.\n\nDefine the function as `pack_consecutive_duplicates`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "34e4575b3573f732",
+ "test_digest": "4f98036c58128385",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import pack_consecutive_duplicates  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert pack_consecutive_duplicates([0, 0, 1, 2, 3, 4, 4, 5, 6, 6, 6, 7, 8, 9, 4, 4])==[[0, 0], [1], [2], [3], [4, 4], [5], [6, 6, 6], [7], [8], [9], [4, 4]]\n        assert pack_consecutive_duplicates([10, 10, 15, 19, 18, 18, 17, 26, 26, 17, 18, 10])==[[10, 10], [15], [19], [18, 18], [17], [26, 26], [17], [18], [10]]\n        assert pack_consecutive_duplicates(['a', 'a', 'b', 'c', 'd', 'd'])==[['a', 'a'], ['b'], ['c'], ['d', 'd']]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

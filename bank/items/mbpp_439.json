@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_439",
+ "source": "families/mbpp-basics",
+ "entry": "multiple_to_single",
+ "spec": "Write a function to join a list of multiple integers into a single integer.\n\nDefine the function as `multiple_to_single`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "fb9a997d3a6f6e1c",
+ "test_digest": "19eed4e6c09881df",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import multiple_to_single  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert multiple_to_single([11, 33, 50])==113350\n        assert multiple_to_single([-1,2,3,4,5,6])==-123456\n        assert multiple_to_single([10,15,20,25])==10152025\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_434",
+ "source": "families/mbpp-basics",
+ "entry": "text_match_one",
+ "spec": "Write a function that matches a string that has an a followed by one or more b's.\n\nDefine the function as `text_match_one`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b41831733b0ff938",
+ "test_digest": "66e5498453becd12",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import text_match_one  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert text_match_one(\"ac\")==False\n        assert text_match_one(\"dc\")==False\n        assert text_match_one(\"abba\")==True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

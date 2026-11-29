@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_769",
+ "source": "families/mbpp-basics",
+ "entry": "Diff",
+ "spec": "Write a python function to get the difference between two lists.\n\nDefine the function as `Diff`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "9deafa2d306aeec7",
+ "test_digest": "1212a91b301c266f",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import Diff  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert (Diff([10, 15, 20, 25, 30, 35, 40], [25, 40, 35])) == [10, 20, 30, 15]\n        assert (Diff([1,2,3,4,5], [6,7,1])) == [2,3,4,5,6,7]\n        assert (Diff([1,2,3], [6,7,1])) == [2,3,6,7]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_292",
+ "source": "families/mbpp-basics",
+ "entry": "find",
+ "spec": "Write a python function to find quotient of two numbers (rounded down to the nearest integer).\n\nDefine the function as `find`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "8accac609fa77bd6",
+ "test_digest": "438c071d5a52ec27",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find(10,3) == 3\n        assert find(4,2) == 2\n        assert find(20,5) == 4\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

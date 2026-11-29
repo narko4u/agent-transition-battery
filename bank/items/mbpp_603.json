@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_603",
+ "source": "families/mbpp-basics",
+ "entry": "get_ludic",
+ "spec": "Write a function to get all lucid numbers smaller than or equal to a given integer.\n\nDefine the function as `get_ludic`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "3e31dd2eeefa0c2c",
+ "test_digest": "6b34b2c0784bf731",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import get_ludic  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert get_ludic(10) == [1, 2, 3, 5, 7]\n        assert get_ludic(25) == [1, 2, 3, 5, 7, 11, 13, 17, 23, 25]\n        assert get_ludic(45) == [1, 2, 3, 5, 7, 11, 13, 17, 23, 25, 29, 37, 41, 43]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

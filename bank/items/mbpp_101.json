@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_101",
+ "source": "families/mbpp-basics",
+ "entry": "kth_element",
+ "spec": "Write a function to find the kth element in the given array using 1-based indexing.\n\nDefine the function as `kth_element`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "c218cbf582a8275e",
+ "test_digest": "79e4582c7781c30b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import kth_element  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert kth_element([12,3,5,7,19], 2) == 3\n        assert kth_element([17,24,8,23], 3) == 8\n        assert kth_element([16,21,25,36,4], 4) == 36\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_238",
+ "source": "families/mbpp-basics",
+ "entry": "number_of_substrings",
+ "spec": "Write a python function to count the number of non-empty substrings of a given string.\n\nDefine the function as `number_of_substrings`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "f195172fb8dd6dec",
+ "test_digest": "d4380d89a2c2c6a2",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import number_of_substrings  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert number_of_substrings(\"abc\") == 6\n        assert number_of_substrings(\"abcd\") == 10\n        assert number_of_substrings(\"abcde\") == 15\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

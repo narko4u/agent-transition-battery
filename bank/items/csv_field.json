@@ -1,0 +1,11 @@
+{
+ "id": "csv_field",
+ "source": "families/text-basics",
+ "entry": "csv_field",
+ "spec": "Write csv_field(value) -> str.\nIf the value contains a comma, a double quote or a newline, return it wrapped in double quotes\nwith every internal double quote doubled. Otherwise return it unchanged. The value is a string\nalready.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "521be1f8b5460c33",
+ "test_digest": "ca9b020698392996",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import csv_field\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(csv_field(\"plain\"), \"plain\")\n        self.assertEqual(csv_field(\"a,b\"), \"\\\"a,b\\\"\")\n        self.assertEqual(csv_field('he said \"hi\"'), \"\\\"he said \\\"\\\"hi\\\"\\\"\\\"\")\n        self.assertEqual(csv_field(\"a\\nb\"), \"\\\"a\\nb\\\"\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

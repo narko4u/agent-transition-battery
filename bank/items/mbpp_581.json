@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_581",
+ "source": "families/mbpp-basics",
+ "entry": "surface_Area",
+ "spec": "Write a python function to find the surface area of a square pyramid with a given base edge and height.\n\nDefine the function as `surface_Area`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "c0ebab521e9a330f",
+ "test_digest": "e1b7aa431e120ac3",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import surface_Area  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert surface_Area(3,4) == 33\n        assert surface_Area(4,5) == 56\n        assert surface_Area(1,2) == 5\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_562",
+ "source": "families/mbpp-basics",
+ "entry": "Find_Max_Length",
+ "spec": "Write a python function to find the length of the longest sublists.\n\nDefine the function as `Find_Max_Length`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "ac6694d7aa41c079",
+ "test_digest": "fd07d44ecd679643",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import Find_Max_Length  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert Find_Max_Length([[1],[1,4],[5,6,7,8]]) == 4\n        assert Find_Max_Length([[0,1],[2,2,],[3,2,1]]) == 3\n        assert Find_Max_Length([[7],[22,23],[13,14,15],[10,20,30,40,50]]) == 5\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

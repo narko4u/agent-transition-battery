@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_766",
+ "source": "families/mbpp-basics",
+ "entry": "pair_wise",
+ "spec": "Write a function to return a list of all pairs of consecutive items in a given list.\n\nDefine the function as `pair_wise`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "205d441d1e170ac6",
+ "test_digest": "5825307d2da3014d",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import pair_wise  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert pair_wise([1,1,2,3,3,4,4,5])==[(1, 1), (1, 2), (2, 3), (3, 3), (3, 4), (4, 4), (4, 5)]\n        assert pair_wise([1,5,7,9,10])==[(1, 5), (5, 7), (7, 9), (9, 10)]\n        assert pair_wise([5,1,9,7,10])==[(5, 1), (1, 9), (9, 7), (7, 10)]\n        assert pair_wise([1,2,3,4,5,6,7,8,9,10])==[(1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8), (8, 9), (9, 10)]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_309",
+ "source": "families/mbpp-basics",
+ "entry": "maximum",
+ "spec": "Write a python function to find the maximum of two numbers.\n\nDefine the function as `maximum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "46ee9c4cb1f19a00",
+ "test_digest": "80c87c42badee88f",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import maximum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert maximum(5,10) == 10\n        assert maximum(-1,-2) == -1\n        assert maximum(9,7) == 9\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_417",
+ "source": "families/mbpp-basics",
+ "entry": "group_tuples",
+ "spec": "Write a function to find common first element in given list of tuple.\n\nDefine the function as `group_tuples`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "059a6df93125a5e2",
+ "test_digest": "50a2b03c58a5f509",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import group_tuples  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert group_tuples([('x', 'y'), ('x', 'z'), ('w', 't')]) == [('x', 'y', 'z'), ('w', 't')]\n        assert group_tuples([('a', 'b'), ('a', 'c'), ('d', 'e')]) == [('a', 'b', 'c'), ('d', 'e')]\n        assert group_tuples([('f', 'g'), ('f', 'g'), ('h', 'i')]) == [('f', 'g', 'g'), ('h', 'i')]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

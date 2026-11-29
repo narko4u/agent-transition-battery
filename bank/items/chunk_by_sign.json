@@ -1,0 +1,11 @@
+{
+ "id": "chunk_by_sign",
+ "source": "families/list-basics",
+ "entry": "chunk_by_sign",
+ "spec": "Write chunk_by_sign(nums) -> list of lists. Group consecutive values by sign, where negative,\nzero and positive are three different groups. Each group is a list in original order.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "ca6c3bf8e438161d",
+ "test_digest": "ed4d00071425e612",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import chunk_by_sign\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(chunk_by_sign([1, 2, -1, -2, 0, 3]), [[1, 2], [-1, -2], [0], [3]])\n        self.assertEqual(chunk_by_sign([]), [])\n        self.assertEqual(chunk_by_sign([0, 0]), [[0, 0]])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

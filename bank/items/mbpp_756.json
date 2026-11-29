@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_756",
+ "source": "families/mbpp-basics",
+ "entry": "text_match_zero_one",
+ "spec": "Write a function that matches a string that has an 'a' followed by one or more 'b's. https://www.w3resource.com/python-exercises/re/python-re-exercise-3.php\n\nDefine the function as `text_match_zero_one`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "06f3281d8d1acab6",
+ "test_digest": "01d82bbf1c055739",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import text_match_zero_one  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert text_match_zero_one(\"ac\")==False\n        assert text_match_zero_one(\"dc\")==False\n        assert text_match_zero_one(\"abbbba\")==True\n        assert text_match_zero_one(\"dsabbbba\")==True\n        assert text_match_zero_one(\"asbbbba\")==False\n        assert text_match_zero_one(\"abaaa\")==True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

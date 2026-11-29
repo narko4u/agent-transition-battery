@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_612",
+ "source": "families/mbpp-basics",
+ "entry": "merge",
+ "spec": "Write a python function which takes a list of lists, where each sublist has two elements, and returns a list of two lists where the first list has the first element of each sublist and the second one has the second.\n\nDefine the function as `merge`.",
+ "band": "middle",
+ "seed_score": 0.6667,
+ "digest": "3736af70303c00fc",
+ "test_digest": "c0d0d9de95fef4c1",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import merge  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert merge([['x', 'y'], ['a', 'b'], ['m', 'n']]) == [['x', 'a', 'm'], ['y', 'b', 'n']]\n        assert merge([[1, 2], [3, 4], [5, 6], [7, 8]]) == [[1, 3, 5, 7], [2, 4, 6, 8]]\n        assert merge([['x', 'y','z' ], ['a', 'b','c'], ['m', 'n','o']]) == [['x', 'a', 'm'], ['y', 'b', 'n'],['z', 'c','o']]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_739",
+ "source": "families/mbpp-basics",
+ "entry": "find_Index",
+ "spec": "Write a python function to find the index of smallest triangular number with n digits. https://www.geeksforgeeks.org/index-of-smallest-triangular-number-with-n-digits/\n\nDefine the function as `find_Index`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "8dfaf1751ad3cfca",
+ "test_digest": "70f67211db4473aa",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_Index  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_Index(2) == 4\n        assert find_Index(3) == 14\n        assert find_Index(4) == 45\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

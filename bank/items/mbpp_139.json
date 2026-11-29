@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_139",
+ "source": "families/mbpp-basics",
+ "entry": "circle_circumference",
+ "spec": "Write a function to find the circumference of a circle.\n\nDefine the function as `circle_circumference`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "eb9ed672d1ae4ed5",
+ "test_digest": "20282bddbea8c6a2",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import circle_circumference  # noqa: F401\nimport math\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert math.isclose(circle_circumference(10), 62.830000000000005, rel_tol=0.001)\n        assert math.isclose(circle_circumference(5), 31.415000000000003, rel_tol=0.001)\n        assert math.isclose(circle_circumference(4), 25.132, rel_tol=0.001)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

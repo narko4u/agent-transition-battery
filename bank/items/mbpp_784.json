@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_784",
+ "source": "families/mbpp-basics",
+ "entry": "mul_even_odd",
+ "spec": "Write a function to find the product of first even and odd number of a given list.\n\nDefine the function as `mul_even_odd`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "283c38471ea3ccd9",
+ "test_digest": "3e918fa00a378187",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import mul_even_odd  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert mul_even_odd([1,3,5,7,4,1,6,8])==4\n        assert mul_even_odd([1,2,3,4,5,6,7,8,9,10])==2\n        assert mul_even_odd([1,5,7,9,10])==10\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

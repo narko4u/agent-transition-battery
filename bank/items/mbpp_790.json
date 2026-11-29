@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_790",
+ "source": "families/mbpp-basics",
+ "entry": "even_position",
+ "spec": "Write a python function to check whether every even index contains even numbers of a given list.\n\nDefine the function as `even_position`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "a8fe5c7b7abd5b29",
+ "test_digest": "036cee71767f3a7d",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import even_position  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert even_position([3,2,1]) == False\n        assert even_position([1,2,3]) == False\n        assert even_position([2,1,4]) == True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

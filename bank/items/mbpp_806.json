@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_806",
+ "source": "families/mbpp-basics",
+ "entry": "max_run_uppercase",
+ "spec": "Write a function to find maximum run of uppercase characters in the given string.\n\nDefine the function as `max_run_uppercase`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "83762488f8bf6362",
+ "test_digest": "8ab2d7c3d0cef27c",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import max_run_uppercase  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert max_run_uppercase('GeMKSForGERksISBESt') == 5\n        assert max_run_uppercase('PrECIOusMOVemENTSYT') == 6\n        assert max_run_uppercase('GooGLEFluTTER') == 4\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_171",
+ "source": "families/mbpp-basics",
+ "entry": "perimeter_pentagon",
+ "spec": "Write a function to find the perimeter of a regular pentagon from the length of its sides.\n\nDefine the function as `perimeter_pentagon`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "f866096aad195980",
+ "test_digest": "f3d7b8549fa66d19",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import perimeter_pentagon  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert perimeter_pentagon(5) == 25\n        assert perimeter_pentagon(10) == 50\n        assert perimeter_pentagon(15) == 75\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

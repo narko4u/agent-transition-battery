@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_95",
+ "source": "families/mbpp-basics",
+ "entry": "Find_Min_Length",
+ "spec": "Write a python function to find the length of the smallest list in a list of lists.\n\nDefine the function as `Find_Min_Length`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "d5ef5ba01ed576d6",
+ "test_digest": "5c0218497fd263a2",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import Find_Min_Length  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert Find_Min_Length([[1],[1,2]]) == 1\n        assert Find_Min_Length([[1,2],[1,2,3],[1,2,3,4]]) == 2\n        assert Find_Min_Length([[3,3,3],[4,4,4,4]]) == 3\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

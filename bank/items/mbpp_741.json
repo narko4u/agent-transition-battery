@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_741",
+ "source": "families/mbpp-basics",
+ "entry": "all_Characters_Same",
+ "spec": "Write a python function to check whether all the characters are same or not.\n\nDefine the function as `all_Characters_Same`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "c06992b0341786c8",
+ "test_digest": "91b272c6d4517d62",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import all_Characters_Same  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert all_Characters_Same(\"python\") == False\n        assert all_Characters_Same(\"aaa\") == True\n        assert all_Characters_Same(\"data\") == False\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

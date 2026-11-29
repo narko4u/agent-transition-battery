@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_57",
+ "source": "families/mbpp-basics",
+ "entry": "find_Max_Num",
+ "spec": "Write a python function to find the largest number that can be formed with the given list of digits.\n\nDefine the function as `find_Max_Num`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "8f1d2a3e7385f97d",
+ "test_digest": "0cd84afa36cf1895",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_Max_Num  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_Max_Num([1,2,3]) == 321\n        assert find_Max_Num([4,5,6,1]) == 6541\n        assert find_Max_Num([1,2,3,9]) == 9321\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

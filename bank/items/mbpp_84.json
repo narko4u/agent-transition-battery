@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_84",
+ "source": "families/mbpp-basics",
+ "entry": "sequence",
+ "spec": "Write a function to find the nth number in the newman conway sequence.\n\nDefine the function as `sequence`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "c1831a550227c09c",
+ "test_digest": "d8b62ed113ce6b2a",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sequence  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sequence(10) == 6\n        assert sequence(2) == 1\n        assert sequence(3) == 2\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

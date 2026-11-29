@@ -1,0 +1,11 @@
+{
+ "id": "chunk",
+ "source": "families/python-basics",
+ "entry": "chunk",
+ "spec": "Write chunk(seq, n) -> list of lists.\nSplit seq into consecutive lists of length n, the last one shorter if needed. n must be a\npositive int, otherwise raise ValueError. chunk([], 3) is [].",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "2ded954dbb3b5cd2",
+ "test_digest": "26822ba8b9ebbc87",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import chunk\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(chunk([1,2,3,4,5], 2), [[1, 2], [3, 4], [5]])\n        self.assertEqual(chunk([], 3), [])\n        self.assertEqual(chunk(\"abcd\", 3), [['a', 'b', 'c'], ['d']])\n        with self.assertRaises(ValueError):\n            chunk([1], 0)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

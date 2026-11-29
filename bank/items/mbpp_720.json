@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_720",
+ "source": "families/mbpp-basics",
+ "entry": "add_dict_to_tuple",
+ "spec": "Write a function to add a dictionary to the tuple. The output should be a tuple.\n\nDefine the function as `add_dict_to_tuple`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "95796295aaf31517",
+ "test_digest": "2e7f662dd34e92c1",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import add_dict_to_tuple  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert add_dict_to_tuple((4, 5, 6), {\"MSAM\" : 1, \"is\" : 2, \"best\" : 3} ) == (4, 5, 6, {'MSAM': 1, 'is': 2, 'best': 3})\n        assert add_dict_to_tuple((1, 2, 3), {\"UTS\" : 2, \"is\" : 3, \"Worst\" : 4} ) == (1, 2, 3, {'UTS': 2, 'is': 3, 'Worst': 4})\n        assert add_dict_to_tuple((8, 9, 10), {\"POS\" : 3, \"is\" : 4, \"Okay\" : 5} ) == (8, 9, 10, {'POS': 3, 'is': 4, 'Okay': 5})\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

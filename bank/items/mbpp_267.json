@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_267",
+ "source": "families/mbpp-basics",
+ "entry": "square_Sum",
+ "spec": "Write a python function that takes in an integer n and returns the sum of the squares of the first n odd natural numbers.\n\nDefine the function as `square_Sum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "46672a12a0d12dfc",
+ "test_digest": "d6bbd0b612fdda26",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import square_Sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert square_Sum(2) == 10\n        assert square_Sum(3) == 35\n        assert square_Sum(4) == 84\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

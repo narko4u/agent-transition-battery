@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_745",
+ "source": "families/mbpp-basics",
+ "entry": "divisible_by_digits",
+ "spec": "Write a function to find numbers within a given range from startnum ti endnum where every number is divisible by every digit it contains. https://www.w3resource.com/python-exercises/lambda/python-lambda-exercise-24.php\n\nDefine the function as `divisible_by_digits`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "41df86346dc742ed",
+ "test_digest": "b5077232ab8bfb95",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import divisible_by_digits  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert divisible_by_digits(1,22)==[1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 15, 22]\n        assert divisible_by_digits(1,15)==[1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 15]\n        assert divisible_by_digits(20,25)==[22, 24]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

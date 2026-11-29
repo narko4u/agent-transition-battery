@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_128",
+ "source": "families/mbpp-basics",
+ "entry": "long_words",
+ "spec": "Write a function to find words that are longer than n characters from a given list of words.\n\nDefine the function as `long_words`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "bbb077c45a9d7b65",
+ "test_digest": "2788205bba673a62",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import long_words  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert long_words(3,\"python is a programming language\")==['python','programming','language']\n        assert long_words(2,\"writing a program\")==['writing','program']\n        assert long_words(5,\"sorting list\")==['sorting']\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

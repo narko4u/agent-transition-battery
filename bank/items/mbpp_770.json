@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_770",
+ "source": "families/mbpp-basics",
+ "entry": "odd_num_sum",
+ "spec": "Write a python function to find the sum of fourth power of first n odd natural numbers.\n\nDefine the function as `odd_num_sum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b6eb77c644022038",
+ "test_digest": "df9e89c0073e030e",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import odd_num_sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert odd_num_sum(2) == 82\n        assert odd_num_sum(3) == 707\n        assert odd_num_sum(4) == 3108\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_620",
+ "source": "families/mbpp-basics",
+ "entry": "largest_subset",
+ "spec": "Write a function to find the size of the largest subset of a list of numbers so that every pair is divisible.\n\nDefine the function as `largest_subset`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "da2710f9d9d50e05",
+ "test_digest": "914e509f9a56a072",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import largest_subset  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert largest_subset([ 1, 3, 6, 13, 17, 18 ]) == 4\n        assert largest_subset([10, 5, 3, 15, 20]) == 3\n        assert largest_subset([18, 1, 3, 6, 13, 17]) == 4\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

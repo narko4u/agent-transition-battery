@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_94",
+ "source": "families/mbpp-basics",
+ "entry": "index_minimum",
+ "spec": "Given a list of tuples, write a function that returns the first value of the tuple with the smallest second value.\n\nDefine the function as `index_minimum`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "5a654b7fe7f19746",
+ "test_digest": "8c25cff133a7dcc9",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import index_minimum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert index_minimum([('Rash', 143), ('Manjeet', 200), ('Varsha', 100)]) == 'Varsha'\n        assert index_minimum([('Yash', 185), ('Dawood', 125), ('Sanya', 175)]) == 'Dawood'\n        assert index_minimum([('Sai', 345), ('Salman', 145), ('Ayesha', 96)]) == 'Ayesha'\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

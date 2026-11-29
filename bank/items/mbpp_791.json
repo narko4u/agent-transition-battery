@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_791",
+ "source": "families/mbpp-basics",
+ "entry": "remove_nested",
+ "spec": "Write a function to remove tuples from the given tuple.\n\nDefine the function as `remove_nested`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "334f40b97c0b618f",
+ "test_digest": "ef75e33329ce82c7",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import remove_nested  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert remove_nested((1, 5, 7, (4, 6), 10)) == (1, 5, 7, 10)\n        assert remove_nested((2, 6, 8, (5, 7), 11)) == (2, 6, 8, 11)\n        assert remove_nested((3, 7, 9, (6, 8), 12)) == (3, 7, 9, 12)\n        assert remove_nested((3, 7, 9, (6, 8), (5,12), 12)) == (3, 7, 9, 12)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

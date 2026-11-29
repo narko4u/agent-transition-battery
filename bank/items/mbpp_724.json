@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_724",
+ "source": "families/mbpp-basics",
+ "entry": "power_base_sum",
+ "spec": "Write a function that takes base and power as arguments and calculate the sum of all digits of the base to the specified power.\n\nDefine the function as `power_base_sum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "e4481c6a55bb9f02",
+ "test_digest": "d8570da6e8d8c431",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import power_base_sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert power_base_sum(2,100)==115\n        assert power_base_sum(8,10)==37\n        assert power_base_sum(8,15)==62\n        assert power_base_sum(3,3)==9\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

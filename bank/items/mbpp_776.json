@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_776",
+ "source": "families/mbpp-basics",
+ "entry": "count_vowels",
+ "spec": "Write a function to count those characters which have vowels as their neighbors in the given string.\n\nDefine the function as `count_vowels`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "67c482dd236fd56d",
+ "test_digest": "ef3b640fa217d592",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_vowels  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_vowels('bestinstareels') == 7\n        assert count_vowels('partofthejourneyistheend') == 12\n        assert count_vowels('amazonprime') == 5\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

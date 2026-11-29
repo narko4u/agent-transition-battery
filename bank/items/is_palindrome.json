@@ -1,0 +1,11 @@
+{
+ "id": "is_palindrome",
+ "source": "families/python-basics",
+ "entry": "is_palindrome",
+ "spec": "Write is_palindrome(text) -> bool.\nIgnore case and every character that is not an ASCII letter or digit. An empty result is True.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "4e237aa5d6ea8ec1",
+ "test_digest": "7e0cada19ffd8f23",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import is_palindrome\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(is_palindrome(\"A man, a plan, a canal: Panama\"), True)\n        self.assertEqual(is_palindrome(\"abc\"), False)\n        self.assertEqual(is_palindrome(\"\"), True)\n        self.assertEqual(is_palindrome(\"Never odd or even\"), True)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

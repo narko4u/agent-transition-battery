@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_277",
+ "source": "families/mbpp-basics",
+ "entry": "dict_filter",
+ "spec": "Write a function that takes in a dictionary and integer n and filters the dictionary to only include entries with values greater than or equal to n.\n\nDefine the function as `dict_filter`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b95f0f4adf871cac",
+ "test_digest": "4b9f4057b5d32201",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import dict_filter  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190},170)=={'Cierra Vega': 175, 'Alden Cantrell': 180, 'Pierre Cox': 190}\n        assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190},180)=={ 'Alden Cantrell': 180, 'Pierre Cox': 190}\n        assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190},190)=={ 'Pierre Cox': 190}\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

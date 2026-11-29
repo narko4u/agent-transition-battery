@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_246",
+ "source": "families/mbpp-basics",
+ "entry": "babylonian_squareroot",
+ "spec": "Write a function for computing square roots using the babylonian method.\n\nDefine the function as `babylonian_squareroot`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "7900ec0ad98bc285",
+ "test_digest": "acb7d9f4a529f748",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import babylonian_squareroot  # noqa: F401\nimport math\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert math.isclose(babylonian_squareroot(10), 3.162277660168379, rel_tol=0.001)\n        assert math.isclose(babylonian_squareroot(2), 1.414213562373095, rel_tol=0.001)\n        assert math.isclose(babylonian_squareroot(9), 3.0, rel_tol=0.001)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

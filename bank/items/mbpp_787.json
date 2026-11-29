@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_787",
+ "source": "families/mbpp-basics",
+ "entry": "text_match_three",
+ "spec": "Write a function that matches a string that has an a followed by three 'b'.\n\nDefine the function as `text_match_three`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "a41c3e259cc7e670",
+ "test_digest": "c3d3dcf3d0eec8bf",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import text_match_three  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert not text_match_three(\"ac\")\n        assert not text_match_three(\"dc\")\n        assert text_match_three(\"abbbba\")\n        assert text_match_three(\"caacabbbba\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

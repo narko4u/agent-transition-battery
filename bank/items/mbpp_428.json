@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_428",
+ "source": "families/mbpp-basics",
+ "entry": "shell_sort",
+ "spec": "Write a function to sort the given array by using shell sort.\n\nDefine the function as `shell_sort`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "310caf353401a09e",
+ "test_digest": "2f18d4dcf0bc3c74",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import shell_sort  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert shell_sort([12, 23, 4, 5, 3, 2, 12, 81, 56, 95]) == [2, 3, 4, 5, 12, 12, 23, 56, 81, 95]\n        assert shell_sort([24, 22, 39, 34, 87, 73, 68]) == [22, 24, 34, 39, 68, 73, 87]\n        assert shell_sort([32, 30, 16, 96, 82, 83, 74]) == [16, 30, 32, 74, 82, 83, 96]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

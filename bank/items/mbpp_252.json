@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_252",
+ "source": "families/mbpp-basics",
+ "entry": "convert",
+ "spec": "Write a python function to convert complex numbers to polar coordinates.\n\nDefine the function as `convert`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "be0b23bb9c7f3fdc",
+ "test_digest": "150c5611fe7cbd69",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import convert  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert convert(1) == (1.0, 0.0)\n        assert convert(4) == (4.0,0.0)\n        assert convert(5) == (5.0,0.0)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

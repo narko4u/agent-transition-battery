@@ -1,0 +1,11 @@
+{
+ "id": "longest_run",
+ "source": "families/list-basics",
+ "entry": "longest_run",
+ "spec": "Write longest_run(seq) -> int. Return the length of the longest run of identical consecutive\nvalues. An empty sequence is 0.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "7e5b2f1dd2e1a5ed",
+ "test_digest": "6eece21deda41e93",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import longest_run\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(longest_run([1, 1, 2, 3, 3, 3]), 3)\n        self.assertEqual(longest_run([]), 0)\n        self.assertEqual(longest_run([4]), 1)\n        self.assertEqual(longest_run([1, 2, 1, 2]), 1)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

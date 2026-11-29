@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_644",
+ "source": "families/mbpp-basics",
+ "entry": "reverse_Array_Upto_K",
+ "spec": "Write a python function to reverse an array upto a given position.\n\nDefine the function as `reverse_Array_Upto_K`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "14a0159bf7dd66cc",
+ "test_digest": "bd9c4056718c109d",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import reverse_Array_Upto_K  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert reverse_Array_Upto_K([1, 2, 3, 4, 5, 6],4) == [4, 3, 2, 1, 5, 6]\n        assert reverse_Array_Upto_K([4, 5, 6, 7], 2) == [5, 4, 6, 7]\n        assert reverse_Array_Upto_K([9, 8, 7, 6, 5],3) == [7, 8, 9, 6, 5]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

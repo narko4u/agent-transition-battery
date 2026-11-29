@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_161",
+ "source": "families/mbpp-basics",
+ "entry": "remove_elements",
+ "spec": "Write a function to remove all elements from a given list present in another list.\n\nDefine the function as `remove_elements`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "b1fba3d90bde7951",
+ "test_digest": "ad66aab29f5afaa5",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import remove_elements  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert remove_elements([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], [2, 4, 6, 8]) == [1, 3, 5, 7, 9, 10]\n        assert remove_elements([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], [1, 3, 5, 7]) == [2, 4, 6, 8, 9, 10]\n        assert remove_elements([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], [5, 7]) == [1, 2, 3, 4, 6, 8, 9, 10]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

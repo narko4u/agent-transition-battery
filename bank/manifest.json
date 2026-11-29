@@ -1,0 +1,4289 @@
+{
+ "built_from": [
+  "families/python-basics",
+  "families/mbpp-basics",
+  "families/mbpp-devpool",
+  "families/mbpp-sub120",
+  "families/text-basics",
+  "families/list-basics"
+ ],
+ "items": 463,
+ "bands": {
+  "unbanded": 156,
+  "easy": 220,
+  "hard": 83,
+  "middle": 4
+ },
+ "duplicates_rejected": 427,
+ "duplicate_list": [
+  {
+   "id": "mbpp_244",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_244"
+  },
+  {
+   "id": "mbpp_245",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_245"
+  },
+  {
+   "id": "mbpp_246",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_246"
+  },
+  {
+   "id": "mbpp_247",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_247"
+  },
+  {
+   "id": "mbpp_248",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_248"
+  },
+  {
+   "id": "mbpp_249",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_249"
+  },
+  {
+   "id": "mbpp_250",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_250"
+  },
+  {
+   "id": "mbpp_251",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_251"
+  },
+  {
+   "id": "mbpp_252",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_252"
+  },
+  {
+   "id": "mbpp_253",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_253"
+  },
+  {
+   "id": "mbpp_255",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_255"
+  },
+  {
+   "id": "mbpp_256",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_256"
+  },
+  {
+   "id": "mbpp_257",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_257"
+  },
+  {
+   "id": "mbpp_259",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_259"
+  },
+  {
+   "id": "mbpp_260",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_260"
+  },
+  {
+   "id": "mbpp_261",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_261"
+  },
+  {
+   "id": "mbpp_262",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_262"
+  },
+  {
+   "id": "mbpp_264",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_264"
+  },
+  {
+   "id": "mbpp_265",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_265"
+  },
+  {
+   "id": "mbpp_266",
+   "source": "families/mbpp-devpool",
+   "duplicate_of": "families/mbpp-basics/mbpp_266"
+  }
+ ],
+ "index": [
+  {
+   "id": "slugify",
+   "source": "families/python-basics",
+   "entry": "slugify",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "4ee963f6933e5d87",
+   "test_digest": "a32d7904737f55e3"
+  },
+  {
+   "id": "parse_duration",
+   "source": "families/python-basics",
+   "entry": "parse_duration",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "68d4d62106bb61ad",
+   "test_digest": "7029fa0081a28480"
+  },
+  {
+   "id": "chunk",
+   "source": "families/python-basics",
+   "entry": "chunk",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "2ded954dbb3b5cd2",
+   "test_digest": "26822ba8b9ebbc87"
+  },
+  {
+   "id": "clamp",
+   "source": "families/python-basics",
+   "entry": "clamp",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "2be8a5eea83187e7",
+   "test_digest": "9538748c65e59c76"
+  },
+  {
+   "id": "median",
+   "source": "families/python-basics",
+   "entry": "median",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "3c4253f6367c166c",
+   "test_digest": "3e25521d894982a5"
+  },
+  {
+   "id": "dedupe",
+   "source": "families/python-basics",
+   "entry": "dedupe",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "3a1167e3f20ce603",
+   "test_digest": "004fc79131e57457"
+  },
+  {
+   "id": "rotate",
+   "source": "families/python-basics",
+   "entry": "rotate",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "35309ee9fe96d217",
+   "test_digest": "a04971c780739156"
+  },
+  {
+   "id": "is_palindrome",
+   "source": "families/python-basics",
+   "entry": "is_palindrome",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "4e237aa5d6ea8ec1",
+   "test_digest": "7e0cada19ffd8f23"
+  },
+  {
+   "id": "human_bytes",
+   "source": "families/python-basics",
+   "entry": "human_bytes",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "9cf4156f36677729",
+   "test_digest": "0681d9880aeffbcc"
+  },
+  {
+   "id": "parse_query",
+   "source": "families/python-basics",
+   "entry": "parse_query",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "8c28f7c6d6824109",
+   "test_digest": "8b1a6e87e2214f9f"
+  },
+  {
+   "id": "format_cents",
+   "source": "families/python-basics",
+   "entry": "format_cents",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "a50b8886cf93ebb0",
+   "test_digest": "811df81742ae8859"
+  },
+  {
+   "id": "merge_intervals",
+   "source": "families/python-basics",
+   "entry": "merge_intervals",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "d1d2131d3bedcb9f",
+   "test_digest": "cfa84c149e9070f3"
+  },
+  {
+   "id": "word_freq",
+   "source": "families/python-basics",
+   "entry": "word_freq",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "c9b88a912fb9a337",
+   "test_digest": "51e01eb9f6dfeeac"
+  },
+  {
+   "id": "rle_encode",
+   "source": "families/python-basics",
+   "entry": "rle_encode",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "0b71c713af4a8f51",
+   "test_digest": "66a75ded415885fb"
+  },
+  {
+   "id": "rle_decode",
+   "source": "families/python-basics",
+   "entry": "rle_decode",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "aa77787590075f2f",
+   "test_digest": "6800ce5ebfbed7b1"
+  },
+  {
+   "id": "top_k",
+   "source": "families/python-basics",
+   "entry": "top_k",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "af1df7044f24ae2c",
+   "test_digest": "92815176a0b5a16d"
+  },
+  {
+   "id": "mbpp_2",
+   "source": "families/mbpp-basics",
+   "entry": "similar_elements",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "20f2409928b162d2",
+   "test_digest": "45e2391ac22574e2"
+  },
+  {
+   "id": "mbpp_3",
+   "source": "families/mbpp-basics",
+   "entry": "is_not_prime",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "b368cb5a04cdd2e2",
+   "test_digest": "0330660ae3266715"
+  },
+  {
+   "id": "mbpp_4",
+   "source": "families/mbpp-basics",
+   "entry": "heap_queue_largest",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "793cb409a83f603c",
+   "test_digest": "5f9536278067221a"
+  },
+  {
+   "id": "mbpp_6",
+   "source": "families/mbpp-basics",
+   "entry": "is_Power_Of_Two",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "5408fcc5f377c662",
+   "test_digest": "9c0e413bf5186640"
+  },
+  {
+   "id": "mbpp_7",
+   "source": "families/mbpp-basics",
+   "entry": "find_char_long",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "ef6753d6e89cf46f",
+   "test_digest": "fc379e4262ea1351"
+  },
+  {
+   "id": "mbpp_8",
+   "source": "families/mbpp-basics",
+   "entry": "square_nums",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "827156cb713c18f9",
+   "test_digest": "514732aeee4ff0a9"
+  },
+  {
+   "id": "mbpp_9",
+   "source": "families/mbpp-basics",
+   "entry": "find_Rotations",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "9780551a1dba8420",
+   "test_digest": "6a5a83f483d0877e"
+  },
+  {
+   "id": "mbpp_11",
+   "source": "families/mbpp-basics",
+   "entry": "remove_Occ",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "f4321bb57476e42f",
+   "test_digest": "07217b1ee149c77d"
+  },
+  {
+   "id": "mbpp_12",
+   "source": "families/mbpp-basics",
+   "entry": "sort_matrix",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "306a194bd0ebe4e8",
+   "test_digest": "d12bae71a56518d7"
+  },
+  {
+   "id": "mbpp_14",
+   "source": "families/mbpp-basics",
+   "entry": "find_Volume",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "ffcc64d70ed984e9",
+   "test_digest": "62000226311524a7"
+  },
+  {
+   "id": "mbpp_16",
+   "source": "families/mbpp-basics",
+   "entry": "text_lowercase_underscore",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "4c1222125e067baa",
+   "test_digest": "4ce3cb53ace1e59d"
+  },
+  {
+   "id": "mbpp_17",
+   "source": "families/mbpp-basics",
+   "entry": "square_perimeter",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "287c256db3d16fa7",
+   "test_digest": "020d4f90b3c4efba"
+  },
+  {
+   "id": "mbpp_18",
+   "source": "families/mbpp-basics",
+   "entry": "str_to_list",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "b84ad7a272243e98",
+   "test_digest": "e43725918c54bb39"
+  },
+  {
+   "id": "mbpp_19",
+   "source": "families/mbpp-basics",
+   "entry": "test_duplicate",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "89b9629cef0d6c60",
+   "test_digest": "b73b3146a8b89744"
+  },
+  {
+   "id": "mbpp_20",
+   "source": "families/mbpp-basics",
+   "entry": "is_woodall",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "3f2f3ab4a783b7d1",
+   "test_digest": "ac3f4a0dffc5fa35"
+  },
+  {
+   "id": "mbpp_56",
+   "source": "families/mbpp-basics",
+   "entry": "rev",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "a9dbc8bc0876b9d1",
+   "test_digest": "cc5da7c7205314d5"
+  },
+  {
+   "id": "mbpp_57",
+   "source": "families/mbpp-basics",
+   "entry": "find_Max_Num",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "8f1d2a3e7385f97d",
+   "test_digest": "0cd84afa36cf1895"
+  },
+  {
+   "id": "mbpp_58",
+   "source": "families/mbpp-basics",
+   "entry": "opposite_Signs",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "e4c01092822232d9",
+   "test_digest": "e90764cb838f1b59"
+  },
+  {
+   "id": "mbpp_59",
+   "source": "families/mbpp-basics",
+   "entry": "is_octagonal",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "ff01055ce8a39099",
+   "test_digest": "541aa47e1f517ba6"
+  },
+  {
+   "id": "mbpp_61",
+   "source": "families/mbpp-basics",
+   "entry": "count_Substrings",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "4dcdbe4b20d48413",
+   "test_digest": "3519082c94165f95"
+  },
+  {
+   "id": "mbpp_62",
+   "source": "families/mbpp-basics",
+   "entry": "smallest_num",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "44164f4ef2853c10",
+   "test_digest": "7d54957ab643676c"
+  },
+  {
+   "id": "mbpp_63",
+   "source": "families/mbpp-basics",
+   "entry": "max_difference",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "4a444a7b0a90b478",
+   "test_digest": "892d132a8d03e469"
+  },
+  {
+   "id": "mbpp_64",
+   "source": "families/mbpp-basics",
+   "entry": "subject_marks",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "6fa60758a0c070ca",
+   "test_digest": "2930f7d396136b44"
+  },
+  {
+   "id": "mbpp_65",
+   "source": "families/mbpp-basics",
+   "entry": "recursive_list_sum",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "1145867d96b0a6d6",
+   "test_digest": "819d254666cc6ff4"
+  },
+  {
+   "id": "mbpp_66",
+   "source": "families/mbpp-basics",
+   "entry": "pos_count",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "d917c8fd1a3f4c66",
+   "test_digest": "33a83a5a429401fc"
+  },
+  {
+   "id": "mbpp_67",
+   "source": "families/mbpp-basics",
+   "entry": "bell_number",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "9877347d7dcc4b38",
+   "test_digest": "aaab48457c027903"
+  },
+  {
+   "id": "mbpp_68",
+   "source": "families/mbpp-basics",
+   "entry": "is_Monotonic",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "ac91de3a427eb670",
+   "test_digest": "70b2a173731418d1"
+  },
+  {
+   "id": "mbpp_69",
+   "source": "families/mbpp-basics",
+   "entry": "is_sublist",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "61c1f56b7ace8430",
+   "test_digest": "d8e0824e376b65a2"
+  },
+  {
+   "id": "mbpp_70",
+   "source": "families/mbpp-basics",
+   "entry": "find_equal_tuple",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "daf8ee95adca1b1a",
+   "test_digest": "a0cf5132a6496178"
+  },
+  {
+   "id": "mbpp_71",
+   "source": "families/mbpp-basics",
+   "entry": "comb_sort",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "718dab7cf63686f1",
+   "test_digest": "1975729e1ff119b7"
+  },
+  {
+   "id": "mbpp_72",
+   "source": "families/mbpp-basics",
+   "entry": "dif_Square",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "f0bff722d925af13",
+   "test_digest": "13cc77992eb821a6"
+  },
+  {
+   "id": "mbpp_74",
+   "source": "families/mbpp-basics",
+   "entry": "is_samepatterns",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "01e520fa5325af1a",
+   "test_digest": "48279b5574445439"
+  },
+  {
+   "id": "mbpp_75",
+   "source": "families/mbpp-basics",
+   "entry": "find_tuples",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "787d4eb2dc8b1877",
+   "test_digest": "d3e40a785ffbb0a3"
+  },
+  {
+   "id": "mbpp_77",
+   "source": "families/mbpp-basics",
+   "entry": "is_Diff",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "327b204ef8ab4a61",
+   "test_digest": "890d0e7dbfd5d62e"
+  },
+  {
+   "id": "mbpp_79",
+   "source": "families/mbpp-basics",
+   "entry": "word_len",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "2751b063de0a9665",
+   "test_digest": "36865507fcf4779c"
+  },
+  {
+   "id": "mbpp_80",
+   "source": "families/mbpp-basics",
+   "entry": "tetrahedral_number",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "f9bfdf1b6247459d",
+   "test_digest": "818ba2d6f999c5d4"
+  },
+  {
+   "id": "mbpp_82",
+   "source": "families/mbpp-basics",
+   "entry": "volume_sphere",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "bc7759c4e02cf285",
+   "test_digest": "5cd89b02f017dadd"
+  },
+  {
+   "id": "mbpp_83",
+   "source": "families/mbpp-basics",
+   "entry": "get_Char",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "b1a2b666c9dfa2ea",
+   "test_digest": "19a5d767745e217c"
+  },
+  {
+   "id": "mbpp_84",
+   "source": "families/mbpp-basics",
+   "entry": "sequence",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "c1831a550227c09c",
+   "test_digest": "d8b62ed113ce6b2a"
+  },
+  {
+   "id": "mbpp_85",
+   "source": "families/mbpp-basics",
+   "entry": "surfacearea_sphere",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "56756a759256af97",
+   "test_digest": "0f7f7e5609e3492d"
+  },
+  {
+   "id": "mbpp_86",
+   "source": "families/mbpp-basics",
+   "entry": "centered_hexagonal_number",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "b415d0445673728d",
+   "test_digest": "e513af1585f1b826"
+  },
+  {
+   "id": "mbpp_87",
+   "source": "families/mbpp-basics",
+   "entry": "merge_dictionaries_three",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "947fef362f6cf01e",
+   "test_digest": "9e751d2b833eac49"
+  },
+  {
+   "id": "mbpp_88",
+   "source": "families/mbpp-basics",
+   "entry": "freq_count",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "a90f20bbd2a90213",
+   "test_digest": "3907a3ddb4d46c83"
+  },
+  {
+   "id": "mbpp_89",
+   "source": "families/mbpp-basics",
+   "entry": "closest_num",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "ce3ec7848bd45897",
+   "test_digest": "de3e266e20cba4d8"
+  },
+  {
+   "id": "mbpp_90",
+   "source": "families/mbpp-basics",
+   "entry": "len_log",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "1a6c8a7b9d7b4863",
+   "test_digest": "4efb5f63d88d0015"
+  },
+  {
+   "id": "mbpp_91",
+   "source": "families/mbpp-basics",
+   "entry": "find_substring",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "7e3041bd1abb78d4",
+   "test_digest": "810de7e7abd78ec1"
+  },
+  {
+   "id": "mbpp_92",
+   "source": "families/mbpp-basics",
+   "entry": "is_undulating",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "41f0b93efab3a9a6",
+   "test_digest": "49c7abb9e0ab0657"
+  },
+  {
+   "id": "mbpp_93",
+   "source": "families/mbpp-basics",
+   "entry": "power",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "1eae89d453d40f0d",
+   "test_digest": "33c96d5616d834d1"
+  },
+  {
+   "id": "mbpp_94",
+   "source": "families/mbpp-basics",
+   "entry": "index_minimum",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "5a654b7fe7f19746",
+   "test_digest": "8c25cff133a7dcc9"
+  },
+  {
+   "id": "mbpp_95",
+   "source": "families/mbpp-basics",
+   "entry": "Find_Min_Length",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "d5ef5ba01ed576d6",
+   "test_digest": "5c0218497fd263a2"
+  },
+  {
+   "id": "mbpp_96",
+   "source": "families/mbpp-basics",
+   "entry": "divisor",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "6f3a045f2f630278",
+   "test_digest": "cdc00755e7a1ce94"
+  },
+  {
+   "id": "mbpp_97",
+   "source": "families/mbpp-basics",
+   "entry": "frequency_lists",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "b4d1b47f471f4508",
+   "test_digest": "c6a824040001207a"
+  },
+  {
+   "id": "mbpp_98",
+   "source": "families/mbpp-basics",
+   "entry": "multiply_num",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "5e2072cab306fc5d",
+   "test_digest": "e7a4d6c249058d89"
+  },
+  {
+   "id": "mbpp_99",
+   "source": "families/mbpp-basics",
+   "entry": "decimal_to_binary",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "f0accf21c313c48b",
+   "test_digest": "c45f85519e3b1994"
+  },
+  {
+   "id": "mbpp_100",
+   "source": "families/mbpp-basics",
+   "entry": "next_smallest_palindrome",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "6fa6fe708f69c057",
+   "test_digest": "1b1d2d310c396faa"
+  },
+  {
+   "id": "mbpp_101",
+   "source": "families/mbpp-basics",
+   "entry": "kth_element",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "c218cbf582a8275e",
+   "test_digest": "79e4582c7781c30b"
+  },
+  {
+   "id": "mbpp_102",
+   "source": "families/mbpp-basics",
+   "entry": "snake_to_camel",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "9e976e6f79a526c3",
+   "test_digest": "bc7d18067a17abff"
+  },
+  {
+   "id": "mbpp_103",
+   "source": "families/mbpp-basics",
+   "entry": "eulerian_num",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "16394dff69981719",
+   "test_digest": "48ed9804921b0ec2"
+  },
+  {
+   "id": "mbpp_104",
+   "source": "families/mbpp-basics",
+   "entry": "sort_sublists",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "0bef896dde27f001",
+   "test_digest": "eb7135334bf67a91"
+  },
+  {
+   "id": "mbpp_105",
+   "source": "families/mbpp-basics",
+   "entry": "count",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "0769494ae67d4aaf",
+   "test_digest": "5c664bedb89f4f7c"
+  },
+  {
+   "id": "mbpp_106",
+   "source": "families/mbpp-basics",
+   "entry": "add_lists",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "c6443e08105b6343",
+   "test_digest": "57d531b942694acb"
+  },
+  {
+   "id": "mbpp_108",
+   "source": "families/mbpp-basics",
+   "entry": "merge_sorted_list",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "4a9829486404c668",
+   "test_digest": "66fc0bfb545bacd3"
+  },
+  {
+   "id": "mbpp_109",
+   "source": "families/mbpp-basics",
+   "entry": "odd_Equivalent",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "4a1eaaae732ef86c",
+   "test_digest": "6adc3dd9ea443e44"
+  },
+  {
+   "id": "mbpp_111",
+   "source": "families/mbpp-basics",
+   "entry": "common_in_nested_lists",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "8719398b2b288782",
+   "test_digest": "d3e8ea7eb0852ffd"
+  },
+  {
+   "id": "mbpp_113",
+   "source": "families/mbpp-basics",
+   "entry": "check_integer",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "5af3b883a5a64c87",
+   "test_digest": "e5cf4d2395f64d86"
+  },
+  {
+   "id": "mbpp_115",
+   "source": "families/mbpp-basics",
+   "entry": "empty_dit",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "0d96ecef1831c1cf",
+   "test_digest": "c970318ad9d2b374"
+  },
+  {
+   "id": "mbpp_116",
+   "source": "families/mbpp-basics",
+   "entry": "tuple_to_int",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "08f06dd1593fdd75",
+   "test_digest": "03e83040eecac26f"
+  },
+  {
+   "id": "mbpp_117",
+   "source": "families/mbpp-basics",
+   "entry": "list_to_float",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "d41413a456edad47",
+   "test_digest": "fc158d792d48efdc"
+  },
+  {
+   "id": "mbpp_118",
+   "source": "families/mbpp-basics",
+   "entry": "string_to_list",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "6f62344aacc85e91",
+   "test_digest": "3f8b1006d19bdda4"
+  },
+  {
+   "id": "mbpp_119",
+   "source": "families/mbpp-basics",
+   "entry": "search",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "68886a4f0e347b6b",
+   "test_digest": "a6d972c05da5a24b"
+  },
+  {
+   "id": "mbpp_120",
+   "source": "families/mbpp-basics",
+   "entry": "max_product_tuple",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "04fe4e932a13d75a",
+   "test_digest": "6b54225c78f32238"
+  },
+  {
+   "id": "mbpp_123",
+   "source": "families/mbpp-basics",
+   "entry": "amicable_numbers_sum",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "8a4781f1c56b414c",
+   "test_digest": "e6f03acd550f2729"
+  },
+  {
+   "id": "mbpp_124",
+   "source": "families/mbpp-basics",
+   "entry": "angle_complex",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "137a24e96aee1857",
+   "test_digest": "4d64ad60e3ffd24d"
+  },
+  {
+   "id": "mbpp_125",
+   "source": "families/mbpp-basics",
+   "entry": "find_length",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "de4f6505feb0b6d4",
+   "test_digest": "684f7e88b52cd19e"
+  },
+  {
+   "id": "mbpp_126",
+   "source": "families/mbpp-basics",
+   "entry": "sum",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "4306e1627fcee7aa",
+   "test_digest": "538a341500fe182c"
+  },
+  {
+   "id": "mbpp_127",
+   "source": "families/mbpp-basics",
+   "entry": "multiply_int",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "e3e7e91048219980",
+   "test_digest": "da0684c54cb0c720"
+  },
+  {
+   "id": "mbpp_128",
+   "source": "families/mbpp-basics",
+   "entry": "long_words",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "bbb077c45a9d7b65",
+   "test_digest": "2788205bba673a62"
+  },
+  {
+   "id": "mbpp_129",
+   "source": "families/mbpp-basics",
+   "entry": "magic_square_test",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "7637dfef7426d11f",
+   "test_digest": "4f7bd966c100ff23"
+  },
+  {
+   "id": "mbpp_130",
+   "source": "families/mbpp-basics",
+   "entry": "max_occurrences",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "4b27cf8a9c19d05a",
+   "test_digest": "c43d8b6c88e0b539"
+  },
+  {
+   "id": "mbpp_131",
+   "source": "families/mbpp-basics",
+   "entry": "reverse_vowels",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "aaaedf3f87ccc445",
+   "test_digest": "c0769fe7c214c661"
+  },
+  {
+   "id": "mbpp_132",
+   "source": "families/mbpp-basics",
+   "entry": "tup_string",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "a930ef726d0f753f",
+   "test_digest": "9e7976d6303d8abb"
+  },
+  {
+   "id": "mbpp_133",
+   "source": "families/mbpp-basics",
+   "entry": "sum_negativenum",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "8a9f24bf5b7d9312",
+   "test_digest": "1bcbbc4fcdf2374a"
+  },
+  {
+   "id": "mbpp_135",
+   "source": "families/mbpp-basics",
+   "entry": "hexagonal_num",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "c12f3f4bfd7e090a",
+   "test_digest": "6d87fa84ba60e3d2"
+  },
+  {
+   "id": "mbpp_137",
+   "source": "families/mbpp-basics",
+   "entry": "zero_count",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "46be864ebeb3aa81",
+   "test_digest": "7f7180ddb8bffc4c"
+  },
+  {
+   "id": "mbpp_138",
+   "source": "families/mbpp-basics",
+   "entry": "is_Sum_Of_Powers_Of_Two",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "0467e86a746e633f",
+   "test_digest": "22c762732596255d"
+  },
+  {
+   "id": "mbpp_139",
+   "source": "families/mbpp-basics",
+   "entry": "circle_circumference",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "eb9ed672d1ae4ed5",
+   "test_digest": "20282bddbea8c6a2"
+  },
+  {
+   "id": "mbpp_140",
+   "source": "families/mbpp-basics",
+   "entry": "extract_singly",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "8a8c53fcd10f8a50",
+   "test_digest": "49bb2874ff751e70"
+  },
+  {
+   "id": "mbpp_141",
+   "source": "families/mbpp-basics",
+   "entry": "pancake_sort",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "d61849f9606c54fc",
+   "test_digest": "5b177be2b82fde92"
+  },
+  {
+   "id": "mbpp_142",
+   "source": "families/mbpp-basics",
+   "entry": "count_samepair",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "87d35e2e5c95e0bf",
+   "test_digest": "f526267b9fbfb4ac"
+  },
+  {
+   "id": "mbpp_143",
+   "source": "families/mbpp-basics",
+   "entry": "find_lists",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "656434cb05533f7e",
+   "test_digest": "31ee13c94247ce00"
+  },
+  {
+   "id": "mbpp_145",
+   "source": "families/mbpp-basics",
+   "entry": "max_Abs_Diff",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "21623620357acd4c",
+   "test_digest": "2f1c783c5d56d60a"
+  },
+  {
+   "id": "mbpp_160",
+   "source": "families/mbpp-basics",
+   "entry": "find_solution",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "70ffbdfb23f4c3bf",
+   "test_digest": "46cecb5f96b8c374"
+  },
+  {
+   "id": "mbpp_161",
+   "source": "families/mbpp-basics",
+   "entry": "remove_elements",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "b1fba3d90bde7951",
+   "test_digest": "ad66aab29f5afaa5"
+  },
+  {
+   "id": "mbpp_162",
+   "source": "families/mbpp-basics",
+   "entry": "sum_series",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "dda3cc08a3995d6c",
+   "test_digest": "b081d1263dc78756"
+  },
+  {
+   "id": "mbpp_163",
+   "source": "families/mbpp-basics",
+   "entry": "area_polygon",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "2d6fe34fad9e5f02",
+   "test_digest": "76bc4644ec7f913b"
+  },
+  {
+   "id": "mbpp_164",
+   "source": "families/mbpp-basics",
+   "entry": "div_sum",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "aa08d20cf6fdccab",
+   "test_digest": "215e225a340ddf4d"
+  },
+  {
+   "id": "mbpp_165",
+   "source": "families/mbpp-basics",
+   "entry": "count_char_position",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "1f6cfd3291c22b71",
+   "test_digest": "6f05fc089ff6b996"
+  },
+  {
+   "id": "mbpp_166",
+   "source": "families/mbpp-basics",
+   "entry": "find_even_pair",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "a391d50ac0dc0508",
+   "test_digest": "85f4c95d0bb7c611"
+  },
+  {
+   "id": "mbpp_167",
+   "source": "families/mbpp-basics",
+   "entry": "next_power_of_2",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "02b6158323ab4183",
+   "test_digest": "3d407a67c3f689c6"
+  },
+  {
+   "id": "mbpp_168",
+   "source": "families/mbpp-basics",
+   "entry": "frequency",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "710ff678418a6a5f",
+   "test_digest": "1ffc0653b082f00c"
+  },
+  {
+   "id": "mbpp_170",
+   "source": "families/mbpp-basics",
+   "entry": "sum_range_list",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "abbb7d105b60fff8",
+   "test_digest": "aa51b07ae57a0707"
+  },
+  {
+   "id": "mbpp_171",
+   "source": "families/mbpp-basics",
+   "entry": "perimeter_pentagon",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "f866096aad195980",
+   "test_digest": "f3d7b8549fa66d19"
+  },
+  {
+   "id": "mbpp_172",
+   "source": "families/mbpp-basics",
+   "entry": "count_occurance",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "851ecf598e298381",
+   "test_digest": "ca4673448d8622ab"
+  },
+  {
+   "id": "mbpp_222",
+   "source": "families/mbpp-basics",
+   "entry": "check_type",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "3c7fe2415368b3f6",
+   "test_digest": "f61ebe096257f576"
+  },
+  {
+   "id": "mbpp_223",
+   "source": "families/mbpp-basics",
+   "entry": "is_majority",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "5e5e985055e80894",
+   "test_digest": "e4ba336b55b5ed34"
+  },
+  {
+   "id": "mbpp_224",
+   "source": "families/mbpp-basics",
+   "entry": "count_Set_Bits",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "bb98553191837250",
+   "test_digest": "5f16afbaae623d4c"
+  },
+  {
+   "id": "mbpp_226",
+   "source": "families/mbpp-basics",
+   "entry": "odd_values_string",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "cbefac971f9164a7",
+   "test_digest": "d8ac85c8697f8525"
+  },
+  {
+   "id": "mbpp_227",
+   "source": "families/mbpp-basics",
+   "entry": "min_of_three",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "fd9ea5504364bcec",
+   "test_digest": "b46c0b6a83bd6388"
+  },
+  {
+   "id": "mbpp_228",
+   "source": "families/mbpp-basics",
+   "entry": "all_Bits_Set_In_The_Given_Range",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "781d6eb7cdbd408d",
+   "test_digest": "eec73f28cbc62628"
+  },
+  {
+   "id": "mbpp_229",
+   "source": "families/mbpp-basics",
+   "entry": "re_arrange_array",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "1d60b24b399d627e",
+   "test_digest": "54d294ae06406324"
+  },
+  {
+   "id": "mbpp_230",
+   "source": "families/mbpp-basics",
+   "entry": "replace_blank",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "360ea626a67c1063",
+   "test_digest": "51ba016a41a63b0f"
+  },
+  {
+   "id": "mbpp_232",
+   "source": "families/mbpp-basics",
+   "entry": "larg_nnum",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "bdf4110f7ecf2a99",
+   "test_digest": "80dda02b570d3aae"
+  },
+  {
+   "id": "mbpp_233",
+   "source": "families/mbpp-basics",
+   "entry": "lateralsuface_cylinder",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "8691f8faffdeb0a1",
+   "test_digest": "01bbe9cfbbf70e52"
+  },
+  {
+   "id": "mbpp_234",
+   "source": "families/mbpp-basics",
+   "entry": "volume_cube",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "9ca227273f60bd1a",
+   "test_digest": "d91104d9d87960ce"
+  },
+  {
+   "id": "mbpp_235",
+   "source": "families/mbpp-basics",
+   "entry": "even_bit_set_number",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "a61c38c8160e0cd4",
+   "test_digest": "d46fc9928aa24da2"
+  },
+  {
+   "id": "mbpp_237",
+   "source": "families/mbpp-basics",
+   "entry": "check_occurences",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "29178adbc5ab7be2",
+   "test_digest": "29c0ce05a1a95a8b"
+  },
+  {
+   "id": "mbpp_238",
+   "source": "families/mbpp-basics",
+   "entry": "number_of_substrings",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "f195172fb8dd6dec",
+   "test_digest": "d4380d89a2c2c6a2"
+  },
+  {
+   "id": "mbpp_239",
+   "source": "families/mbpp-basics",
+   "entry": "get_total_number_of_sequences",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "c0d9eaeeeaf7a3ce",
+   "test_digest": "8e3b572505fc6a64"
+  },
+  {
+   "id": "mbpp_240",
+   "source": "families/mbpp-basics",
+   "entry": "replace_list",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "f4986745277472ee",
+   "test_digest": "2ab0be4afa037796"
+  },
+  {
+   "id": "mbpp_242",
+   "source": "families/mbpp-basics",
+   "entry": "count_charac",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "5a95fba403509015",
+   "test_digest": "ab53689eb52e2ac5"
+  },
+  {
+   "id": "mbpp_244",
+   "source": "families/mbpp-basics",
+   "entry": "next_Perfect_Square",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "6cc95c42a85bb17b",
+   "test_digest": "93fad6a533ddae49"
+  },
+  {
+   "id": "mbpp_245",
+   "source": "families/mbpp-basics",
+   "entry": "max_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "0d140955199d1bca",
+   "test_digest": "d1dfa877c9a24536"
+  },
+  {
+   "id": "mbpp_246",
+   "source": "families/mbpp-basics",
+   "entry": "babylonian_squareroot",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7900ec0ad98bc285",
+   "test_digest": "acb7d9f4a529f748"
+  },
+  {
+   "id": "mbpp_247",
+   "source": "families/mbpp-basics",
+   "entry": "lps",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "393f910b3961db45",
+   "test_digest": "c74d439576354d92"
+  },
+  {
+   "id": "mbpp_248",
+   "source": "families/mbpp-basics",
+   "entry": "harmonic_sum",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "2b972c0fe11c6a8a",
+   "test_digest": "fe426479c414b96e"
+  },
+  {
+   "id": "mbpp_249",
+   "source": "families/mbpp-basics",
+   "entry": "intersection_array",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "2d993acc0dbed1cb",
+   "test_digest": "244de640f1b84baf"
+  },
+  {
+   "id": "mbpp_250",
+   "source": "families/mbpp-basics",
+   "entry": "count_X",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3dbe2b3db599098c",
+   "test_digest": "a52f0ff688bd776e"
+  },
+  {
+   "id": "mbpp_251",
+   "source": "families/mbpp-basics",
+   "entry": "insert_element",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "fdf6704a9c82a2af",
+   "test_digest": "edf6f9ef39709463"
+  },
+  {
+   "id": "mbpp_252",
+   "source": "families/mbpp-basics",
+   "entry": "convert",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "be0b23bb9c7f3fdc",
+   "test_digest": "150c5611fe7cbd69"
+  },
+  {
+   "id": "mbpp_253",
+   "source": "families/mbpp-basics",
+   "entry": "count_integer",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "89833e18e3d7aaaa",
+   "test_digest": "7a84707b073471d2"
+  },
+  {
+   "id": "mbpp_255",
+   "source": "families/mbpp-basics",
+   "entry": "combinations_colors",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e3e6ade4be97ac73",
+   "test_digest": "bc36f834f4ec32fb"
+  },
+  {
+   "id": "mbpp_256",
+   "source": "families/mbpp-basics",
+   "entry": "count_Primes_nums",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c8be8bc56963fd2b",
+   "test_digest": "788e8d1f3d0a2c32"
+  },
+  {
+   "id": "mbpp_257",
+   "source": "families/mbpp-basics",
+   "entry": "swap_numbers",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f923ffa85e87c068",
+   "test_digest": "0f1a5e4710eefb07"
+  },
+  {
+   "id": "mbpp_259",
+   "source": "families/mbpp-basics",
+   "entry": "maximize_elements",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "55d2da71fed880ba",
+   "test_digest": "b428e9f5ec486e6e"
+  },
+  {
+   "id": "mbpp_260",
+   "source": "families/mbpp-basics",
+   "entry": "newman_prime",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "903b03ec806a6cb3",
+   "test_digest": "8cf162b5f9aa46ea"
+  },
+  {
+   "id": "mbpp_261",
+   "source": "families/mbpp-basics",
+   "entry": "division_elements",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e01d9222a39a0a3f",
+   "test_digest": "50bbeed63d0f1a91"
+  },
+  {
+   "id": "mbpp_262",
+   "source": "families/mbpp-basics",
+   "entry": "split_two_parts",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "72f702510143cf49",
+   "test_digest": "d4711082c88b7e25"
+  },
+  {
+   "id": "mbpp_264",
+   "source": "families/mbpp-basics",
+   "entry": "dog_age",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "1c11ecb41bc2b3d5",
+   "test_digest": "8a662085bb293179"
+  },
+  {
+   "id": "mbpp_265",
+   "source": "families/mbpp-basics",
+   "entry": "list_split",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "7f45d62abcb16df8",
+   "test_digest": "9ce4d6d63191f7f5"
+  },
+  {
+   "id": "mbpp_266",
+   "source": "families/mbpp-basics",
+   "entry": "lateralsurface_cube",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "793cd8009202dced",
+   "test_digest": "6fc28d2989b28a35"
+  },
+  {
+   "id": "mbpp_267",
+   "source": "families/mbpp-basics",
+   "entry": "square_Sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "46672a12a0d12dfc",
+   "test_digest": "d6bbd0b612fdda26"
+  },
+  {
+   "id": "mbpp_268",
+   "source": "families/mbpp-basics",
+   "entry": "find_star_num",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f524a7e497a06277",
+   "test_digest": "4f74ebf32d41b2ec"
+  },
+  {
+   "id": "mbpp_269",
+   "source": "families/mbpp-basics",
+   "entry": "ascii_value",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "01d0f9ad1d6e1604",
+   "test_digest": "e9169e3e2d6b04bf"
+  },
+  {
+   "id": "mbpp_270",
+   "source": "families/mbpp-basics",
+   "entry": "sum_even_and_even_index",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "60a085e7110f0e1e",
+   "test_digest": "f90f8c75b13f81d5"
+  },
+  {
+   "id": "mbpp_271",
+   "source": "families/mbpp-basics",
+   "entry": "even_Power_Sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f8cb307d1aaa3279",
+   "test_digest": "692c1c16ebe835fe"
+  },
+  {
+   "id": "mbpp_272",
+   "source": "families/mbpp-basics",
+   "entry": "rear_extract",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a46b55bd6476b166",
+   "test_digest": "5a6da6942eafa687"
+  },
+  {
+   "id": "mbpp_273",
+   "source": "families/mbpp-basics",
+   "entry": "substract_elements",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "2c6f516c2e605c41",
+   "test_digest": "c111830bb2354e41"
+  },
+  {
+   "id": "mbpp_274",
+   "source": "families/mbpp-basics",
+   "entry": "even_binomial_Coeff_Sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b72dd21d4c7e7014",
+   "test_digest": "9c7067df79812f93"
+  },
+  {
+   "id": "mbpp_276",
+   "source": "families/mbpp-basics",
+   "entry": "volume_cylinder",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "28a1db1bf2518189",
+   "test_digest": "0376f942e73822bc"
+  },
+  {
+   "id": "mbpp_277",
+   "source": "families/mbpp-basics",
+   "entry": "dict_filter",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b95f0f4adf871cac",
+   "test_digest": "4b9f4057b5d32201"
+  },
+  {
+   "id": "mbpp_278",
+   "source": "families/mbpp-basics",
+   "entry": "count_first_elements",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "398f6ea8a4f30cc2",
+   "test_digest": "cf54951dee8b9e8e"
+  },
+  {
+   "id": "mbpp_279",
+   "source": "families/mbpp-basics",
+   "entry": "is_num_decagonal",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "243717ae82289f63",
+   "test_digest": "b7cb0e08a23d34b6"
+  },
+  {
+   "id": "mbpp_280",
+   "source": "families/mbpp-basics",
+   "entry": "sequential_search",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "90c5593f96ab3f2e",
+   "test_digest": "6d4f04256f3ab981"
+  },
+  {
+   "id": "mbpp_281",
+   "source": "families/mbpp-basics",
+   "entry": "all_unique",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "980c684a0c5a8bf1",
+   "test_digest": "c1eaa23af961cb1c"
+  },
+  {
+   "id": "mbpp_282",
+   "source": "families/mbpp-basics",
+   "entry": "sub_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "92a198fe0ceacdeb",
+   "test_digest": "2dc1a0ebc0938ffb"
+  },
+  {
+   "id": "mbpp_283",
+   "source": "families/mbpp-basics",
+   "entry": "validate",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "67ae81873bc61f9e",
+   "test_digest": "1c126fa0d23432c5"
+  },
+  {
+   "id": "mbpp_284",
+   "source": "families/mbpp-basics",
+   "entry": "check_element",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c0ded0c95da08e54",
+   "test_digest": "51f0ca249f7e6ad4"
+  },
+  {
+   "id": "mbpp_285",
+   "source": "families/mbpp-basics",
+   "entry": "text_match_two_three",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "2c7773dbf7d9fde3",
+   "test_digest": "3f078abad92c7225"
+  },
+  {
+   "id": "mbpp_286",
+   "source": "families/mbpp-basics",
+   "entry": "max_sub_array_sum_repeated",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "a7ebd391201dabac",
+   "test_digest": "62ea782908c26cb7"
+  },
+  {
+   "id": "mbpp_287",
+   "source": "families/mbpp-basics",
+   "entry": "square_Sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "183f4eea729852ff",
+   "test_digest": "89a7fdff7dd4fcdc"
+  },
+  {
+   "id": "mbpp_290",
+   "source": "families/mbpp-basics",
+   "entry": "max_length",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "2f6ef1a9728e26eb",
+   "test_digest": "bee314a65917f370"
+  },
+  {
+   "id": "mbpp_291",
+   "source": "families/mbpp-basics",
+   "entry": "count_no_of_ways",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b849109238a3ef8f",
+   "test_digest": "341f3fc49c772a6d"
+  },
+  {
+   "id": "mbpp_292",
+   "source": "families/mbpp-basics",
+   "entry": "find",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8accac609fa77bd6",
+   "test_digest": "438c071d5a52ec27"
+  },
+  {
+   "id": "mbpp_293",
+   "source": "families/mbpp-basics",
+   "entry": "otherside_rightangle",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "185ba4d577db87e2",
+   "test_digest": "10d92accb99771f7"
+  },
+  {
+   "id": "mbpp_294",
+   "source": "families/mbpp-basics",
+   "entry": "max_val",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ed548e1b700efd76",
+   "test_digest": "760d8f8854cf8e22"
+  },
+  {
+   "id": "mbpp_295",
+   "source": "families/mbpp-basics",
+   "entry": "sum_div",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "35df511bca6f23a7",
+   "test_digest": "84f931e920b5c707"
+  },
+  {
+   "id": "mbpp_296",
+   "source": "families/mbpp-basics",
+   "entry": "get_Inv_Count",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "6f72eb9e3a27b7e2",
+   "test_digest": "6658d045a9ebe138"
+  },
+  {
+   "id": "mbpp_297",
+   "source": "families/mbpp-basics",
+   "entry": "flatten_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "911c5e3031010d75",
+   "test_digest": "64d0f5be9b3a2d9a"
+  },
+  {
+   "id": "mbpp_299",
+   "source": "families/mbpp-basics",
+   "entry": "max_aggregate",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "dc0f0d7f8fdeb20a",
+   "test_digest": "2351c65689c99aa7"
+  },
+  {
+   "id": "mbpp_300",
+   "source": "families/mbpp-basics",
+   "entry": "count_binary_seq",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "d71bc55e53d6f7d8",
+   "test_digest": "cbefdbdd55bc9a2e"
+  },
+  {
+   "id": "mbpp_301",
+   "source": "families/mbpp-basics",
+   "entry": "dict_depth",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "3b363754b0c260ce",
+   "test_digest": "3ca8fdeab7f0d025"
+  },
+  {
+   "id": "mbpp_304",
+   "source": "families/mbpp-basics",
+   "entry": "find_Element",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3617c47e9f1687c5",
+   "test_digest": "f03b63f6543ce15b"
+  },
+  {
+   "id": "mbpp_305",
+   "source": "families/mbpp-basics",
+   "entry": "start_withp",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "4c4daf29acb49707",
+   "test_digest": "66e487f4b47bebdc"
+  },
+  {
+   "id": "mbpp_306",
+   "source": "families/mbpp-basics",
+   "entry": "max_sum_increasing_subseq",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "440e4772cdf15cf5",
+   "test_digest": "7bc7671c6bb9791a"
+  },
+  {
+   "id": "mbpp_307",
+   "source": "families/mbpp-basics",
+   "entry": "colon_tuplex",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "c5c61a7b533f2220",
+   "test_digest": "a27d070c823e037b"
+  },
+  {
+   "id": "mbpp_308",
+   "source": "families/mbpp-basics",
+   "entry": "large_product",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "92fbb08c57e49472",
+   "test_digest": "bcd30cc2e060e534"
+  },
+  {
+   "id": "mbpp_309",
+   "source": "families/mbpp-basics",
+   "entry": "maximum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "46ee9c4cb1f19a00",
+   "test_digest": "80c87c42badee88f"
+  },
+  {
+   "id": "mbpp_310",
+   "source": "families/mbpp-basics",
+   "entry": "string_to_tuple",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "9fa8b592365e1b02",
+   "test_digest": "a557942569515aa9"
+  },
+  {
+   "id": "mbpp_311",
+   "source": "families/mbpp-basics",
+   "entry": "set_left_most_unset_bit",
+   "band": "middle",
+   "seed_score": 0.6667,
+   "digest": "7234024af928abb2",
+   "test_digest": "e9d8e1aec75c9cb3"
+  },
+  {
+   "id": "mbpp_312",
+   "source": "families/mbpp-basics",
+   "entry": "volume_cone",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8837dec9f68f2ca9",
+   "test_digest": "31deddab39519b37"
+  },
+  {
+   "id": "mbpp_388",
+   "source": "families/mbpp-basics",
+   "entry": "highest_Power_of_2",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "318ebc6c4777f08d",
+   "test_digest": "ad3ec7dcb963a102"
+  },
+  {
+   "id": "mbpp_389",
+   "source": "families/mbpp-basics",
+   "entry": "find_lucas",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "2466865df7ae351f",
+   "test_digest": "9c38ad7f60b3e11e"
+  },
+  {
+   "id": "mbpp_390",
+   "source": "families/mbpp-basics",
+   "entry": "add_string",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "aacfcb97244c8015",
+   "test_digest": "786212d87cef4897"
+  },
+  {
+   "id": "mbpp_391",
+   "source": "families/mbpp-basics",
+   "entry": "convert_list_dictionary",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "aa2382b050601288",
+   "test_digest": "3a55222118893fc2"
+  },
+  {
+   "id": "mbpp_392",
+   "source": "families/mbpp-basics",
+   "entry": "get_max_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f77b3d55927c071a",
+   "test_digest": "b4fbf4d7bdcffd1f"
+  },
+  {
+   "id": "mbpp_393",
+   "source": "families/mbpp-basics",
+   "entry": "max_length_list",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "9b3c6c947237b9b7",
+   "test_digest": "4ffbb7702fb7fda0"
+  },
+  {
+   "id": "mbpp_394",
+   "source": "families/mbpp-basics",
+   "entry": "check_distinct",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "2b94007dd76d5d2c",
+   "test_digest": "ce4a9ba529d4ba4e"
+  },
+  {
+   "id": "mbpp_395",
+   "source": "families/mbpp-basics",
+   "entry": "first_non_repeating_character",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "287f5846ce7dadec",
+   "test_digest": "a00eef72a5e1e843"
+  },
+  {
+   "id": "mbpp_396",
+   "source": "families/mbpp-basics",
+   "entry": "check_char",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "a898cfa7ec9ac838",
+   "test_digest": "fb25bd08d48d89e7"
+  },
+  {
+   "id": "mbpp_397",
+   "source": "families/mbpp-basics",
+   "entry": "median_numbers",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7f638a3d8fcf7b92",
+   "test_digest": "235478b90fa8f039"
+  },
+  {
+   "id": "mbpp_398",
+   "source": "families/mbpp-basics",
+   "entry": "sum_of_digits",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "de40c5203c0b38e1",
+   "test_digest": "4fa5ce5f570f698c"
+  },
+  {
+   "id": "mbpp_399",
+   "source": "families/mbpp-basics",
+   "entry": "bitwise_xor",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "2578da48e1007df5",
+   "test_digest": "5df52761f7ef1c49"
+  },
+  {
+   "id": "mbpp_400",
+   "source": "families/mbpp-basics",
+   "entry": "extract_freq",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "1cad37badf4c8d47",
+   "test_digest": "95645934bd16766f"
+  },
+  {
+   "id": "mbpp_401",
+   "source": "families/mbpp-basics",
+   "entry": "add_nested_tuples",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "9a98a8d630ee4064",
+   "test_digest": "5d5248877af69da3"
+  },
+  {
+   "id": "mbpp_404",
+   "source": "families/mbpp-basics",
+   "entry": "minimum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "db875233cbfd725c",
+   "test_digest": "09a36a4d2126e37b"
+  },
+  {
+   "id": "mbpp_405",
+   "source": "families/mbpp-basics",
+   "entry": "check_tuplex",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "98b09462145af611",
+   "test_digest": "fb906b013f8c6235"
+  },
+  {
+   "id": "mbpp_406",
+   "source": "families/mbpp-basics",
+   "entry": "find_Parity",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "5e88f751c8b40ed9",
+   "test_digest": "3fd370ef0f7f623c"
+  },
+  {
+   "id": "mbpp_407",
+   "source": "families/mbpp-basics",
+   "entry": "rearrange_bigger",
+   "band": "hard",
+   "seed_score": 0.3333,
+   "digest": "61196fd751b7f4a1",
+   "test_digest": "15cf6091e6f36db1"
+  },
+  {
+   "id": "mbpp_408",
+   "source": "families/mbpp-basics",
+   "entry": "k_smallest_pairs",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "00b2d7b8f06a1602",
+   "test_digest": "4c633dc58f5701f8"
+  },
+  {
+   "id": "mbpp_409",
+   "source": "families/mbpp-basics",
+   "entry": "min_product_tuple",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a00a90d2bde35329",
+   "test_digest": "b3d74956a38f4c74"
+  },
+  {
+   "id": "mbpp_410",
+   "source": "families/mbpp-basics",
+   "entry": "min_val",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "dbfc6b4c46abd557",
+   "test_digest": "f3414c3ad012d7ab"
+  },
+  {
+   "id": "mbpp_411",
+   "source": "families/mbpp-basics",
+   "entry": "snake_to_camel",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "83f6f342c2c6986d",
+   "test_digest": "efcf24e19c52c377"
+  },
+  {
+   "id": "mbpp_412",
+   "source": "families/mbpp-basics",
+   "entry": "remove_odd",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "4cde5672ab922c02",
+   "test_digest": "7d1a821997382fdd"
+  },
+  {
+   "id": "mbpp_413",
+   "source": "families/mbpp-basics",
+   "entry": "extract_nth_element",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "bedfd6232836b8b5",
+   "test_digest": "29b9e5119452800b"
+  },
+  {
+   "id": "mbpp_414",
+   "source": "families/mbpp-basics",
+   "entry": "overlapping",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "d1f211c63651307e",
+   "test_digest": "c76f675da916c954"
+  },
+  {
+   "id": "mbpp_415",
+   "source": "families/mbpp-basics",
+   "entry": "max_Product",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "af56ed528562d55b",
+   "test_digest": "a6f115388d8ea31c"
+  },
+  {
+   "id": "mbpp_417",
+   "source": "families/mbpp-basics",
+   "entry": "group_tuples",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "059a6df93125a5e2",
+   "test_digest": "50a2b03c58a5f509"
+  },
+  {
+   "id": "mbpp_418",
+   "source": "families/mbpp-basics",
+   "entry": "Find_Max",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "1f9b44f9928359cd",
+   "test_digest": "59a959beb5b64485"
+  },
+  {
+   "id": "mbpp_419",
+   "source": "families/mbpp-basics",
+   "entry": "round_and_sum",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "f34a42234edca706",
+   "test_digest": "ab761b7bb42dcb9d"
+  },
+  {
+   "id": "mbpp_420",
+   "source": "families/mbpp-basics",
+   "entry": "cube_Sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7b56a9b3b4c29975",
+   "test_digest": "0096aedbddfe3885"
+  },
+  {
+   "id": "mbpp_421",
+   "source": "families/mbpp-basics",
+   "entry": "concatenate_tuple",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "9a087fdb8f4060a9",
+   "test_digest": "df1763ce68d83062"
+  },
+  {
+   "id": "mbpp_422",
+   "source": "families/mbpp-basics",
+   "entry": "find_Average_Of_Cube",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3b1b433b4d5b302d",
+   "test_digest": "170bae609fbc2551"
+  },
+  {
+   "id": "mbpp_424",
+   "source": "families/mbpp-basics",
+   "entry": "extract_rear",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "01baf1af49fdd032",
+   "test_digest": "ee8219b40fbda47f"
+  },
+  {
+   "id": "mbpp_425",
+   "source": "families/mbpp-basics",
+   "entry": "count_element_in_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "d121a117d3cdea36",
+   "test_digest": "8c01ef13c4da1ed3"
+  },
+  {
+   "id": "mbpp_426",
+   "source": "families/mbpp-basics",
+   "entry": "filter_oddnumbers",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c28599af457522c6",
+   "test_digest": "13e1023ca5566b86"
+  },
+  {
+   "id": "mbpp_427",
+   "source": "families/mbpp-basics",
+   "entry": "change_date_format",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "684f6ec26bcd3c7c",
+   "test_digest": "8e0c1832c80587ea"
+  },
+  {
+   "id": "mbpp_428",
+   "source": "families/mbpp-basics",
+   "entry": "shell_sort",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "310caf353401a09e",
+   "test_digest": "2f18d4dcf0bc3c74"
+  },
+  {
+   "id": "mbpp_429",
+   "source": "families/mbpp-basics",
+   "entry": "and_tuples",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "4e2b8bce668f25ef",
+   "test_digest": "8e6f441b86b8ab82"
+  },
+  {
+   "id": "mbpp_430",
+   "source": "families/mbpp-basics",
+   "entry": "parabola_directrix",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "a1e4679edb1215c1",
+   "test_digest": "57c1f697722a1f4e"
+  },
+  {
+   "id": "mbpp_431",
+   "source": "families/mbpp-basics",
+   "entry": "common_element",
+   "band": "hard",
+   "seed_score": 0.3333,
+   "digest": "4c33d81981b2d139",
+   "test_digest": "53b239b665dd3c98"
+  },
+  {
+   "id": "mbpp_432",
+   "source": "families/mbpp-basics",
+   "entry": "median_trapezium",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "349eeba834cfdbd8",
+   "test_digest": "aeb8f0e3ef8b7357"
+  },
+  {
+   "id": "mbpp_433",
+   "source": "families/mbpp-basics",
+   "entry": "check_greater",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "c338c34387117a83",
+   "test_digest": "765208e3b641a4af"
+  },
+  {
+   "id": "mbpp_434",
+   "source": "families/mbpp-basics",
+   "entry": "text_match_one",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b41831733b0ff938",
+   "test_digest": "66e5498453becd12"
+  },
+  {
+   "id": "mbpp_435",
+   "source": "families/mbpp-basics",
+   "entry": "last_Digit",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "1bf4770d195df209",
+   "test_digest": "dd7bb80996f34bcf"
+  },
+  {
+   "id": "mbpp_436",
+   "source": "families/mbpp-basics",
+   "entry": "neg_nos",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "223972d407f3ffd3",
+   "test_digest": "e6da56961cb135b9"
+  },
+  {
+   "id": "mbpp_437",
+   "source": "families/mbpp-basics",
+   "entry": "remove_odd",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "9343bcc3cf60c803",
+   "test_digest": "455da584c950be78"
+  },
+  {
+   "id": "mbpp_438",
+   "source": "families/mbpp-basics",
+   "entry": "count_bidirectional",
+   "band": "middle",
+   "seed_score": 0.6667,
+   "digest": "faa796ec14ba5fc6",
+   "test_digest": "a225c52c3d299825"
+  },
+  {
+   "id": "mbpp_439",
+   "source": "families/mbpp-basics",
+   "entry": "multiple_to_single",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "fb9a997d3a6f6e1c",
+   "test_digest": "19eed4e6c09881df"
+  },
+  {
+   "id": "mbpp_440",
+   "source": "families/mbpp-basics",
+   "entry": "find_adverb_position",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "a3643df5c0f22228",
+   "test_digest": "7054ab86fddf050b"
+  },
+  {
+   "id": "mbpp_441",
+   "source": "families/mbpp-basics",
+   "entry": "surfacearea_cube",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f677dc8afbb2d0c3",
+   "test_digest": "b7e6bfbdff8b5fa1"
+  },
+  {
+   "id": "mbpp_442",
+   "source": "families/mbpp-basics",
+   "entry": "positive_count",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "6444fcc228cfb8f3",
+   "test_digest": "5acc7a3857ade6d6"
+  },
+  {
+   "id": "mbpp_443",
+   "source": "families/mbpp-basics",
+   "entry": "largest_neg",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "7ed8f96a77ae524b",
+   "test_digest": "e46ea80816796939"
+  },
+  {
+   "id": "mbpp_444",
+   "source": "families/mbpp-basics",
+   "entry": "trim_tuple",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "7ac9196f951e179d",
+   "test_digest": "5c5131bde9ac17ed"
+  },
+  {
+   "id": "mbpp_445",
+   "source": "families/mbpp-basics",
+   "entry": "index_multiplication",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "222a84d2b04ccd26",
+   "test_digest": "99f52d75f6779886"
+  },
+  {
+   "id": "mbpp_446",
+   "source": "families/mbpp-basics",
+   "entry": "count_Occurrence",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "19154d215f7310c3",
+   "test_digest": "02e81976358cd561"
+  },
+  {
+   "id": "mbpp_447",
+   "source": "families/mbpp-basics",
+   "entry": "cube_nums",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "6b3eaafcdea600f0",
+   "test_digest": "389c8686d9208b06"
+  },
+  {
+   "id": "mbpp_448",
+   "source": "families/mbpp-basics",
+   "entry": "cal_sum",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "9880722c3e96723c",
+   "test_digest": "2a14ff89b084ed04"
+  },
+  {
+   "id": "mbpp_450",
+   "source": "families/mbpp-basics",
+   "entry": "extract_string",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "191b88f00fbbc853",
+   "test_digest": "b81732b96300ab7b"
+  },
+  {
+   "id": "mbpp_451",
+   "source": "families/mbpp-basics",
+   "entry": "remove_whitespaces",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "39fecd2d631fa1dc",
+   "test_digest": "5867650b88659a6e"
+  },
+  {
+   "id": "mbpp_452",
+   "source": "families/mbpp-basics",
+   "entry": "loss_amount",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "a393018c362c2d1e",
+   "test_digest": "d889873695baf690"
+  },
+  {
+   "id": "mbpp_453",
+   "source": "families/mbpp-basics",
+   "entry": "sumofFactors",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ef641dae99941f6e",
+   "test_digest": "c71211bcba9b97db"
+  },
+  {
+   "id": "mbpp_454",
+   "source": "families/mbpp-basics",
+   "entry": "text_match_wordz",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3447335886495e0c",
+   "test_digest": "3dbc1089d1198698"
+  },
+  {
+   "id": "mbpp_455",
+   "source": "families/mbpp-basics",
+   "entry": "check_monthnumb_number",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "71571125495fdecd",
+   "test_digest": "1f1a60eba5bd3917"
+  },
+  {
+   "id": "mbpp_456",
+   "source": "families/mbpp-basics",
+   "entry": "reverse_string_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "5a101aaf809703e0",
+   "test_digest": "58e80f4cd7d5ac90"
+  },
+  {
+   "id": "mbpp_457",
+   "source": "families/mbpp-basics",
+   "entry": "Find_Min",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "308c620496d22b9e",
+   "test_digest": "832b3a980a1771f2"
+  },
+  {
+   "id": "mbpp_458",
+   "source": "families/mbpp-basics",
+   "entry": "rectangle_area",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a7c63fc9c17f2643",
+   "test_digest": "16c6b23198825036"
+  },
+  {
+   "id": "mbpp_459",
+   "source": "families/mbpp-basics",
+   "entry": "remove_uppercase",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "055e36aa483f1457",
+   "test_digest": "b6287365b3c0eac2"
+  },
+  {
+   "id": "mbpp_460",
+   "source": "families/mbpp-basics",
+   "entry": "Extract",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "39a94057a3819670",
+   "test_digest": "3f3fcac09ececacc"
+  },
+  {
+   "id": "mbpp_461",
+   "source": "families/mbpp-basics",
+   "entry": "upper_ctr",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "deca021456ef1208",
+   "test_digest": "2018c3471bf190dc"
+  },
+  {
+   "id": "mbpp_462",
+   "source": "families/mbpp-basics",
+   "entry": "combinations_list",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "1bf8203f6c680f7a",
+   "test_digest": "83afb989225f186d"
+  },
+  {
+   "id": "mbpp_463",
+   "source": "families/mbpp-basics",
+   "entry": "max_subarray_product",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "5305fdcd7b69d129",
+   "test_digest": "014cd2fe50c2c33e"
+  },
+  {
+   "id": "mbpp_464",
+   "source": "families/mbpp-basics",
+   "entry": "check_value",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "b2918578e9b13aa5",
+   "test_digest": "9047a3c72b761a55"
+  },
+  {
+   "id": "mbpp_465",
+   "source": "families/mbpp-basics",
+   "entry": "drop_empty",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8a2b60400d472ce2",
+   "test_digest": "2b9b0c3015711c68"
+  },
+  {
+   "id": "mbpp_468",
+   "source": "families/mbpp-basics",
+   "entry": "max_product",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "b4214a52ed2710a6",
+   "test_digest": "43b681c282bbb047"
+  },
+  {
+   "id": "mbpp_470",
+   "source": "families/mbpp-basics",
+   "entry": "add_pairwise",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "35ee44b9d9e9753a",
+   "test_digest": "886ee1ff19f3b9ed"
+  },
+  {
+   "id": "mbpp_471",
+   "source": "families/mbpp-basics",
+   "entry": "find_remainder",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "cfa8524ac16917bc",
+   "test_digest": "393ac5d24afcd235"
+  },
+  {
+   "id": "mbpp_472",
+   "source": "families/mbpp-basics",
+   "entry": "check_Consecutive",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "46eae4b484ea137c",
+   "test_digest": "962f389da33ca29e"
+  },
+  {
+   "id": "mbpp_473",
+   "source": "families/mbpp-basics",
+   "entry": "tuple_intersection",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "c2167931a25e9bf6",
+   "test_digest": "9aca18eea299db55"
+  },
+  {
+   "id": "mbpp_474",
+   "source": "families/mbpp-basics",
+   "entry": "replace_char",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a1240905cd171d63",
+   "test_digest": "d983935c41446ccd"
+  },
+  {
+   "id": "mbpp_475",
+   "source": "families/mbpp-basics",
+   "entry": "sort_counter",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "2cf0ec95eaeed783",
+   "test_digest": "dbdd2cee5c3012f4"
+  },
+  {
+   "id": "mbpp_476",
+   "source": "families/mbpp-basics",
+   "entry": "big_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "207e68f6635183de",
+   "test_digest": "47a9be703c9e2c10"
+  },
+  {
+   "id": "mbpp_477",
+   "source": "families/mbpp-basics",
+   "entry": "is_lower",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "17b2ba446372462e",
+   "test_digest": "2255502182e45c37"
+  },
+  {
+   "id": "mbpp_478",
+   "source": "families/mbpp-basics",
+   "entry": "remove_lowercase",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "9080854d36877cb2",
+   "test_digest": "f5737684103878f5"
+  },
+  {
+   "id": "mbpp_479",
+   "source": "families/mbpp-basics",
+   "entry": "first_Digit",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c79c9d08d1a5a220",
+   "test_digest": "ff8346e8f62a4997"
+  },
+  {
+   "id": "mbpp_554",
+   "source": "families/mbpp-basics",
+   "entry": "Split",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f5df476662aa682f",
+   "test_digest": "50b567666156d9e5"
+  },
+  {
+   "id": "mbpp_555",
+   "source": "families/mbpp-basics",
+   "entry": "difference",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "dd32d28f52a92f87",
+   "test_digest": "27bd65155d472221"
+  },
+  {
+   "id": "mbpp_556",
+   "source": "families/mbpp-basics",
+   "entry": "find_Odd_Pair",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "66c34df8bed3d895",
+   "test_digest": "fa6e1a6c29a93330"
+  },
+  {
+   "id": "mbpp_557",
+   "source": "families/mbpp-basics",
+   "entry": "toggle_string",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "49b60d7e55d981ea",
+   "test_digest": "091e98299bc85f56"
+  },
+  {
+   "id": "mbpp_558",
+   "source": "families/mbpp-basics",
+   "entry": "digit_distance_nums",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a482efdde44ed6c2",
+   "test_digest": "eca8310b3dfd56a8"
+  },
+  {
+   "id": "mbpp_559",
+   "source": "families/mbpp-basics",
+   "entry": "max_sub_array_sum",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "cd5cb8f76e47e145",
+   "test_digest": "6b24c88c94bd7cd4"
+  },
+  {
+   "id": "mbpp_560",
+   "source": "families/mbpp-basics",
+   "entry": "union_elements",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "04ec080e3f931d4c",
+   "test_digest": "d19335baa22ea9ea"
+  },
+  {
+   "id": "mbpp_562",
+   "source": "families/mbpp-basics",
+   "entry": "Find_Max_Length",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ac6694d7aa41c079",
+   "test_digest": "fd07d44ecd679643"
+  },
+  {
+   "id": "mbpp_563",
+   "source": "families/mbpp-basics",
+   "entry": "extract_values",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "10f7e8926adf8932",
+   "test_digest": "24cafdf3bfad78b6"
+  },
+  {
+   "id": "mbpp_564",
+   "source": "families/mbpp-basics",
+   "entry": "count_Pairs",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "b5997715a7201267",
+   "test_digest": "c561d4ee5e9438e0"
+  },
+  {
+   "id": "mbpp_565",
+   "source": "families/mbpp-basics",
+   "entry": "split",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b178c435f1c2f43a",
+   "test_digest": "6a2dd03df0fbeb39"
+  },
+  {
+   "id": "mbpp_566",
+   "source": "families/mbpp-basics",
+   "entry": "sum_digits",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "d8a050b198f8ae92",
+   "test_digest": "7c9167e26c8bdbb9"
+  },
+  {
+   "id": "mbpp_567",
+   "source": "families/mbpp-basics",
+   "entry": "issort_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "21c8e9e866ba57b0",
+   "test_digest": "5a988b9674d0849b"
+  },
+  {
+   "id": "mbpp_568",
+   "source": "families/mbpp-basics",
+   "entry": "empty_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "162000bb9da06877",
+   "test_digest": "92b0d8f255637451"
+  },
+  {
+   "id": "mbpp_569",
+   "source": "families/mbpp-basics",
+   "entry": "sort_sublists",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "35a598547713335a",
+   "test_digest": "1d832213e51bde44"
+  },
+  {
+   "id": "mbpp_572",
+   "source": "families/mbpp-basics",
+   "entry": "two_unique_nums",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "c4b2bf56263eb341",
+   "test_digest": "e10742a8c2faac80"
+  },
+  {
+   "id": "mbpp_573",
+   "source": "families/mbpp-basics",
+   "entry": "unique_product",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f9b9def3013c79be",
+   "test_digest": "44e6a685b986a215"
+  },
+  {
+   "id": "mbpp_574",
+   "source": "families/mbpp-basics",
+   "entry": "surfacearea_cylinder",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "2c78f3199cc8f2d8",
+   "test_digest": "2523f77746459b4e"
+  },
+  {
+   "id": "mbpp_576",
+   "source": "families/mbpp-basics",
+   "entry": "is_Sub_Array",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "17ac9917bb2d90a1",
+   "test_digest": "49b55ae750ba1542"
+  },
+  {
+   "id": "mbpp_577",
+   "source": "families/mbpp-basics",
+   "entry": "last_Digit_Factorial",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "05e4bbd44bb38342",
+   "test_digest": "3824536e8426a475"
+  },
+  {
+   "id": "mbpp_578",
+   "source": "families/mbpp-basics",
+   "entry": "interleave_lists",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "2c526536095e6b18",
+   "test_digest": "3e59f60329943b2c"
+  },
+  {
+   "id": "mbpp_579",
+   "source": "families/mbpp-basics",
+   "entry": "find_dissimilar",
+   "band": "middle",
+   "seed_score": 0.6667,
+   "digest": "0874af1c0a7bab08",
+   "test_digest": "93ac756d0efaf24e"
+  },
+  {
+   "id": "mbpp_580",
+   "source": "families/mbpp-basics",
+   "entry": "even_ele",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "c35e44362001c358",
+   "test_digest": "9b3c8b477c7cd070"
+  },
+  {
+   "id": "mbpp_581",
+   "source": "families/mbpp-basics",
+   "entry": "surface_Area",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "c0ebab521e9a330f",
+   "test_digest": "e1b7aa431e120ac3"
+  },
+  {
+   "id": "mbpp_582",
+   "source": "families/mbpp-basics",
+   "entry": "my_dict",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e50e2f3a7ab23a4b",
+   "test_digest": "d0e6cbb654faa88e"
+  },
+  {
+   "id": "mbpp_583",
+   "source": "families/mbpp-basics",
+   "entry": "catalan_number",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "973d19032ea04977",
+   "test_digest": "0ee9b5f809ab8618"
+  },
+  {
+   "id": "mbpp_584",
+   "source": "families/mbpp-basics",
+   "entry": "find_adverbs",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "3a101aa5ea5d7196",
+   "test_digest": "31b8d8aec5cccb0e"
+  },
+  {
+   "id": "mbpp_585",
+   "source": "families/mbpp-basics",
+   "entry": "expensive_items",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7dc29ee9f6a4c21b",
+   "test_digest": "8bfd6e5fc67e8335"
+  },
+  {
+   "id": "mbpp_586",
+   "source": "families/mbpp-basics",
+   "entry": "split_Arr",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "4b7bab25acff2052",
+   "test_digest": "63fe2800e7e88633"
+  },
+  {
+   "id": "mbpp_587",
+   "source": "families/mbpp-basics",
+   "entry": "list_tuple",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "738f378fa5df1cf1",
+   "test_digest": "155c347c823c77af"
+  },
+  {
+   "id": "mbpp_588",
+   "source": "families/mbpp-basics",
+   "entry": "big_diff",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "78e7f8cd9ce2d2a1",
+   "test_digest": "b8d1a1423b66d6be"
+  },
+  {
+   "id": "mbpp_589",
+   "source": "families/mbpp-basics",
+   "entry": "perfect_squares",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ea1dfc6e671aa3a1",
+   "test_digest": "fcff7087e80090fa"
+  },
+  {
+   "id": "mbpp_590",
+   "source": "families/mbpp-basics",
+   "entry": "polar_rect",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "b39b68e907a0f3f1",
+   "test_digest": "2fa6c93abc3cd396"
+  },
+  {
+   "id": "mbpp_591",
+   "source": "families/mbpp-basics",
+   "entry": "swap_List",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3986b326e9c7d547",
+   "test_digest": "9312e168231db44c"
+  },
+  {
+   "id": "mbpp_592",
+   "source": "families/mbpp-basics",
+   "entry": "binomial_Coeff",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "10396c7c3fb6fd22",
+   "test_digest": "74a2d6fde6c310db"
+  },
+  {
+   "id": "mbpp_593",
+   "source": "families/mbpp-basics",
+   "entry": "removezero_ip",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "56aa4f6af1481d8b",
+   "test_digest": "89d3e42ae692824f"
+  },
+  {
+   "id": "mbpp_594",
+   "source": "families/mbpp-basics",
+   "entry": "diff_even_odd",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "bc2d183865a016c9",
+   "test_digest": "b8e990b178a73d43"
+  },
+  {
+   "id": "mbpp_595",
+   "source": "families/mbpp-basics",
+   "entry": "min_Swaps",
+   "band": "hard",
+   "seed_score": 0.3333,
+   "digest": "df00a66a1a3d2a64",
+   "test_digest": "4e261a1ef8195f62"
+  },
+  {
+   "id": "mbpp_596",
+   "source": "families/mbpp-basics",
+   "entry": "tuple_size",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "142138ddea8ac115",
+   "test_digest": "c53c52e3f4a1cdc9"
+  },
+  {
+   "id": "mbpp_597",
+   "source": "families/mbpp-basics",
+   "entry": "find_kth",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "83e04b0ef033913e",
+   "test_digest": "b181f9bcf9ce2b51"
+  },
+  {
+   "id": "mbpp_598",
+   "source": "families/mbpp-basics",
+   "entry": "armstrong_number",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "cf4d62fa467388af",
+   "test_digest": "4de3d74e802a45cd"
+  },
+  {
+   "id": "mbpp_599",
+   "source": "families/mbpp-basics",
+   "entry": "sum_average",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "dc402510c2a70d84",
+   "test_digest": "cfdf420b9a5d4b58"
+  },
+  {
+   "id": "mbpp_600",
+   "source": "families/mbpp-basics",
+   "entry": "is_Even",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ecc0b88e2fadeb24",
+   "test_digest": "75ac33889d481afa"
+  },
+  {
+   "id": "mbpp_602",
+   "source": "families/mbpp-basics",
+   "entry": "first_repeated_char",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "db0176dcb074b345",
+   "test_digest": "8b1feec6248764b4"
+  },
+  {
+   "id": "mbpp_603",
+   "source": "families/mbpp-basics",
+   "entry": "get_ludic",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "3e31dd2eeefa0c2c",
+   "test_digest": "6b34b2c0784bf731"
+  },
+  {
+   "id": "mbpp_604",
+   "source": "families/mbpp-basics",
+   "entry": "reverse_words",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "87e9674798769e33",
+   "test_digest": "6c215fbd430e9725"
+  },
+  {
+   "id": "mbpp_605",
+   "source": "families/mbpp-basics",
+   "entry": "prime_num",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "dea055c9de6d0d69",
+   "test_digest": "b0c54c90f82c6a87"
+  },
+  {
+   "id": "mbpp_606",
+   "source": "families/mbpp-basics",
+   "entry": "radian_degree",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "0e2f2d35d65a8dde",
+   "test_digest": "27188bc4a117c7fb"
+  },
+  {
+   "id": "mbpp_607",
+   "source": "families/mbpp-basics",
+   "entry": "find_literals",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7ceb5f946cb195ec",
+   "test_digest": "91c7cc3a9ad79a3d"
+  },
+  {
+   "id": "mbpp_608",
+   "source": "families/mbpp-basics",
+   "entry": "bell_Number",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c8386b6ef01a5b83",
+   "test_digest": "25002be5d9f94f37"
+  },
+  {
+   "id": "mbpp_610",
+   "source": "families/mbpp-basics",
+   "entry": "remove_kth_element",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "2bf72072c69bc70d",
+   "test_digest": "fca63d8e53bd1cd6"
+  },
+  {
+   "id": "mbpp_611",
+   "source": "families/mbpp-basics",
+   "entry": "max_of_nth",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a1ae37c7c63c0f38",
+   "test_digest": "4bc1e05108cb9f6c"
+  },
+  {
+   "id": "mbpp_612",
+   "source": "families/mbpp-basics",
+   "entry": "merge",
+   "band": "middle",
+   "seed_score": 0.6667,
+   "digest": "3736af70303c00fc",
+   "test_digest": "c0d0d9de95fef4c1"
+  },
+  {
+   "id": "mbpp_614",
+   "source": "families/mbpp-basics",
+   "entry": "cummulative_sum",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "4171aaf59e0c9c1f",
+   "test_digest": "876e322d741437d3"
+  },
+  {
+   "id": "mbpp_615",
+   "source": "families/mbpp-basics",
+   "entry": "average_tuple",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "d5341286568ae6b6",
+   "test_digest": "94c3852152d0cae4"
+  },
+  {
+   "id": "mbpp_616",
+   "source": "families/mbpp-basics",
+   "entry": "tuple_modulo",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "0774d28a6e3a0edd",
+   "test_digest": "b702e6164de47e49"
+  },
+  {
+   "id": "mbpp_617",
+   "source": "families/mbpp-basics",
+   "entry": "min_Jumps",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "c452b62444ce0be2",
+   "test_digest": "50411bfb43db7762"
+  },
+  {
+   "id": "mbpp_618",
+   "source": "families/mbpp-basics",
+   "entry": "div_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f579c6adc1b21a4f",
+   "test_digest": "1ae041c404e3c048"
+  },
+  {
+   "id": "mbpp_619",
+   "source": "families/mbpp-basics",
+   "entry": "move_num",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "4178213a2a018a0b",
+   "test_digest": "5fda69df90cc20f7"
+  },
+  {
+   "id": "mbpp_620",
+   "source": "families/mbpp-basics",
+   "entry": "largest_subset",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "da2710f9d9d50e05",
+   "test_digest": "914e509f9a56a072"
+  },
+  {
+   "id": "mbpp_622",
+   "source": "families/mbpp-basics",
+   "entry": "get_median",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "bea7789e834cb351",
+   "test_digest": "599d3cbab4611463"
+  },
+  {
+   "id": "mbpp_623",
+   "source": "families/mbpp-basics",
+   "entry": "nth_nums",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "38e2e97a93f77b59",
+   "test_digest": "9c8a621921390ebe"
+  },
+  {
+   "id": "mbpp_624",
+   "source": "families/mbpp-basics",
+   "entry": "is_upper",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "1c3d10c22254f486",
+   "test_digest": "79b443d9960ba1a3"
+  },
+  {
+   "id": "mbpp_625",
+   "source": "families/mbpp-basics",
+   "entry": "swap_List",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8ebd49355ab98099",
+   "test_digest": "876ce032d26baaaa"
+  },
+  {
+   "id": "mbpp_626",
+   "source": "families/mbpp-basics",
+   "entry": "triangle_area",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "9deabddd294669a0",
+   "test_digest": "22ec6756ffc66aa5"
+  },
+  {
+   "id": "mbpp_627",
+   "source": "families/mbpp-basics",
+   "entry": "find_First_Missing",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "69a9c93c0bd0acb5",
+   "test_digest": "8ced9d7f572fe9c8"
+  },
+  {
+   "id": "mbpp_628",
+   "source": "families/mbpp-basics",
+   "entry": "replace_spaces",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "42922a2c90b2c079",
+   "test_digest": "224bb077e5e0f5a0"
+  },
+  {
+   "id": "mbpp_629",
+   "source": "families/mbpp-basics",
+   "entry": "Split",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "6daa10f59735e157",
+   "test_digest": "1cbb1e74e88afc3a"
+  },
+  {
+   "id": "mbpp_630",
+   "source": "families/mbpp-basics",
+   "entry": "adjac",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "8ce937288e9bc60e",
+   "test_digest": "8a9fc00973aec62c"
+  },
+  {
+   "id": "mbpp_631",
+   "source": "families/mbpp-basics",
+   "entry": "replace_spaces",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "96a601a33f174e8d",
+   "test_digest": "4bf8b0f89da4ce11"
+  },
+  {
+   "id": "mbpp_632",
+   "source": "families/mbpp-basics",
+   "entry": "move_zero",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "5acf5633c5e213c4",
+   "test_digest": "6a7c02c0bc6db9f5"
+  },
+  {
+   "id": "mbpp_633",
+   "source": "families/mbpp-basics",
+   "entry": "pair_xor_Sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "13a008aeb2841542",
+   "test_digest": "ca0d6bd39f1d7f15"
+  },
+  {
+   "id": "mbpp_635",
+   "source": "families/mbpp-basics",
+   "entry": "heap_sort",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ceec279f94f60ad9",
+   "test_digest": "43f971d3e0b41873"
+  },
+  {
+   "id": "mbpp_637",
+   "source": "families/mbpp-basics",
+   "entry": "noprofit_noloss",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "1e1328a1914d0a5b",
+   "test_digest": "f20f919f6207b127"
+  },
+  {
+   "id": "mbpp_638",
+   "source": "families/mbpp-basics",
+   "entry": "wind_chill",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "27dc03c030d8e6ae",
+   "test_digest": "2b9e828224df5600"
+  },
+  {
+   "id": "mbpp_639",
+   "source": "families/mbpp-basics",
+   "entry": "sample_nam",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "eebc81dd09d1e1ec",
+   "test_digest": "4ed1df584cde2f7b"
+  },
+  {
+   "id": "mbpp_640",
+   "source": "families/mbpp-basics",
+   "entry": "remove_parenthesis",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "d7796ccef4f599ec",
+   "test_digest": "5a34d76c6214e8b4"
+  },
+  {
+   "id": "mbpp_641",
+   "source": "families/mbpp-basics",
+   "entry": "is_nonagonal",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "836d2dd185e839b2",
+   "test_digest": "44031eb74a5c3ce1"
+  },
+  {
+   "id": "mbpp_643",
+   "source": "families/mbpp-basics",
+   "entry": "text_match_wordz_middle",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "34c7850c508d4b9d",
+   "test_digest": "a280ded44b13b26a"
+  },
+  {
+   "id": "mbpp_644",
+   "source": "families/mbpp-basics",
+   "entry": "reverse_Array_Upto_K",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "14a0159bf7dd66cc",
+   "test_digest": "bd9c4056718c109d"
+  },
+  {
+   "id": "mbpp_720",
+   "source": "families/mbpp-basics",
+   "entry": "add_dict_to_tuple",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "95796295aaf31517",
+   "test_digest": "2e7f662dd34e92c1"
+  },
+  {
+   "id": "mbpp_721",
+   "source": "families/mbpp-basics",
+   "entry": "maxAverageOfPath",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "532821b1913262f7",
+   "test_digest": "ad2b279a1af9326e"
+  },
+  {
+   "id": "mbpp_722",
+   "source": "families/mbpp-basics",
+   "entry": "filter_data",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "aff3417fc662369c",
+   "test_digest": "4c0e3f757646a887"
+  },
+  {
+   "id": "mbpp_723",
+   "source": "families/mbpp-basics",
+   "entry": "count_same_pair",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "54e71c99d64a868c",
+   "test_digest": "a29a2e39b0c13270"
+  },
+  {
+   "id": "mbpp_724",
+   "source": "families/mbpp-basics",
+   "entry": "power_base_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e4481c6a55bb9f02",
+   "test_digest": "d8570da6e8d8c431"
+  },
+  {
+   "id": "mbpp_725",
+   "source": "families/mbpp-basics",
+   "entry": "extract_quotation",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "4b5e2f02def3af19",
+   "test_digest": "e6b7aed70ab8b61d"
+  },
+  {
+   "id": "mbpp_726",
+   "source": "families/mbpp-basics",
+   "entry": "multiply_elements",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "d3f42a6f290e3c5a",
+   "test_digest": "2215875a183eefb4"
+  },
+  {
+   "id": "mbpp_728",
+   "source": "families/mbpp-basics",
+   "entry": "sum_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "4a28624b16b33865",
+   "test_digest": "ac9812ed29fda0e0"
+  },
+  {
+   "id": "mbpp_730",
+   "source": "families/mbpp-basics",
+   "entry": "consecutive_duplicates",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "06224f50e408eb49",
+   "test_digest": "e2c2f319463a9c67"
+  },
+  {
+   "id": "mbpp_731",
+   "source": "families/mbpp-basics",
+   "entry": "lateralsurface_cone",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e15a065e9c2db197",
+   "test_digest": "1da1c351b2176818"
+  },
+  {
+   "id": "mbpp_732",
+   "source": "families/mbpp-basics",
+   "entry": "replace_specialchar",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "66ebe6dd23673729",
+   "test_digest": "8f5dc84af0c4e013"
+  },
+  {
+   "id": "mbpp_733",
+   "source": "families/mbpp-basics",
+   "entry": "find_first_occurrence",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8e1ea60b551b6aa1",
+   "test_digest": "1d182b17f8be1683"
+  },
+  {
+   "id": "mbpp_734",
+   "source": "families/mbpp-basics",
+   "entry": "sum_Of_Subarray_Prod",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7286fe9def71efa8",
+   "test_digest": "e82f3fa99efcfe2e"
+  },
+  {
+   "id": "mbpp_735",
+   "source": "families/mbpp-basics",
+   "entry": "set_middle_bits",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "599dc48f81aa7c85",
+   "test_digest": "eda6f69a0f9a9bbd"
+  },
+  {
+   "id": "mbpp_736",
+   "source": "families/mbpp-basics",
+   "entry": "left_insertion",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "6f3b54cf00871ef4",
+   "test_digest": "ee8dcce6a4b6aef4"
+  },
+  {
+   "id": "mbpp_737",
+   "source": "families/mbpp-basics",
+   "entry": "check_str",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e63fdd2415761893",
+   "test_digest": "0bf8e630a83de151"
+  },
+  {
+   "id": "mbpp_738",
+   "source": "families/mbpp-basics",
+   "entry": "geometric_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "699899fa767a01e9",
+   "test_digest": "5571bc7912d714c7"
+  },
+  {
+   "id": "mbpp_739",
+   "source": "families/mbpp-basics",
+   "entry": "find_Index",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8dfaf1751ad3cfca",
+   "test_digest": "70f67211db4473aa"
+  },
+  {
+   "id": "mbpp_740",
+   "source": "families/mbpp-basics",
+   "entry": "tuple_to_dict",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "aaa643d709f00894",
+   "test_digest": "59b91bb094c5f01c"
+  },
+  {
+   "id": "mbpp_741",
+   "source": "families/mbpp-basics",
+   "entry": "all_Characters_Same",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c06992b0341786c8",
+   "test_digest": "91b272c6d4517d62"
+  },
+  {
+   "id": "mbpp_742",
+   "source": "families/mbpp-basics",
+   "entry": "area_tetrahedron",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "60ca2c0ec637c13b",
+   "test_digest": "b7088084cf7647db"
+  },
+  {
+   "id": "mbpp_743",
+   "source": "families/mbpp-basics",
+   "entry": "rotate_right",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "26b50c3f2dd1f8a8",
+   "test_digest": "ae2ff962a107ca3d"
+  },
+  {
+   "id": "mbpp_744",
+   "source": "families/mbpp-basics",
+   "entry": "check_none",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "fb1c39d3df4f718f",
+   "test_digest": "e37fd77284aebc91"
+  },
+  {
+   "id": "mbpp_745",
+   "source": "families/mbpp-basics",
+   "entry": "divisible_by_digits",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "41df86346dc742ed",
+   "test_digest": "b5077232ab8bfb95"
+  },
+  {
+   "id": "mbpp_746",
+   "source": "families/mbpp-basics",
+   "entry": "sector_area",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f45375692b1fb071",
+   "test_digest": "5755c61600f73bcb"
+  },
+  {
+   "id": "mbpp_747",
+   "source": "families/mbpp-basics",
+   "entry": "lcs_of_three",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "95a03820a02770a7",
+   "test_digest": "2ebe90b7ff3f6ecd"
+  },
+  {
+   "id": "mbpp_748",
+   "source": "families/mbpp-basics",
+   "entry": "capital_words_spaces",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "aa1464db49bf67ea",
+   "test_digest": "132cd684deb26ec5"
+  },
+  {
+   "id": "mbpp_749",
+   "source": "families/mbpp-basics",
+   "entry": "sort_numeric_strings",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "98adf57875b0fd2b",
+   "test_digest": "340e3d38bf28cf75"
+  },
+  {
+   "id": "mbpp_750",
+   "source": "families/mbpp-basics",
+   "entry": "add_tuple",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "c06439b56f0250f1",
+   "test_digest": "1fe18c145b4ea4dc"
+  },
+  {
+   "id": "mbpp_751",
+   "source": "families/mbpp-basics",
+   "entry": "check_min_heap_helper",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "75814c656198a22c",
+   "test_digest": "4d51b3815f115146"
+  },
+  {
+   "id": "mbpp_752",
+   "source": "families/mbpp-basics",
+   "entry": "jacobsthal_num",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "cd3784d106691537",
+   "test_digest": "88c3347290eea58b"
+  },
+  {
+   "id": "mbpp_753",
+   "source": "families/mbpp-basics",
+   "entry": "min_k",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "30940dbe17e184e3",
+   "test_digest": "eb4ec46479a9e108"
+  },
+  {
+   "id": "mbpp_754",
+   "source": "families/mbpp-basics",
+   "entry": "extract_index_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "dc21bbff20234d5d",
+   "test_digest": "52a6f87e9aefad92"
+  },
+  {
+   "id": "mbpp_755",
+   "source": "families/mbpp-basics",
+   "entry": "second_smallest",
+   "band": "hard",
+   "seed_score": 0.25,
+   "digest": "b9411b5aed560ad7",
+   "test_digest": "adb4d28e9de85d1c"
+  },
+  {
+   "id": "mbpp_756",
+   "source": "families/mbpp-basics",
+   "entry": "text_match_zero_one",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "06f3281d8d1acab6",
+   "test_digest": "01d82bbf1c055739"
+  },
+  {
+   "id": "mbpp_757",
+   "source": "families/mbpp-basics",
+   "entry": "count_reverse_pairs",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a1fef9e46cf214ae",
+   "test_digest": "3c3ea1733dfab411"
+  },
+  {
+   "id": "mbpp_758",
+   "source": "families/mbpp-basics",
+   "entry": "unique_sublists",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f74b8e8ca087b56c",
+   "test_digest": "df7fc819ad0956c2"
+  },
+  {
+   "id": "mbpp_759",
+   "source": "families/mbpp-basics",
+   "entry": "is_decimal",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "67f5ebab448c5d09",
+   "test_digest": "8f22b9b772ef3f3a"
+  },
+  {
+   "id": "mbpp_760",
+   "source": "families/mbpp-basics",
+   "entry": "unique_Element",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7b610f140088b340",
+   "test_digest": "25aae529e8e9c4c0"
+  },
+  {
+   "id": "mbpp_762",
+   "source": "families/mbpp-basics",
+   "entry": "check_monthnumber_number",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a4f88076a6545bc1",
+   "test_digest": "5d83d3e483f85a55"
+  },
+  {
+   "id": "mbpp_763",
+   "source": "families/mbpp-basics",
+   "entry": "find_min_diff",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "48781137c2fbd3b4",
+   "test_digest": "9c3b577691071534"
+  },
+  {
+   "id": "mbpp_764",
+   "source": "families/mbpp-basics",
+   "entry": "number_ctr",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "1957249c28d29bac",
+   "test_digest": "6220d738498a1f41"
+  },
+  {
+   "id": "mbpp_765",
+   "source": "families/mbpp-basics",
+   "entry": "is_polite",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "1d040743dc9c9973",
+   "test_digest": "0dd8dad7ee73ba8c"
+  },
+  {
+   "id": "mbpp_766",
+   "source": "families/mbpp-basics",
+   "entry": "pair_wise",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "205d441d1e170ac6",
+   "test_digest": "5825307d2da3014d"
+  },
+  {
+   "id": "mbpp_767",
+   "source": "families/mbpp-basics",
+   "entry": "get_pairs_count",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ac2df6deff28fecc",
+   "test_digest": "5ad6222af3ea2417"
+  },
+  {
+   "id": "mbpp_769",
+   "source": "families/mbpp-basics",
+   "entry": "Diff",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "9deafa2d306aeec7",
+   "test_digest": "1212a91b301c266f"
+  },
+  {
+   "id": "mbpp_770",
+   "source": "families/mbpp-basics",
+   "entry": "odd_num_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "b6eb77c644022038",
+   "test_digest": "df9e89c0073e030e"
+  },
+  {
+   "id": "mbpp_771",
+   "source": "families/mbpp-basics",
+   "entry": "check_expression",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "365d64051dae9e6c",
+   "test_digest": "65f2e5b9b5ad3031"
+  },
+  {
+   "id": "mbpp_772",
+   "source": "families/mbpp-basics",
+   "entry": "remove_length",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "46cb1217acacafa4",
+   "test_digest": "84aa81fffefc0a26"
+  },
+  {
+   "id": "mbpp_773",
+   "source": "families/mbpp-basics",
+   "entry": "occurance_substring",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "22f96a17934e85e8",
+   "test_digest": "a73c35c1af84df6b"
+  },
+  {
+   "id": "mbpp_775",
+   "source": "families/mbpp-basics",
+   "entry": "odd_position",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "6f9ff9f101ecb03a",
+   "test_digest": "9d20079f1da04fea"
+  },
+  {
+   "id": "mbpp_776",
+   "source": "families/mbpp-basics",
+   "entry": "count_vowels",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "67c482dd236fd56d",
+   "test_digest": "ef3b640fa217d592"
+  },
+  {
+   "id": "mbpp_777",
+   "source": "families/mbpp-basics",
+   "entry": "find_sum",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "9c6ef331f814cf5d",
+   "test_digest": "a60a1c62212ec7f1"
+  },
+  {
+   "id": "mbpp_778",
+   "source": "families/mbpp-basics",
+   "entry": "pack_consecutive_duplicates",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "34e4575b3573f732",
+   "test_digest": "4f98036c58128385"
+  },
+  {
+   "id": "mbpp_779",
+   "source": "families/mbpp-basics",
+   "entry": "unique_sublists",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "d5a9bf7eda9633f3",
+   "test_digest": "0b5c361798e93213"
+  },
+  {
+   "id": "mbpp_780",
+   "source": "families/mbpp-basics",
+   "entry": "find_combinations",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "ac5e4c60828c593d",
+   "test_digest": "c0f93054b985d0bc"
+  },
+  {
+   "id": "mbpp_781",
+   "source": "families/mbpp-basics",
+   "entry": "count_divisors",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "72459ce01834b22d",
+   "test_digest": "ad34abc27e767d97"
+  },
+  {
+   "id": "mbpp_782",
+   "source": "families/mbpp-basics",
+   "entry": "odd_length_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "03de6fed284a2b50",
+   "test_digest": "d605614a287ea9af"
+  },
+  {
+   "id": "mbpp_783",
+   "source": "families/mbpp-basics",
+   "entry": "rgb_to_hsv",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "997fba7950e054dd",
+   "test_digest": "420ede15f72b4392"
+  },
+  {
+   "id": "mbpp_784",
+   "source": "families/mbpp-basics",
+   "entry": "mul_even_odd",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "283c38471ea3ccd9",
+   "test_digest": "3e918fa00a378187"
+  },
+  {
+   "id": "mbpp_785",
+   "source": "families/mbpp-basics",
+   "entry": "tuple_str_int",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "941acfd6f49e5e9f",
+   "test_digest": "166be29db3d616fd"
+  },
+  {
+   "id": "mbpp_786",
+   "source": "families/mbpp-basics",
+   "entry": "right_insertion",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "c8b3f25eab536b55",
+   "test_digest": "951bd7d48975c868"
+  },
+  {
+   "id": "mbpp_787",
+   "source": "families/mbpp-basics",
+   "entry": "text_match_three",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a41c3e259cc7e670",
+   "test_digest": "c3d3dcf3d0eec8bf"
+  },
+  {
+   "id": "mbpp_788",
+   "source": "families/mbpp-basics",
+   "entry": "new_tuple",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "70b8bef307d40aa9",
+   "test_digest": "e1d4afa40e073468"
+  },
+  {
+   "id": "mbpp_790",
+   "source": "families/mbpp-basics",
+   "entry": "even_position",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "a8fe5c7b7abd5b29",
+   "test_digest": "036cee71767f3a7d"
+  },
+  {
+   "id": "mbpp_791",
+   "source": "families/mbpp-basics",
+   "entry": "remove_nested",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "334f40b97c0b618f",
+   "test_digest": "ef75e33329ce82c7"
+  },
+  {
+   "id": "mbpp_792",
+   "source": "families/mbpp-basics",
+   "entry": "count_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "13c24f83bac58b4d",
+   "test_digest": "aec59c3e1ebc8e25"
+  },
+  {
+   "id": "mbpp_793",
+   "source": "families/mbpp-basics",
+   "entry": "last",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "130ffeb64ebda5ae",
+   "test_digest": "1ba88b50100e380f"
+  },
+  {
+   "id": "mbpp_794",
+   "source": "families/mbpp-basics",
+   "entry": "text_starta_endb",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "f08199368cb582ed",
+   "test_digest": "49e61b60976ff646"
+  },
+  {
+   "id": "mbpp_796",
+   "source": "families/mbpp-basics",
+   "entry": "return_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "02a1b57febb25551",
+   "test_digest": "3672ac002a252570"
+  },
+  {
+   "id": "mbpp_797",
+   "source": "families/mbpp-basics",
+   "entry": "sum_odd",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "3437dd8a2b3b7b95",
+   "test_digest": "cf6be4d58bbc21f0"
+  },
+  {
+   "id": "mbpp_798",
+   "source": "families/mbpp-basics",
+   "entry": "_sum",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "ccde6feb30aa41fb",
+   "test_digest": "04412e5892b47c6b"
+  },
+  {
+   "id": "mbpp_799",
+   "source": "families/mbpp-basics",
+   "entry": "left_rotate",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3052142cdb6753d5",
+   "test_digest": "df7aafbfa8ba1344"
+  },
+  {
+   "id": "mbpp_800",
+   "source": "families/mbpp-basics",
+   "entry": "remove_all_spaces",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "3e94ac9cf5a4fbe2",
+   "test_digest": "b4c4763973b2d000"
+  },
+  {
+   "id": "mbpp_801",
+   "source": "families/mbpp-basics",
+   "entry": "test_three_equal",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "7ec7642bd1ba3fba",
+   "test_digest": "2d3cf344d30db9ea"
+  },
+  {
+   "id": "mbpp_802",
+   "source": "families/mbpp-basics",
+   "entry": "count_rotation",
+   "band": "hard",
+   "seed_score": 0.0,
+   "digest": "f41232cc25f0fe74",
+   "test_digest": "5b459fcec146cfa0"
+  },
+  {
+   "id": "mbpp_803",
+   "source": "families/mbpp-basics",
+   "entry": "is_perfect_square",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "0e6b9aac6d5de063",
+   "test_digest": "3751eaf4fb580e3e"
+  },
+  {
+   "id": "mbpp_804",
+   "source": "families/mbpp-basics",
+   "entry": "is_product_even",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "d237787cd501c8f3",
+   "test_digest": "78061b64428eb0a5"
+  },
+  {
+   "id": "mbpp_805",
+   "source": "families/mbpp-basics",
+   "entry": "max_sum_list",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "8f35d2e078b1842b",
+   "test_digest": "8652deb8020c757b"
+  },
+  {
+   "id": "mbpp_806",
+   "source": "families/mbpp-basics",
+   "entry": "max_run_uppercase",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "83762488f8bf6362",
+   "test_digest": "8ab2d7c3d0cef27c"
+  },
+  {
+   "id": "mbpp_807",
+   "source": "families/mbpp-basics",
+   "entry": "first_odd",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "46d320c580ba7efc",
+   "test_digest": "3fd43ea80df1d182"
+  },
+  {
+   "id": "mbpp_808",
+   "source": "families/mbpp-basics",
+   "entry": "check_K",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "e89c73943746701d",
+   "test_digest": "63136fe4b5c42ae8"
+  },
+  {
+   "id": "mbpp_809",
+   "source": "families/mbpp-basics",
+   "entry": "check_smaller",
+   "band": "easy",
+   "seed_score": 1.0,
+   "digest": "464d1b036b7f45f2",
+   "test_digest": "66ef228124ef4966"
+  },
+  {
+   "id": "initials",
+   "source": "families/text-basics",
+   "entry": "initials",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "b0bf702a9c4f4a0a",
+   "test_digest": "cd5c8e9fc1a56f33"
+  },
+  {
+   "id": "wrap_text",
+   "source": "families/text-basics",
+   "entry": "wrap_text",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "c9e061e5d2674dea",
+   "test_digest": "465227cc0ed8ba2d"
+  },
+  {
+   "id": "csv_field",
+   "source": "families/text-basics",
+   "entry": "csv_field",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "521be1f8b5460c33",
+   "test_digest": "ca9b020698392996"
+  },
+  {
+   "id": "pluralise",
+   "source": "families/text-basics",
+   "entry": "pluralise",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "7dd738bc7ee2185f",
+   "test_digest": "6f5f68ee48f28aea"
+  },
+  {
+   "id": "fold_accents",
+   "source": "families/text-basics",
+   "entry": "fold_accents",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "51a70f5f649f9e7d",
+   "test_digest": "b41317eaebd29ca7"
+  },
+  {
+   "id": "title_case",
+   "source": "families/text-basics",
+   "entry": "title_case",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "bb5b485740c97696",
+   "test_digest": "cdd7575223128b8b"
+  },
+  {
+   "id": "ellipsize",
+   "source": "families/text-basics",
+   "entry": "ellipsize",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "d4246b231f131bb9",
+   "test_digest": "c2bb98a3245cb676"
+  },
+  {
+   "id": "parse_kv",
+   "source": "families/text-basics",
+   "entry": "parse_kv",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "c70845d101d37369",
+   "test_digest": "612b97dfda2d0d56"
+  },
+  {
+   "id": "caesar",
+   "source": "families/text-basics",
+   "entry": "caesar",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "132f7f889f4d0c4f",
+   "test_digest": "05aeeabf6d2a9a0a"
+  },
+  {
+   "id": "anagram_key",
+   "source": "families/text-basics",
+   "entry": "anagram_key",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "cc75e1cdf2fb92ab",
+   "test_digest": "56a2ccdf6ea10100"
+  },
+  {
+   "id": "interleave",
+   "source": "families/list-basics",
+   "entry": "interleave",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "fbfe41b33e32d163",
+   "test_digest": "3d1d0a7febf3a54a"
+  },
+  {
+   "id": "dedupe_adjacent",
+   "source": "families/list-basics",
+   "entry": "dedupe_adjacent",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "75ce8ce6e945092a",
+   "test_digest": "249d710597ba8d52"
+  },
+  {
+   "id": "longest_run",
+   "source": "families/list-basics",
+   "entry": "longest_run",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "7e5b2f1dd2e1a5ed",
+   "test_digest": "6eece21deda41e93"
+  },
+  {
+   "id": "sliding_max",
+   "source": "families/list-basics",
+   "entry": "sliding_max",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "0336e835643ed826",
+   "test_digest": "edb11c3618b1e47a"
+  },
+  {
+   "id": "partition",
+   "source": "families/list-basics",
+   "entry": "partition",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "881bc90e705d6b31",
+   "test_digest": "49b6b09bd070c896"
+  },
+  {
+   "id": "flatten_depth",
+   "source": "families/list-basics",
+   "entry": "flatten_depth",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "7603cb9500a8768a",
+   "test_digest": "3274ce1a85534563"
+  },
+  {
+   "id": "remove_dupes_keep_last",
+   "source": "families/list-basics",
+   "entry": "remove_dupes_keep_last",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "5618574c73adc4b7",
+   "test_digest": "c92e0b61cc2755fb"
+  },
+  {
+   "id": "paired_diffs",
+   "source": "families/list-basics",
+   "entry": "paired_diffs",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "d87ac943e3c616d0",
+   "test_digest": "eb6e8bbd9b5bce80"
+  },
+  {
+   "id": "chunk_by_sign",
+   "source": "families/list-basics",
+   "entry": "chunk_by_sign",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "ca6c3bf8e438161d",
+   "test_digest": "ed4d00071425e612"
+  },
+  {
+   "id": "running_max",
+   "source": "families/list-basics",
+   "entry": "running_max",
+   "band": "unbanded",
+   "seed_score": null,
+   "digest": "30f3dc20b79d72fe",
+   "test_digest": "d2549ec92655c2cf"
+  }
+ ]
+}

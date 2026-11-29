@@ -1,0 +1,11 @@
+{
+ "id": "fold_accents",
+ "source": "families/text-basics",
+ "entry": "fold_accents",
+ "spec": "Write fold_accents(text) -> str.\nReturn the text with diacritics removed from Latin characters: decompose each character with\nUnicode NFD and drop combining marks. Other characters are unchanged.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "51a70f5f649f9e7d",
+ "test_digest": "b41317eaebd29ca7",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import fold_accents\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(fold_accents(\"caf\u00e9\"), \"cafe\")\n        self.assertEqual(fold_accents(\"na\u00efve r\u00e9sum\u00e9\"), \"naive resume\")\n        self.assertEqual(fold_accents(\"plain\"), \"plain\")\n        self.assertEqual(fold_accents(\"\"), \"\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

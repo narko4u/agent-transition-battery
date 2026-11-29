@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_222",
+ "source": "families/mbpp-basics",
+ "entry": "check_type",
+ "spec": "Write a function to check if all the elements in tuple have same data type or not.\n\nDefine the function as `check_type`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "3c7fe2415368b3f6",
+ "test_digest": "f61ebe096257f576",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import check_type  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert check_type((5, 6, 7, 3, 5, 6) ) == True\n        assert check_type((1, 2, \"4\") ) == False\n        assert check_type((3, 2, 1, 4, 5) ) == True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

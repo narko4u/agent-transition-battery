@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_235",
+ "source": "families/mbpp-basics",
+ "entry": "even_bit_set_number",
+ "spec": "Write a python function to set all even bits of a given number.\n\nDefine the function as `even_bit_set_number`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "a61c38c8160e0cd4",
+ "test_digest": "d46fc9928aa24da2",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import even_bit_set_number  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert even_bit_set_number(10) == 10\n        assert even_bit_set_number(20) == 30\n        assert even_bit_set_number(30) == 30\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

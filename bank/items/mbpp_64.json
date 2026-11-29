@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_64",
+ "source": "families/mbpp-basics",
+ "entry": "subject_marks",
+ "spec": "Write a function to sort a list of tuples using the second value of each tuple.\n\nDefine the function as `subject_marks`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "6fa60758a0c070ca",
+ "test_digest": "2930f7d396136b44",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import subject_marks  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert subject_marks([('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)])==[('Social sciences', 82), ('English', 88), ('Science', 90), ('Maths', 97)]\n        assert subject_marks([('Telugu',49),('Hindhi',54),('Social',33)])==([('Social',33),('Telugu',49),('Hindhi',54)])\n        assert subject_marks([('Physics',96),('Chemistry',97),('Biology',45)])==([('Biology',45),('Physics',96),('Chemistry',97)])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

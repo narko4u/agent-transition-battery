@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_583",
+ "source": "families/mbpp-basics",
+ "entry": "catalan_number",
+ "spec": "Write a function which returns nth catalan number.\n\nDefine the function as `catalan_number`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "973d19032ea04977",
+ "test_digest": "0ee9b5f809ab8618",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import catalan_number  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert catalan_number(10)==16796\n        assert catalan_number(9)==4862\n        assert catalan_number(7)==429\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_623",
+ "source": "families/mbpp-basics",
+ "entry": "nth_nums",
+ "spec": "Write a function to compute the n-th power of each number in a list.\n\nDefine the function as `nth_nums`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "38e2e97a93f77b59",
+ "test_digest": "9c8a621921390ebe",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import nth_nums  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert nth_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10],2)==[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]\n        assert nth_nums([10,20,30],3)==([1000, 8000, 27000])\n        assert nth_nums([12,15],5)==([248832, 759375])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

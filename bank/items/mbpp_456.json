@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_456",
+ "source": "families/mbpp-basics",
+ "entry": "reverse_string_list",
+ "spec": "Write a function to reverse each string in a given list of string values.\n\nDefine the function as `reverse_string_list`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "5a101aaf809703e0",
+ "test_digest": "58e80f4cd7d5ac90",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import reverse_string_list  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert reverse_string_list(['Red', 'Green', 'Blue', 'White', 'Black'])==['deR', 'neerG', 'eulB', 'etihW', 'kcalB']\n        assert reverse_string_list(['john','amal','joel','george'])==['nhoj','lama','leoj','egroeg']\n        assert reverse_string_list(['jack','john','mary'])==['kcaj','nhoj','yram']\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

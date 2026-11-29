@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_572",
+ "source": "families/mbpp-basics",
+ "entry": "two_unique_nums",
+ "spec": "Write a python function to remove duplicate numbers from a given number of lists.\n\nDefine the function as `two_unique_nums`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "c4b2bf56263eb341",
+ "test_digest": "e10742a8c2faac80",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import two_unique_nums  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert two_unique_nums([1,2,3,2,3,4,5]) == [1, 4, 5]\n        assert two_unique_nums([1,2,3,2,4,5]) == [1, 3, 4, 5]\n        assert two_unique_nums([1,2,3,4,5]) == [1, 2, 3, 4, 5]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

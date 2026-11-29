@@ -1,0 +1,11 @@
+{
+ "id": "parse_duration",
+ "source": "families/python-basics",
+ "entry": "parse_duration",
+ "spec": "Write parse_duration(text) -> int seconds.\nAccept an optional sequence of <int><unit> where unit is h, m or s, in that order, each at most\nonce. \"1h30m45s\" is 5445. \"90s\" is 90. \"2m\" is 120. An empty string is 0. Any other form,\nincluding a bad unit or a repeated unit, raises ValueError.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "68d4d62106bb61ad",
+ "test_digest": "7029fa0081a28480",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import parse_duration\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(parse_duration(\"1h30m45s\"), 5445)\n        self.assertEqual(parse_duration(\"90s\"), 90)\n        self.assertEqual(parse_duration(\"2m\"), 120)\n        self.assertEqual(parse_duration(\"\"), 0)\n        with self.assertRaises(ValueError):\n            parse_duration(\"1x\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

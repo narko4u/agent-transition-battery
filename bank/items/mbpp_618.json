@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_618",
+ "source": "families/mbpp-basics",
+ "entry": "div_list",
+ "spec": "Write a function to divide two lists element wise.\n\nDefine the function as `div_list`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "f579c6adc1b21a4f",
+ "test_digest": "1ae041c404e3c048",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import div_list  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert div_list([4,5,6],[1, 2, 3])==[4.0,2.5,2.0]\n        assert div_list([3,2],[1,4])==[3.0, 0.5]\n        assert div_list([90,120],[50,70])==[1.8, 1.7142857142857142]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

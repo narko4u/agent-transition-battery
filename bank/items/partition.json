@@ -1,0 +1,11 @@
+{
+ "id": "partition",
+ "source": "families/list-basics",
+ "entry": "partition",
+ "spec": "Write partition(nums, threshold) -> tuple of two lists. First the values below threshold, then the\nvalues at or above it, each in their original order.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "881bc90e705d6b31",
+ "test_digest": "49b6b09bd070c896",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import partition\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(partition([1, 5, 2, 8], 4), ([1, 2], [5, 8]))\n        self.assertEqual(partition([], 1), ([], []))\n        self.assertEqual(partition([3], 3), ([], [3]))\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

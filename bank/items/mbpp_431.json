@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_431",
+ "source": "families/mbpp-basics",
+ "entry": "common_element",
+ "spec": "Write a function that takes two lists and returns true if they have at least one common element.\n\nDefine the function as `common_element`.",
+ "band": "hard",
+ "seed_score": 0.3333,
+ "digest": "4c33d81981b2d139",
+ "test_digest": "53b239b665dd3c98",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import common_element  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert common_element([1,2,3,4,5], [5,6,7,8,9])==True\n        assert common_element([1,2,3,4,5], [6,7,8,9])==None\n        assert common_element(['a','b','c'], ['d','b','e'])==True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_135",
+ "source": "families/mbpp-basics",
+ "entry": "hexagonal_num",
+ "spec": "Write a function to find the nth hexagonal number.\n\nDefine the function as `hexagonal_num`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "c12f3f4bfd7e090a",
+ "test_digest": "6d87fa84ba60e3d2",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import hexagonal_num  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert hexagonal_num(10) == 190\n        assert hexagonal_num(5) == 45\n        assert hexagonal_num(7) == 91\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

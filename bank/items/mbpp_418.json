@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_418",
+ "source": "families/mbpp-basics",
+ "entry": "Find_Max",
+ "spec": "Write a python function to find the element of a list having maximum length.\n\nDefine the function as `Find_Max`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "1f9b44f9928359cd",
+ "test_digest": "59a959beb5b64485",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import Find_Max  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert Find_Max([['A'],['A','B'],['A','B','C']]) == ['A','B','C']\n        assert Find_Max([[1],[1,2],[1,2,3]]) == [1,2,3]\n        assert Find_Max([[1,1],[1,2,3],[1,5,6,1]]) == [1,5,6,1]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

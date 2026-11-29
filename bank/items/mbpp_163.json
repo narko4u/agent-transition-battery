@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_163",
+ "source": "families/mbpp-basics",
+ "entry": "area_polygon",
+ "spec": "Write a function to calculate the area of a regular polygon given the length and number of its sides.\n\nDefine the function as `area_polygon`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "2d6fe34fad9e5f02",
+ "test_digest": "76bc4644ec7f913b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import area_polygon  # noqa: F401\nimport math\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert math.isclose(area_polygon(4, 20), 400., rel_tol=0.001)\n        assert math.isclose(area_polygon(10, 15), 1731.197, rel_tol=0.001)\n        assert math.isclose(area_polygon(9, 7), 302.909, rel_tol=0.001)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_388",
+ "source": "families/mbpp-basics",
+ "entry": "highest_Power_of_2",
+ "spec": "Write a python function to find the highest power of 2 that is less than or equal to n.\n\nDefine the function as `highest_Power_of_2`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "318ebc6c4777f08d",
+ "test_digest": "ad3ec7dcb963a102",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import highest_Power_of_2  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert highest_Power_of_2(10) == 8\n        assert highest_Power_of_2(19) == 16\n        assert highest_Power_of_2(32) == 32\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_264",
+ "source": "families/mbpp-basics",
+ "entry": "dog_age",
+ "spec": "Write a function to calculate a dog's age in dog's years.\n\nDefine the function as `dog_age`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "1c11ecb41bc2b3d5",
+ "test_digest": "8a662085bb293179",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import dog_age  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert dog_age(12)==61\n        assert dog_age(15)==73\n        assert dog_age(24)==109\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

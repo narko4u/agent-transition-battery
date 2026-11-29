@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_283",
+ "source": "families/mbpp-basics",
+ "entry": "validate",
+ "spec": "Write a python function takes in an integer and check whether the frequency of each digit in the integer is less than or equal to the digit itself.\n\nDefine the function as `validate`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "67ae81873bc61f9e",
+ "test_digest": "1c126fa0d23432c5",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import validate  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert validate(1234) == True\n        assert validate(51241) == False\n        assert validate(321) == True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

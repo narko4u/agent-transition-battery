@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_465",
+ "source": "families/mbpp-basics",
+ "entry": "drop_empty",
+ "spec": "Write a function to drop empty items from a given dictionary.\n\nDefine the function as `drop_empty`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "8a2b60400d472ce2",
+ "test_digest": "2b9b0c3015711c68",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import drop_empty  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert drop_empty({'c1': 'Red', 'c2': 'Green', 'c3':None})=={'c1': 'Red', 'c2': 'Green'}\n        assert drop_empty({'c1': 'Red', 'c2': None, 'c3':None})=={'c1': 'Red'}\n        assert drop_empty({'c1': None, 'c2': 'Green', 'c3':None})=={ 'c2': 'Green'}\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

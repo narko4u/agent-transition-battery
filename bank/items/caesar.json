@@ -1,0 +1,11 @@
+{
+ "id": "caesar",
+ "source": "families/text-basics",
+ "entry": "caesar",
+ "spec": "Write caesar(text, k) -> str.\nShift every ASCII letter forward by k positions, wrapping around the alphabet and preserving\ncase. Characters that are not ASCII letters are unchanged. k may be negative.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "132f7f889f4d0c4f",
+ "test_digest": "05aeeabf6d2a9a0a",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import caesar\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(caesar(\"Abc xyz\", 2), \"Cde zab\")\n        self.assertEqual(caesar(\"abc\", -1), \"zab\")\n        self.assertEqual(caesar(\"Hello, World!\", 0), \"Hello, World!\")\n        self.assertEqual(caesar(\"z\", 1), \"a\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

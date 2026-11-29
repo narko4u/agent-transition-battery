@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_599",
+ "source": "families/mbpp-basics",
+ "entry": "sum_average",
+ "spec": "Write a function to find sum and average of first n natural numbers.\n\nDefine the function as `sum_average`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "dc402510c2a70d84",
+ "test_digest": "cfdf420b9a5d4b58",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sum_average  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sum_average(10)==(55, 5.5)\n        assert sum_average(15)==(120, 8.0)\n        assert sum_average(20)==(210, 10.5)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

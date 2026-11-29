@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_557",
+ "source": "families/mbpp-basics",
+ "entry": "toggle_string",
+ "spec": "Write a function to toggle the case of all characters in a string.\n\nDefine the function as `toggle_string`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "49b60d7e55d981ea",
+ "test_digest": "091e98299bc85f56",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import toggle_string  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert toggle_string(\"Python\")==(\"pYTHON\")\n        assert toggle_string(\"Pangram\")==(\"pANGRAM\")\n        assert toggle_string(\"LIttLE\")==(\"liTTle\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

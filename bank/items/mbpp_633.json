@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_633",
+ "source": "families/mbpp-basics",
+ "entry": "pair_xor_Sum",
+ "spec": "Write a python function to find the sum of xor of all pairs of numbers in the given list.\n\nDefine the function as `pair_xor_Sum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "13a008aeb2841542",
+ "test_digest": "ca0d6bd39f1d7f15",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import pair_xor_Sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert pair_xor_Sum([5,9,7,6],4) == 47\n        assert pair_xor_Sum([7,3,5],3) == 12\n        assert pair_xor_Sum([7,3],2) == 4\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

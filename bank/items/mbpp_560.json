@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_560",
+ "source": "families/mbpp-basics",
+ "entry": "union_elements",
+ "spec": "Write a function to find the union of the elements of two given tuples and output them in sorted order.\n\nDefine the function as `union_elements`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "04ec080e3f931d4c",
+ "test_digest": "d19335baa22ea9ea",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import union_elements  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert union_elements((3, 4, 5, 6),(5, 7, 4, 10) ) == (3, 4, 5, 6, 7, 10)\n        assert union_elements((1, 2, 3, 4),(3, 4, 5, 6) ) == (1, 2, 3, 4, 5, 6)\n        assert union_elements((11, 12, 13, 14),(13, 15, 16, 17) ) == (11, 12, 13, 14, 15, 16, 17)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_731",
+ "source": "families/mbpp-basics",
+ "entry": "lateralsurface_cone",
+ "spec": "Write a function to find the lateral surface area of a cone given radius r and the height h.\n\nDefine the function as `lateralsurface_cone`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "e15a065e9c2db197",
+ "test_digest": "1da1c351b2176818",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import lateralsurface_cone  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert lateralsurface_cone(5,12)==204.20352248333654\n        assert lateralsurface_cone(10,15)==566.3586699569488\n        assert lateralsurface_cone(19,17)==1521.8090132193388\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

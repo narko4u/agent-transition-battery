@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_747",
+ "source": "families/mbpp-basics",
+ "entry": "lcs_of_three",
+ "spec": "Write a function to find the longest common subsequence for the given three string sequence. https://www.geeksforgeeks.org/lcs-longest-common-subsequence-three-strings/\n\nDefine the function as `lcs_of_three`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "95a03820a02770a7",
+ "test_digest": "2ebe90b7ff3f6ecd",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import lcs_of_three  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert lcs_of_three('AGGT12', '12TXAYB', '12XBA') == 2\n        assert lcs_of_three('Reels', 'Reelsfor', 'ReelsforReels') == 5\n        assert lcs_of_three('abcd1e2', 'bc12ea', 'bd1ea') == 3\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

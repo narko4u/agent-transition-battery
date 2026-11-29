@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_312",
+ "source": "families/mbpp-basics",
+ "entry": "volume_cone",
+ "spec": "Write a function to find the volume of a cone.\n\nDefine the function as `volume_cone`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "8837dec9f68f2ca9",
+ "test_digest": "31deddab39519b37",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import volume_cone  # noqa: F401\nimport math\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert math.isclose(volume_cone(5,12), 314.15926535897927, rel_tol=0.001)\n        assert math.isclose(volume_cone(10,15), 1570.7963267948965, rel_tol=0.001)\n        assert math.isclose(volume_cone(19,17), 6426.651371693521, rel_tol=0.001)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

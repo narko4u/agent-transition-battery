@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_767",
+ "source": "families/mbpp-basics",
+ "entry": "get_pairs_count",
+ "spec": "Write a python function to count the number of pairs whose sum is equal to \u2018sum\u2019. The funtion gets as input a list of numbers and the sum,\n\nDefine the function as `get_pairs_count`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "ac2df6deff28fecc",
+ "test_digest": "5ad6222af3ea2417",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import get_pairs_count  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert get_pairs_count([1,1,1,1],2) == 6\n        assert get_pairs_count([1,5,7,-1,5],6) == 3\n        assert get_pairs_count([1,-2,3],1) == 1\n        assert get_pairs_count([-1,-2,3],-3) == 1\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

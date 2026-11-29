@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_435",
+ "source": "families/mbpp-basics",
+ "entry": "last_Digit",
+ "spec": "Write a python function to find the last digit of a given number.\n\nDefine the function as `last_Digit`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "1bf4770d195df209",
+ "test_digest": "dd7bb80996f34bcf",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import last_Digit  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert last_Digit(123) == 3\n        assert last_Digit(25) == 5\n        assert last_Digit(30) == 0\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

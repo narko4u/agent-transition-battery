@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_723",
+ "source": "families/mbpp-basics",
+ "entry": "count_same_pair",
+ "spec": "The input is defined as two lists of the same length. Write a function to count indices where the lists have the same values.\n\nDefine the function as `count_same_pair`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "54e71c99d64a868c",
+ "test_digest": "a29a2e39b0c13270",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_same_pair  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_same_pair([1, 2, 3, 4, 5, 6, 7, 8],[2, 2, 3, 1, 2, 6, 7, 9])==4\n        assert count_same_pair([0, 1, 2, -1, -5, 6, 0, -3, -2, 3, 4, 6, 8],[2, 1, 2, -1, -5, 6, 4, -3, -2, 3, 4, 6, 8])==11\n        assert count_same_pair([2, 4, -6, -9, 11, -12, 14, -5, 17],[2, 1, 2, -1, -5, 6, 4, -3, -2, 3, 4, 6, 8])==1\n        assert count_same_pair([0, 1, 1, 2],[0, 1, 2, 2])==3\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

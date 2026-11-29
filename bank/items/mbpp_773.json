@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_773",
+ "source": "families/mbpp-basics",
+ "entry": "occurance_substring",
+ "spec": "Write a function to find the occurrence and position of the substrings within a string. Return None if there is no match.\n\nDefine the function as `occurance_substring`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "22f96a17934e85e8",
+ "test_digest": "a73c35c1af84df6b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import occurance_substring  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert occurance_substring('python programming, python language','python')==('python', 0, 6)\n        assert occurance_substring('python programming,programming language','programming')==('programming', 7, 18)\n        assert occurance_substring('python programming,programming language','language')==('language', 31, 39)\n        assert occurance_substring('c++ programming, c++ language','python')==None\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

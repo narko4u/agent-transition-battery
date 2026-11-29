@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_616",
+ "source": "families/mbpp-basics",
+ "entry": "tuple_modulo",
+ "spec": "Write a function which takes two tuples of the same length and performs the element wise modulo.\n\nDefine the function as `tuple_modulo`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "0774d28a6e3a0edd",
+ "test_digest": "b702e6164de47e49",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import tuple_modulo  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert tuple_modulo((10, 4, 5, 6), (5, 6, 7, 5)) == (0, 4, 5, 1)\n        assert tuple_modulo((11, 5, 6, 7), (6, 7, 8, 6)) == (5, 5, 6, 1)\n        assert tuple_modulo((12, 6, 7, 8), (7, 8, 9, 7)) == (5, 6, 7, 1)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

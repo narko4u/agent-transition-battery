@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_577",
+ "source": "families/mbpp-basics",
+ "entry": "last_Digit_Factorial",
+ "spec": "Write a python function to find the last digit in factorial of a given number.\n\nDefine the function as `last_Digit_Factorial`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "05e4bbd44bb38342",
+ "test_digest": "3824536e8426a475",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import last_Digit_Factorial  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert last_Digit_Factorial(4) == 4\n        assert last_Digit_Factorial(21) == 0\n        assert last_Digit_Factorial(30) == 0\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_419",
+ "source": "families/mbpp-basics",
+ "entry": "round_and_sum",
+ "spec": "Write a function to round every number of a given list of numbers and print the total sum multiplied by the length of the list.\n\nDefine the function as `round_and_sum`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "f34a42234edca706",
+ "test_digest": "ab761b7bb42dcb9d",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import round_and_sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert round_and_sum([22.4, 4.0, -16.22, -9.10, 11.00, -12.22, 14.20, -5.20, 17.50])==243\n        assert round_and_sum([5,2,9,24.3,29])==345\n        assert round_and_sum([25.0,56.7,89.2])==513\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

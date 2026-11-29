@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_742",
+ "source": "families/mbpp-basics",
+ "entry": "area_tetrahedron",
+ "spec": "Write a function to caluclate the area of a tetrahedron.\n\nDefine the function as `area_tetrahedron`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "60ca2c0ec637c13b",
+ "test_digest": "b7088084cf7647db",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import area_tetrahedron  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert area_tetrahedron(3)==15.588457268119894\n        assert area_tetrahedron(20)==692.8203230275509\n        assert area_tetrahedron(10)==173.20508075688772\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

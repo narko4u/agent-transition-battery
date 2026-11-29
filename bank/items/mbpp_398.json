@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_398",
+ "source": "families/mbpp-basics",
+ "entry": "sum_of_digits",
+ "spec": "Write a function to compute the sum of digits of each number of a given list.\n\nDefine the function as `sum_of_digits`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "de40c5203c0b38e1",
+ "test_digest": "4fa5ce5f570f698c",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sum_of_digits  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sum_of_digits([10,2,56])==14\n        assert sum_of_digits([[10,20,4,5,'b',70,'a']])==19\n        assert sum_of_digits([10,20,-4,5,-70])==19\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

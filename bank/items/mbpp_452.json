@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_452",
+ "source": "families/mbpp-basics",
+ "entry": "loss_amount",
+ "spec": "Write a function that gives loss amount on a sale if the given amount has loss else return 0.\n\nDefine the function as `loss_amount`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "a393018c362c2d1e",
+ "test_digest": "d889873695baf690",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import loss_amount  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert loss_amount(1500,1200)==0\n        assert loss_amount(100,200)==100\n        assert loss_amount(2000,5000)==3000\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

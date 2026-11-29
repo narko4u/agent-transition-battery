@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_130",
+ "source": "families/mbpp-basics",
+ "entry": "max_occurrences",
+ "spec": "Write a function to find the item with maximum frequency in a given list.\n\nDefine the function as `max_occurrences`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "4b27cf8a9c19d05a",
+ "test_digest": "c43d8b6c88e0b539",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import max_occurrences  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert max_occurrences([2,3,8,4,7,9,8,2,6,5,1,6,1,2,3,2,4,6,9,1,2])==2\n        assert max_occurrences([2,3,8,4,7,9,8,7,9,15,14,10,12,13,16,18])==8\n        assert max_occurrences([10,20,20,30,40,90,80,50,30,20,50,10])==20\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

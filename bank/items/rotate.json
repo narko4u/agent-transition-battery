@@ -1,0 +1,11 @@
+{
+ "id": "rotate",
+ "source": "families/python-basics",
+ "entry": "rotate",
+ "spec": "Write rotate(items, k) -> list.\nRotate the sequence right by k places. A negative k rotates left. k may exceed the length.\nAn empty sequence returns [].",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "35309ee9fe96d217",
+ "test_digest": "a04971c780739156",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import rotate\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(rotate([1,2,3,4], 1), [4, 1, 2, 3])\n        self.assertEqual(rotate([1,2,3,4], -1), [2, 3, 4, 1])\n        self.assertEqual(rotate([1,2,3], 5), [2, 3, 1])\n        self.assertEqual(rotate([], 3), [])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

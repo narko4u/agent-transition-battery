@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_265",
+ "source": "families/mbpp-basics",
+ "entry": "list_split",
+ "spec": "Write a function that takes in a list and an integer n and splits a list for every nth element, returning a list of the resulting lists.\n\nDefine the function as `list_split`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "7f45d62abcb16df8",
+ "test_digest": "9ce4d6d63191f7f5",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import list_split  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert list_split(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n'],3)==[['a', 'd', 'g', 'j', 'm'], ['b', 'e', 'h', 'k', 'n'], ['c', 'f', 'i', 'l']]\n        assert list_split([1,2,3,4,5,6,7,8,9,10,11,12,13,14],3)==[[1,4,7,10,13], [2,5,8,11,14], [3,6,9,12]]\n        assert list_split(['python','java','C','C++','DBMS','SQL'],2)==[['python', 'C', 'DBMS'], ['java', 'C++', 'SQL']]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

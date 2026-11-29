@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_429",
+ "source": "families/mbpp-basics",
+ "entry": "and_tuples",
+ "spec": "Write a function to extract the elementwise and tuples from the given two tuples.\n\nDefine the function as `and_tuples`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "4e2b8bce668f25ef",
+ "test_digest": "8e6f441b86b8ab82",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import and_tuples  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert and_tuples((10, 4, 6, 9), (5, 2, 3, 3)) == (0, 0, 2, 1)\n        assert and_tuples((1, 2, 3, 4), (5, 6, 7, 8)) == (1, 2, 3, 0)\n        assert and_tuples((8, 9, 11, 12), (7, 13, 14, 17)) == (0, 9, 10, 0)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

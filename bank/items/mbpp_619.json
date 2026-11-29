@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_619",
+ "source": "families/mbpp-basics",
+ "entry": "move_num",
+ "spec": "Write a function to move all the numbers to the end of the given string.\n\nDefine the function as `move_num`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "4178213a2a018a0b",
+ "test_digest": "5fda69df90cc20f7",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import move_num  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert move_num('I1love143you55three3000thousand') == 'Iloveyouthreethousand1143553000'\n        assert move_num('Avengers124Assemble') == 'AvengersAssemble124'\n        assert move_num('Its11our12path13to14see15things16do17things') == 'Itsourpathtoseethingsdothings11121314151617'\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

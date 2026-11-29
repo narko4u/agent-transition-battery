@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_305",
+ "source": "families/mbpp-basics",
+ "entry": "start_withp",
+ "spec": "Write a function to return two words from a list of words starting with letter 'p'.\n\nDefine the function as `start_withp`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "4c4daf29acb49707",
+ "test_digest": "66e487f4b47bebdc",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import start_withp  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert start_withp([\"Python PHP\", \"Java JavaScript\", \"c c++\"])==('Python', 'PHP')\n        assert start_withp([\"Python Programming\",\"Java Programming\"])==('Python','Programming')\n        assert start_withp([\"Pqrst Pqr\",\"qrstuv\"])==('Pqrst','Pqr')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

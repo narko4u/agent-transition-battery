@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_168",
+ "source": "families/mbpp-basics",
+ "entry": "frequency",
+ "spec": "Write a function to count the number of occurrences of a number in a given list.\n\nDefine the function as `frequency`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "710ff678418a6a5f",
+ "test_digest": "1ffc0653b082f00c",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import frequency  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert frequency([1,2,3], 4) == 0\n        assert frequency([1,2,2,3,3,3,4], 3) == 3\n        assert frequency([0,1,2,3,1,2], 1) == 2\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

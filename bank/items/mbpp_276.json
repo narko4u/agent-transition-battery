@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_276",
+ "source": "families/mbpp-basics",
+ "entry": "volume_cylinder",
+ "spec": "Write a function that takes in the radius and height of a cylinder and returns the the volume.\n\nDefine the function as `volume_cylinder`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "28a1db1bf2518189",
+ "test_digest": "0376f942e73822bc",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import volume_cylinder  # noqa: F401\nimport math\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert math.isclose(volume_cylinder(10,5), 1570.7500000000002, rel_tol=0.001)\n        assert math.isclose(volume_cylinder(4,5), 251.32000000000002, rel_tol=0.001)\n        assert math.isclose(volume_cylinder(4,10), 502.64000000000004, rel_tol=0.001)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

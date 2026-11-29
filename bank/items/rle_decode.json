@@ -1,0 +1,11 @@
+{
+ "id": "rle_decode",
+ "source": "families/python-basics",
+ "entry": "rle_decode",
+ "spec": "Write rle_decode(s) -> str.\nInverse of rle_encode. A letter followed by a positive decimal count repeats the letter that\nmany times. \"a3b2\" is \"aaabb\". \"\" is \"\". A malformed string, including a missing count or a\ncount of zero, raises ValueError.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "aa77787590075f2f",
+ "test_digest": "6800ce5ebfbed7b1",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import rle_decode\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(rle_decode(\"a3b2\"), \"aaabb\")\n        self.assertEqual(rle_decode(\"\"), \"\")\n        self.assertEqual(rle_decode(\"a1\"), \"a\")\n        with self.assertRaises(ValueError):\n            rle_decode(\"a0\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

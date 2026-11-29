@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_777",
+ "source": "families/mbpp-basics",
+ "entry": "find_sum",
+ "spec": "Write a python function to find the sum of non-repeated elements in a given list.\n\nDefine the function as `find_sum`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "9c6ef331f814cf5d",
+ "test_digest": "a60a1c62212ec7f1",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_sum([1,2,3,1,1,4,5,6]) == 21\n        assert find_sum([1,10,9,4,2,10,10,45,4]) == 71\n        assert find_sum([12,10,9,45,2,10,10,45,10]) == 78\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

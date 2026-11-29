@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_639",
+ "source": "families/mbpp-basics",
+ "entry": "sample_nam",
+ "spec": "Write a function to sum the length of the names of a given list of names after removing the names that start with a lowercase letter.\n\nDefine the function as `sample_nam`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "eebc81dd09d1e1ec",
+ "test_digest": "4ed1df584cde2f7b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sample_nam  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sample_nam(['sally', 'Dylan', 'rebecca', 'Diana', 'Joanne', 'keith'])==16\n        assert sample_nam([\"php\", \"res\", \"Python\", \"abcd\", \"Java\", \"aaa\"])==10\n        assert sample_nam([\"abcd\", \"Python\", \"abba\", \"aba\"])==6\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

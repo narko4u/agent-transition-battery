@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_566",
+ "source": "families/mbpp-basics",
+ "entry": "sum_digits",
+ "spec": "Write a function to get the sum of the digits of a non-negative integer.\n\nDefine the function as `sum_digits`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "d8a050b198f8ae92",
+ "test_digest": "7c9167e26c8bdbb9",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sum_digits  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sum_digits(345)==12\n        assert sum_digits(12)==3\n        assert sum_digits(97)==16\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

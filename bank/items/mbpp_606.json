@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_606",
+ "source": "families/mbpp-basics",
+ "entry": "radian_degree",
+ "spec": "Write a function to convert degrees to radians.\n\nDefine the function as `radian_degree`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "0e2f2d35d65a8dde",
+ "test_digest": "27188bc4a117c7fb",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import radian_degree  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert radian_degree(90)==1.5707963267948966\n        assert radian_degree(60)==1.0471975511965976\n        assert radian_degree(120)==2.0943951023931953\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

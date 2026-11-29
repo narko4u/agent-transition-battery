@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_604",
+ "source": "families/mbpp-basics",
+ "entry": "reverse_words",
+ "spec": "Write a function to reverse words seperated by spaces in a given string.\n\nDefine the function as `reverse_words`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "87e9674798769e33",
+ "test_digest": "6c215fbd430e9725",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import reverse_words  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert reverse_words(\"python program\")==(\"program python\")\n        assert reverse_words(\"java language\")==(\"language java\")\n        assert reverse_words(\"indian man\")==(\"man indian\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

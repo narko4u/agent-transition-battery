@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_420",
+ "source": "families/mbpp-basics",
+ "entry": "cube_Sum",
+ "spec": "Write a python function to find the cube sum of first n even natural numbers.\n\nDefine the function as `cube_Sum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "7b56a9b3b4c29975",
+ "test_digest": "0096aedbddfe3885",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import cube_Sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert cube_Sum(2) == 72\n        assert cube_Sum(3) == 288\n        assert cube_Sum(4) == 800\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

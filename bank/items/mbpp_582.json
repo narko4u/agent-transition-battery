@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_582",
+ "source": "families/mbpp-basics",
+ "entry": "my_dict",
+ "spec": "Write a function to check if a dictionary is empty\n\nDefine the function as `my_dict`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "e50e2f3a7ab23a4b",
+ "test_digest": "d0e6cbb654faa88e",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import my_dict  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert my_dict({10})==False\n        assert my_dict({11})==False\n        assert my_dict({})==True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

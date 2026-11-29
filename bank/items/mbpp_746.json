@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_746",
+ "source": "families/mbpp-basics",
+ "entry": "sector_area",
+ "spec": "Write a function to find area of a sector. The function takes the radius and angle as inputs. Function should return None if the angle is larger than 360 degrees.\n\nDefine the function as `sector_area`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "f45375692b1fb071",
+ "test_digest": "5755c61600f73bcb",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sector_area  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sector_area(4,45)==6.283185307179586\n        assert sector_area(9,45)==31.808625617596654\n        assert sector_area(9,361)==None\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

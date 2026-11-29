@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_794",
+ "source": "families/mbpp-basics",
+ "entry": "text_starta_endb",
+ "spec": "Write a function that matches a string that has an 'a' followed by anything, ending in 'b'.\n\nDefine the function as `text_starta_endb`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "f08199368cb582ed",
+ "test_digest": "49e61b60976ff646",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import text_starta_endb  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert text_starta_endb(\"aabbbb\")\n        assert not text_starta_endb(\"aabAbbbc\")\n        assert not text_starta_endb(\"accddbbjjj\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_611",
+ "source": "families/mbpp-basics",
+ "entry": "max_of_nth",
+ "spec": "Write a function which given a matrix represented as a list of lists returns the max of the n'th column.\n\nDefine the function as `max_of_nth`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "a1ae37c7c63c0f38",
+ "test_digest": "4bc1e05108cb9f6c",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import max_of_nth  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert max_of_nth([[5, 6, 7], [1, 3, 5], [8, 9, 19]], 2) == 19\n        assert max_of_nth([[6, 7, 8], [2, 4, 6], [9, 10, 20]], 1) == 10\n        assert max_of_nth([[7, 8, 9], [3, 5, 7], [10, 11, 21]], 1) == 11\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

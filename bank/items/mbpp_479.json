@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_479",
+ "source": "families/mbpp-basics",
+ "entry": "first_Digit",
+ "spec": "Write a python function to find the first digit of a given number.\n\nDefine the function as `first_Digit`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "c79c9d08d1a5a220",
+ "test_digest": "ff8346e8f62a4997",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import first_Digit  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert first_Digit(123) == 1\n        assert first_Digit(456) == 4\n        assert first_Digit(12) == 1\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

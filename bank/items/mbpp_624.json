@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_624",
+ "source": "families/mbpp-basics",
+ "entry": "is_upper",
+ "spec": "Write a python function to convert a given string to uppercase.\n\nDefine the function as `is_upper`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "1c3d10c22254f486",
+ "test_digest": "79b443d9960ba1a3",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import is_upper  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert is_upper(\"person\") ==\"PERSON\"\n        assert is_upper(\"final\") == \"FINAL\"\n        assert is_upper(\"Valid\") == \"VALID\"\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_725",
+ "source": "families/mbpp-basics",
+ "entry": "extract_quotation",
+ "spec": "Write a function to extract values between quotation marks \" \" of the given string.\n\nDefine the function as `extract_quotation`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "4b5e2f02def3af19",
+ "test_digest": "e6b7aed70ab8b61d",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import extract_quotation  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert extract_quotation('Cortex \"A53\" Based \"multi\" tasking \"Processor\"') == ['A53', 'multi', 'Processor']\n        assert extract_quotation('Cast your \"favorite\" entertainment \"apps\"') == ['favorite', 'apps']\n        assert extract_quotation('Watch content \"4k Ultra HD\" resolution with \"HDR 10\" Support') == ['4k Ultra HD', 'HDR 10']\n        assert extract_quotation(\"Watch content '4k Ultra HD' resolution with 'HDR 10' Support\") == []\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

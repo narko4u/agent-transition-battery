@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_266",
+ "source": "families/mbpp-basics",
+ "entry": "lateralsurface_cube",
+ "spec": "Write a function to find the lateral surface area of a cube given its side length.\n\nDefine the function as `lateralsurface_cube`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "793cd8009202dced",
+ "test_digest": "6fc28d2989b28a35",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import lateralsurface_cube  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert lateralsurface_cube(5)==100\n        assert lateralsurface_cube(9)==324\n        assert lateralsurface_cube(10)==400\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

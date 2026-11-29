@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_413",
+ "source": "families/mbpp-basics",
+ "entry": "extract_nth_element",
+ "spec": "Write a function to extract the nth element from a given list of tuples.\n\nDefine the function as `extract_nth_element`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "bedfd6232836b8b5",
+ "test_digest": "29b9e5119452800b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import extract_nth_element  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert extract_nth_element([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)] ,0)==['Greyson Fulton', 'Brady Kent', 'Wyatt Knott', 'Beau Turnbull']\n        assert extract_nth_element([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)] ,2)==[99, 96, 94, 98]\n        assert extract_nth_element([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)],1)==[98, 97, 91, 94]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

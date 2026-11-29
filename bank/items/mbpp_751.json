@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_751",
+ "source": "families/mbpp-basics",
+ "entry": "check_min_heap_helper",
+ "spec": "Write a function to check if the given array represents min heap or not. https://www.geeksforgeeks.org/how-to-check-if-a-given-array-represents-a-binary-heap/\n\nDefine the function as `check_min_heap_helper`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "75814c656198a22c",
+ "test_digest": "4d51b3815f115146",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import check_min_heap_helper  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert check_min_heap([1, 2, 3, 4, 5, 6]) == True\n        assert check_min_heap([2, 3, 4, 5, 10, 15]) == True\n        assert check_min_heap([2, 10, 4, 5, 3, 15]) == False\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

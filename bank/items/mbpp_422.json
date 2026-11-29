@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_422",
+ "source": "families/mbpp-basics",
+ "entry": "find_Average_Of_Cube",
+ "spec": "Write a python function to find the average of cubes of first n natural numbers.\n\nDefine the function as `find_Average_Of_Cube`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "3b1b433b4d5b302d",
+ "test_digest": "170bae609fbc2551",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_Average_Of_Cube  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_Average_Of_Cube(2) == 4.5\n        assert find_Average_Of_Cube(3) == 12\n        assert find_Average_Of_Cube(1) == 1\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

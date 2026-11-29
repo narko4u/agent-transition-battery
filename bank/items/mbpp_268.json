@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_268",
+ "source": "families/mbpp-basics",
+ "entry": "find_star_num",
+ "spec": "Write a function to find the n'th star number.\n\nDefine the function as `find_star_num`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "f524a7e497a06277",
+ "test_digest": "4f74ebf32d41b2ec",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_star_num  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_star_num(3) == 37\n        assert find_star_num(4) == 73\n        assert find_star_num(5) == 121\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

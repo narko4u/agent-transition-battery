@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_6",
+ "source": "families/mbpp-basics",
+ "entry": "is_Power_Of_Two",
+ "spec": "Write a python function to check whether the two numbers differ at one bit position only or not.\n\nDefine the function as `is_Power_Of_Two`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "5408fcc5f377c662",
+ "test_digest": "9c0e413bf5186640",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import is_Power_Of_Two  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert differ_At_One_Bit_Pos(13,9) == True\n        assert differ_At_One_Bit_Pos(15,8) == False\n        assert differ_At_One_Bit_Pos(2,4) == False\n        assert differ_At_One_Bit_Pos(2, 3) == True\n        assert differ_At_One_Bit_Pos(5, 1) == True\n        assert differ_At_One_Bit_Pos(1, 5) == True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

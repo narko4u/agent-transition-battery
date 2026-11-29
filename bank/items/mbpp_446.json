@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_446",
+ "source": "families/mbpp-basics",
+ "entry": "count_Occurrence",
+ "spec": "Write a python function to count the occurence of all elements of list in a tuple.\n\nDefine the function as `count_Occurrence`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "19154d215f7310c3",
+ "test_digest": "02e81976358cd561",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_Occurrence  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_Occurrence(('a', 'a', 'c', 'b', 'd'),['a', 'b'] ) == 3\n        assert count_Occurrence((1, 2, 3, 1, 4, 6, 7, 1, 4),[1, 4, 7]) == 6\n        assert count_Occurrence((1,2,3,4,5,6),[1,2]) == 2\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

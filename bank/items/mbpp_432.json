@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_432",
+ "source": "families/mbpp-basics",
+ "entry": "median_trapezium",
+ "spec": "Write a function to find the median length of a trapezium.\n\nDefine the function as `median_trapezium`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "349eeba834cfdbd8",
+ "test_digest": "aeb8f0e3ef8b7357",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import median_trapezium  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert median_trapezium(15,25,35)==20\n        assert median_trapezium(10,20,30)==15\n        assert median_trapezium(6,9,4)==7.5\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

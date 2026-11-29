@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_131",
+ "source": "families/mbpp-basics",
+ "entry": "reverse_vowels",
+ "spec": "Write a python function to reverse only the vowels of a given string (where y is not a vowel).\n\nDefine the function as `reverse_vowels`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "aaaedf3f87ccc445",
+ "test_digest": "c0769fe7c214c661",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import reverse_vowels  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert reverse_vowels(\"Python\") == \"Python\"\n        assert reverse_vowels(\"USA\") == \"ASU\"\n        assert reverse_vowels(\"ab\") == \"ab\"\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

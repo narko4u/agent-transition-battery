@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_405",
+ "source": "families/mbpp-basics",
+ "entry": "check_tuplex",
+ "spec": "Write a function to check whether an element exists within a tuple.\n\nDefine the function as `check_tuplex`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "98b09462145af611",
+ "test_digest": "fb906b013f8c6235",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import check_tuplex  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert check_tuplex((\"w\", 3, \"r\", \"e\", \"s\", \"o\", \"u\", \"r\", \"c\", \"e\"),'r')==True\n        assert check_tuplex((\"w\", 3, \"r\", \"e\", \"s\", \"o\", \"u\", \"r\", \"c\", \"e\"),'5')==False\n        assert check_tuplex((\"w\", 3, \"r\", \"e\", \"s\", \"o\", \"u\", \"r\", \"c\",\"e\"),3)==True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

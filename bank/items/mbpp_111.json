@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_111",
+ "source": "families/mbpp-basics",
+ "entry": "common_in_nested_lists",
+ "spec": "Write a function to find the common elements in given nested lists.\n\nDefine the function as `common_in_nested_lists`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "8719398b2b288782",
+ "test_digest": "d3e8ea7eb0852ffd",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import common_in_nested_lists  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert set(common_in_nested_lists([[12, 18, 23, 25, 45], [7, 12, 18, 24, 28], [1, 5, 8, 12, 15, 16, 18]]))==set([18, 12])\n        assert set(common_in_nested_lists([[12, 5, 23, 25, 45], [7, 11, 5, 23, 28], [1, 5, 8, 18, 23, 16]]))==set([5,23])\n        assert set(common_in_nested_lists([[2, 3,4, 1], [4, 5], [6,4, 8],[4, 5], [6, 8,4]]))==set([4])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

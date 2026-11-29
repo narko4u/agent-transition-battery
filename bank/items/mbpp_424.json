@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_424",
+ "source": "families/mbpp-basics",
+ "entry": "extract_rear",
+ "spec": "Write a function to extract only the rear index element of each string in the given tuple.\n\nDefine the function as `extract_rear`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "01baf1af49fdd032",
+ "test_digest": "ee8219b40fbda47f",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import extract_rear  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert extract_rear(('Mers', 'for', 'Vers') ) == ['s', 'r', 's']\n        assert extract_rear(('Avenge', 'for', 'People') ) == ['e', 'r', 'e']\n        assert extract_rear(('Gotta', 'get', 'go') ) == ['a', 't', 'o']\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

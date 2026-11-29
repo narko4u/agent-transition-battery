@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_763",
+ "source": "families/mbpp-basics",
+ "entry": "find_min_diff",
+ "spec": "Write a python function to find the minimum difference between any two elements in a given array. https://www.geeksforgeeks.org/find-minimum-difference-pair/\n\nDefine the function as `find_min_diff`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "48781137c2fbd3b4",
+ "test_digest": "9c3b577691071534",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_min_diff  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_min_diff((1,5,3,19,18,25),6) == 1\n        assert find_min_diff((4,3,2,6),4) == 1\n        assert find_min_diff((30,5,20,9),4) == 4\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

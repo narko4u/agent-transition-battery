@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_7",
+ "source": "families/mbpp-basics",
+ "entry": "find_char_long",
+ "spec": "Write a function to find all words which are at least 4 characters long in a string.\n\nDefine the function as `find_char_long`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "ef6753d6e89cf46f",
+ "test_digest": "fc379e4262ea1351",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_char_long  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert set(find_char_long('Please move back to stream')) == set(['Please', 'move', 'back', 'stream'])\n        assert set(find_char_long('Jing Eco and Tech')) == set(['Jing', 'Tech'])\n        assert set(find_char_long('Jhingai wulu road Zone 3')) == set(['Jhingai', 'wulu', 'road', 'Zone'])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

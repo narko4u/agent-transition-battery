@@ -1,0 +1,11 @@
+{
+ "id": "title_case",
+ "source": "families/text-basics",
+ "entry": "title_case",
+ "spec": "Write title_case(text) -> str.\nCapitalise the first letter of each word and lowercase the rest, except for these small words\nwhen they are neither first nor last: a, an, the, of, in, on, and, or, for, to, at, by, with.\nEverything else keeps normal capitalisation of the first letter.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "bb5b485740c97696",
+ "test_digest": "cdd7575223128b8b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import title_case\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(title_case(\"the lord of the rings\"), \"The Lord of the Rings\")\n        self.assertEqual(title_case(\"a tale of two cities\"), \"A Tale of Two Cities\")\n        self.assertEqual(title_case(\"WAR AND PEACE\"), \"War and Peace\")\n        self.assertEqual(title_case(\"\"), \"\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

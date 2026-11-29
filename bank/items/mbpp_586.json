@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_586",
+ "source": "families/mbpp-basics",
+ "entry": "split_Arr",
+ "spec": "Write a python function to split a list at the nth eelment and add the first part to the end.\n\nDefine the function as `split_Arr`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "4b7bab25acff2052",
+ "test_digest": "63fe2800e7e88633",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import split_Arr  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert split_Arr([12,10,5,6,52,36],2) == [5,6,52,36,12,10]\n        assert split_Arr([1,2,3,4],1) == [2,3,4,1]\n        assert split_Arr([0,1,2,3,4,5,6,7],3) == [3,4,5,6,7,0,1,2]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

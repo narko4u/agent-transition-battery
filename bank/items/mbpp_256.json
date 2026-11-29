@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_256",
+ "source": "families/mbpp-basics",
+ "entry": "count_Primes_nums",
+ "spec": "Write a python function that takes in a non-negative number and returns the number of prime numbers less than the given non-negative number.\n\nDefine the function as `count_Primes_nums`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "c8be8bc56963fd2b",
+ "test_digest": "788e8d1f3d0a2c32",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_Primes_nums  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_Primes_nums(5) == 2\n        assert count_Primes_nums(10) == 4\n        assert count_Primes_nums(100) == 25\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

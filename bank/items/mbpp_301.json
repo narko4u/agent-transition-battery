@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_301",
+ "source": "families/mbpp-basics",
+ "entry": "dict_depth",
+ "spec": "Write a function to find the depth of a dictionary.\n\nDefine the function as `dict_depth`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "3b363754b0c260ce",
+ "test_digest": "3ca8fdeab7f0d025",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import dict_depth  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert dict_depth({'a':1, 'b': {'c': {'d': {}}}})==4\n        assert dict_depth({'a':1, 'b': {'c':'python'}})==2\n        assert dict_depth({1: 'Sun', 2: {3: {4:'Mon'}}})==3\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

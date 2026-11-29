@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_737",
+ "source": "families/mbpp-basics",
+ "entry": "check_str",
+ "spec": "Write a function to check whether the given string is starting with a vowel or not using regex.\n\nDefine the function as `check_str`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "e63fdd2415761893",
+ "test_digest": "0bf8e630a83de151",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import check_str  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert check_str(\"annie\")\n        assert not check_str(\"dawood\")\n        assert check_str(\"Else\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

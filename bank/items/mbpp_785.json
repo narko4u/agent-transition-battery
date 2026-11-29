@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_785",
+ "source": "families/mbpp-basics",
+ "entry": "tuple_str_int",
+ "spec": "Write a function to convert tuple string to integer tuple.\n\nDefine the function as `tuple_str_int`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "941acfd6f49e5e9f",
+ "test_digest": "166be29db3d616fd",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import tuple_str_int  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert tuple_str_int(\"(7, 8, 9)\") == (7, 8, 9)\n        assert tuple_str_int(\"(1, 2, 3)\") == (1, 2, 3)\n        assert tuple_str_int(\"(4, 5, 6)\") == (4, 5, 6)\n        assert tuple_str_int(\"(7, 81, 19)\") == (7, 81, 19)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

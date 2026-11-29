@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_260",
+ "source": "families/mbpp-basics",
+ "entry": "newman_prime",
+ "spec": "Write a function to find the nth newman\u2013shanks\u2013williams prime number.\n\nDefine the function as `newman_prime`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "903b03ec806a6cb3",
+ "test_digest": "8cf162b5f9aa46ea",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import newman_prime  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert newman_prime(3) == 7\n        assert newman_prime(4) == 17\n        assert newman_prime(5) == 41\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

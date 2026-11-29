@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_278",
+ "source": "families/mbpp-basics",
+ "entry": "count_first_elements",
+ "spec": "Write a function to find the number of elements that occurs before the tuple element in the given tuple.\n\nDefine the function as `count_first_elements`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "398f6ea8a4f30cc2",
+ "test_digest": "cf54951dee8b9e8e",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_first_elements  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_first_elements((1, 5, 7, (4, 6), 10) ) == 3\n        assert count_first_elements((2, 9, (5, 7), 11) ) == 2\n        assert count_first_elements((11, 15, 5, 8, (2, 3), 8) ) == 4\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

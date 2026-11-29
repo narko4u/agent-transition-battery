@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_803",
+ "source": "families/mbpp-basics",
+ "entry": "is_perfect_square",
+ "spec": "Write a function to check whether the given number is a perfect square or not. https://www.geeksforgeeks.org/check-if-given-number-is-perfect-square-in-cpp/\n\nDefine the function as `is_perfect_square`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "0e6b9aac6d5de063",
+ "test_digest": "3751eaf4fb580e3e",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import is_perfect_square  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert not is_perfect_square(10)\n        assert is_perfect_square(36)\n        assert not is_perfect_square(14)\n        assert is_perfect_square(14*14)\n        assert not is_perfect_square(125)\n        assert is_perfect_square(125*125)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

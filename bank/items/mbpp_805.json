@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_805",
+ "source": "families/mbpp-basics",
+ "entry": "max_sum_list",
+ "spec": "Write a function that returns the list in a list of lists whose sum of elements is the highest.\n\nDefine the function as `max_sum_list`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "8f35d2e078b1842b",
+ "test_digest": "8652deb8020c757b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import max_sum_list  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert max_sum_list([[1,2,3], [4,5,6], [10,11,12], [7,8,9]])==[10, 11, 12]\n        assert max_sum_list([[3,2,1], [6,5,4], [12,11,10]])==[12,11,10]\n        assert max_sum_list([[2,3,1]])==[2,3,1]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

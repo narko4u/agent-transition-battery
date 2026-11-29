@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_726",
+ "source": "families/mbpp-basics",
+ "entry": "multiply_elements",
+ "spec": "Write a function that takes as input a tuple of numbers (t_1,...,t_{N+1}) and returns a tuple of length N where the i-th element of the tuple is equal to t_i * t_{i+1}.\n\nDefine the function as `multiply_elements`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "d3f42a6f290e3c5a",
+ "test_digest": "2215875a183eefb4",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import multiply_elements  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert multiply_elements((1, 5, 7, 8, 10)) == (5, 35, 56, 80)\n        assert multiply_elements((2, 4, 5, 6, 7)) == (8, 20, 30, 42)\n        assert multiply_elements((12, 13, 14, 9, 15)) == (156, 182, 126, 135)\n        assert multiply_elements((12,)) == ()\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

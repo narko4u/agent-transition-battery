@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_307",
+ "source": "families/mbpp-basics",
+ "entry": "colon_tuplex",
+ "spec": "Write a function to get a colon of a tuple.\n\nDefine the function as `colon_tuplex`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "c5c61a7b533f2220",
+ "test_digest": "a27d070c823e037b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import colon_tuplex  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert colon_tuplex((\"HELLO\", 5, [], True) ,2,50)==(\"HELLO\", 5, [50], True)\n        assert colon_tuplex((\"HELLO\", 5, [], True) ,2,100)==((\"HELLO\", 5, [100],True))\n        assert colon_tuplex((\"HELLO\", 5, [], True) ,2,500)==(\"HELLO\", 5, [500], True)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

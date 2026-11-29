@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_284",
+ "source": "families/mbpp-basics",
+ "entry": "check_element",
+ "spec": "Write a function that takes in a list and element and checks whether all items in the list are equal to the given element.\n\nDefine the function as `check_element`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "c0ded0c95da08e54",
+ "test_digest": "51f0ca249f7e6ad4",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import check_element  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert check_element([\"green\", \"orange\", \"black\", \"white\"],'blue')==False\n        assert check_element([1,2,3,4],7)==False\n        assert check_element([\"green\", \"green\", \"green\", \"green\"],'green')==True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

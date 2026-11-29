@@ -1,0 +1,14 @@
+bank: 463 items, bands {'unbanded': 156, 'easy': 220, 'hard': 83, 'middle': 4}
+
+planted difference of 0.10 over 400 items, 200 repetitions each
+  discordance 0.10 -> detected in 200 of 200 (100 per cent)
+  discordance 0.15 -> detected in 200 of 200 (100 per cent)
+  discordance 0.20 -> detected in 200 of 200 (100 per cent)
+
+identical arms over 400 items, 200 repetitions
+  discordance 0.10 -> false positive 4 of 200 (2.0 per cent)
+  discordance 0.15 -> false positive 8 of 200 (4.0 per cent)
+  discordance 0.20 -> false positive 5 of 200 (2.5 per cent)
+
+rotation: first draw 400, second draw 63, overlap 0
+rotation: pool of 463 exhausted after 2 draws

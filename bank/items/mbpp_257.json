@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_257",
+ "source": "families/mbpp-basics",
+ "entry": "swap_numbers",
+ "spec": "Write a function that takes in two numbers and returns a tuple with the second number and then the first number.\n\nDefine the function as `swap_numbers`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "f923ffa85e87c068",
+ "test_digest": "0f1a5e4710eefb07",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import swap_numbers  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert swap_numbers(10,20)==(20,10)\n        assert swap_numbers(15,17)==(17,15)\n        assert swap_numbers(100,200)==(200,100)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

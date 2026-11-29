@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_472",
+ "source": "families/mbpp-basics",
+ "entry": "check_Consecutive",
+ "spec": "Write a python function to check whether the given list contains consecutive numbers or not.\n\nDefine the function as `check_Consecutive`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "46eae4b484ea137c",
+ "test_digest": "962f389da33ca29e",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import check_Consecutive  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert check_Consecutive([1,2,3,4,5]) == True\n        assert check_Consecutive([1,2,3,5,6]) == False\n        assert check_Consecutive([1,2,1]) == False\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

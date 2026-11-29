@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_430",
+ "source": "families/mbpp-basics",
+ "entry": "parabola_directrix",
+ "spec": "Write a function to find the directrix of a parabola.\n\nDefine the function as `parabola_directrix`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "a1e4679edb1215c1",
+ "test_digest": "57c1f697722a1f4e",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import parabola_directrix  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert parabola_directrix(5,3,2)==-198\n        assert parabola_directrix(9,8,4)==-2336\n        assert parabola_directrix(2,4,6)==-130\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

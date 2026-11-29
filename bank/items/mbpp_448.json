@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_448",
+ "source": "families/mbpp-basics",
+ "entry": "cal_sum",
+ "spec": "Write a function to calculate the sum of perrin numbers.\n\nDefine the function as `cal_sum`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "9880722c3e96723c",
+ "test_digest": "2a14ff89b084ed04",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import cal_sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert cal_sum(9) == 49\n        assert cal_sum(10) == 66\n        assert cal_sum(11) == 88\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_596",
+ "source": "families/mbpp-basics",
+ "entry": "tuple_size",
+ "spec": "Write a function to find the size in bytes of the given tuple.\n\nDefine the function as `tuple_size`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "142138ddea8ac115",
+ "test_digest": "c53c52e3f4a1cdc9",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import tuple_size  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert tuple_size((\"A\", 1, \"B\", 2, \"C\", 3) ) == sys.getsizeof((\"A\", 1, \"B\", 2, \"C\", 3))\n        assert tuple_size((1, \"Raju\", 2, \"Nikhil\", 3, \"Deepanshu\") ) == sys.getsizeof((1, \"Raju\", 2, \"Nikhil\", 3, \"Deepanshu\"))\n        assert tuple_size(((1, \"Lion\"), ( 2, \"Tiger\"), (3, \"Fox\"), (4, \"Wolf\"))  ) == sys.getsizeof(((1, \"Lion\"), ( 2, \"Tiger\"), (3, \"Fox\"), (4, \"Wolf\")))\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

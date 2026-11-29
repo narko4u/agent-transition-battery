@@ -1,0 +1,11 @@
+{
+ "id": "word_freq",
+ "source": "families/python-basics",
+ "entry": "word_freq",
+ "spec": "Write word_freq(text, n) -> list of (word, count).\nLowercase the text and split on every run of characters that are not ASCII letters. Ignore\nempty strings. Sort by count descending, then word ascending. Return at most n pairs. n <= 0\nreturns [].",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "c9b88a912fb9a337",
+ "test_digest": "51e01eb9f6dfeeac",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import word_freq\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(word_freq(\"The cat the dog\", 2), [('the', 2), ('cat', 1)])\n        self.assertEqual(word_freq(\"b a b a c\", 3), [('a', 2), ('b', 2), ('c', 1)])\n        self.assertEqual(word_freq(\"\", 5), [])\n        self.assertEqual(word_freq(\"a\", 0), [])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

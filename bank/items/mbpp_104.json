@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_104",
+ "source": "families/mbpp-basics",
+ "entry": "sort_sublists",
+ "spec": "Write a function to sort each sublist of strings in a given list of lists.\n\nDefine the function as `sort_sublists`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "0bef896dde27f001",
+ "test_digest": "eb7135334bf67a91",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sort_sublists  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sort_sublists(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"]))==[['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']]\n        assert sort_sublists(([\" red \",\"green\" ],[\"blue \",\" black\"],[\" orange\",\"brown\"]))==[[' red ', 'green'], [' black', 'blue '], [' orange', 'brown']]\n        assert sort_sublists(([\"zilver\",\"gold\"], [\"magnesium\",\"aluminium\"], [\"steel\", \"bronze\"]))==[['gold', 'zilver'],['aluminium', 'magnesium'], ['bronze', 'steel']]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

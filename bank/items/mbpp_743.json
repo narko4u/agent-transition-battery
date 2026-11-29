@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_743",
+ "source": "families/mbpp-basics",
+ "entry": "rotate_right",
+ "spec": "Write a function to rotate a given list by specified number of items to the right direction. https://www.geeksforgeeks.org/python-program-right-rotate-list-n/\n\nDefine the function as `rotate_right`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "26b50c3f2dd1f8a8",
+ "test_digest": "ae2ff962a107ca3d",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import rotate_right  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert rotate_right([1, 2, 3, 4, 5, 6, 7, 8, 9, 10],3)==[8, 9, 10, 1, 2, 3, 4, 5, 6, 7]\n        assert rotate_right([1, 2, 3, 4, 5, 6, 7, 8, 9, 10],2)==[9, 10, 1, 2, 3, 4, 5, 6, 7, 8]\n        assert rotate_right([1, 2, 3, 4, 5, 6, 7, 8, 9, 10],5)==[6, 7, 8, 9, 10, 1, 2, 3, 4, 5]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

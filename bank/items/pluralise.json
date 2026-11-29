@@ -1,0 +1,11 @@
+{
+ "id": "pluralise",
+ "source": "families/text-basics",
+ "entry": "pluralise",
+ "spec": "Write pluralise(word) -> str.\nIf the word ends in s, x, z, ch or sh, add \"es\". If it ends in a consonant followed by y,\nreplace the y with \"ies\". Otherwise add \"s\". Treat the word case-sensitively.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "7dd738bc7ee2185f",
+ "test_digest": "6f5f68ee48f28aea",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import pluralise\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(pluralise(\"cat\"), \"cats\")\n        self.assertEqual(pluralise(\"bus\"), \"buses\")\n        self.assertEqual(pluralise(\"city\"), \"cities\")\n        self.assertEqual(pluralise(\"key\"), \"keys\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

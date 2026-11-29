@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_14",
+ "source": "families/mbpp-basics",
+ "entry": "find_Volume",
+ "spec": "Write a python function to find the volume of a triangular prism.\n\nDefine the function as `find_Volume`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "ffcc64d70ed984e9",
+ "test_digest": "62000226311524a7",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_Volume  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_Volume(10,8,6) == 240\n        assert find_Volume(3,2,2) == 6\n        assert find_Volume(1,2,1) == 1\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

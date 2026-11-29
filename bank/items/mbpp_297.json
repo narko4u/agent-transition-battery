@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_297",
+ "source": "families/mbpp-basics",
+ "entry": "flatten_list",
+ "spec": "Write a function to flatten a given nested list structure.\n\nDefine the function as `flatten_list`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "911c5e3031010d75",
+ "test_digest": "64d0f5be9b3a2d9a",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import flatten_list  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert flatten_list([0, 10, [20, 30], 40, 50, [60, 70, 80], [90, 100, 110, 120]])==[0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120]\n        assert flatten_list([[10, 20], [40], [30, 56, 25], [10, 20], [33], [40]])==[10, 20, 40, 30, 56, 25, 10, 20, 33, 40]\n        assert flatten_list([[1,2,3], [4,5,6], [10,11,12], [7,8,9]])==[1, 2, 3, 4, 5, 6, 10, 11, 12, 7, 8, 9]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

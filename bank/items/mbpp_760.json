@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_760",
+ "source": "families/mbpp-basics",
+ "entry": "unique_Element",
+ "spec": "Write a python function to check whether a list of numbers contains only one distinct element or not.\n\nDefine the function as `unique_Element`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "7b610f140088b340",
+ "test_digest": "25aae529e8e9c4c0",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import unique_Element  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert unique_Element([1,1,1]) == True\n        assert unique_Element([1,2,1,2]) == False\n        assert unique_Element([1,2,3,4,5]) == False\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

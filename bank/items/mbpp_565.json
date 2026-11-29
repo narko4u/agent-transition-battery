@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_565",
+ "source": "families/mbpp-basics",
+ "entry": "split",
+ "spec": "Write a python function to split a string into characters.\n\nDefine the function as `split`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b178c435f1c2f43a",
+ "test_digest": "6a2dd03df0fbeb39",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import split  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert split('python') == ['p','y','t','h','o','n']\n        assert split('Name') == ['N','a','m','e']\n        assert split('program') == ['p','r','o','g','r','a','m']\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

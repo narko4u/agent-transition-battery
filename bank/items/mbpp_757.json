@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_757",
+ "source": "families/mbpp-basics",
+ "entry": "count_reverse_pairs",
+ "spec": "Write a function to count the pairs of reverse strings in the given string list. https://www.geeksforgeeks.org/python-program-to-count-the-pairs-of-reverse-strings/\n\nDefine the function as `count_reverse_pairs`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "a1fef9e46cf214ae",
+ "test_digest": "3c3ea1733dfab411",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_reverse_pairs  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_reverse_pairs([\"julia\", \"best\", \"tseb\", \"for\", \"ailuj\"])== 2\n        assert count_reverse_pairs([\"geeks\", \"best\", \"for\", \"skeeg\"]) == 1\n        assert count_reverse_pairs([\"makes\", \"best\", \"sekam\", \"for\", \"rof\"]) == 2\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

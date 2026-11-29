@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_588",
+ "source": "families/mbpp-basics",
+ "entry": "big_diff",
+ "spec": "Write a python function to find the difference between largest and smallest value in a given list.\n\nDefine the function as `big_diff`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "78e7f8cd9ce2d2a1",
+ "test_digest": "b8d1a1423b66d6be",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import big_diff  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert big_diff([1,2,3,4]) == 3\n        assert big_diff([4,5,12]) == 8\n        assert big_diff([9,2,3]) == 7\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

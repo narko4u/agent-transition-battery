@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_223",
+ "source": "families/mbpp-basics",
+ "entry": "is_majority",
+ "spec": "Write a function that takes in a sorted array, its length (n), and an element and returns whether the element is the majority element in the given sorted array. (The majority element is the element that occurs more than n/2 times.)\n\nDefine the function as `is_majority`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "5e5e985055e80894",
+ "test_digest": "e4ba336b55b5ed34",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import is_majority  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert is_majority([1, 2, 3, 3, 3, 3, 10], 7, 3) == True\n        assert is_majority([1, 1, 2, 4, 4, 4, 6, 6], 8, 4) == False\n        assert is_majority([1, 1, 1, 2, 2], 5, 1) == True\n        assert is_majority([1, 1, 2, 2], 5, 1) == False\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

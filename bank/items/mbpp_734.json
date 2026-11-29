@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_734",
+ "source": "families/mbpp-basics",
+ "entry": "sum_Of_Subarray_Prod",
+ "spec": "Write a python function to find sum of products of all possible sublists of a given list. https://www.geeksforgeeks.org/sum-of-products-of-all-possible-subarrays/\n\nDefine the function as `sum_Of_Subarray_Prod`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "7286fe9def71efa8",
+ "test_digest": "e82f3fa99efcfe2e",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sum_Of_Subarray_Prod  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sum_Of_Subarray_Prod([1,2,3]) == 20\n        assert sum_Of_Subarray_Prod([1,2]) == 5\n        assert sum_Of_Subarray_Prod([1,2,3,4]) == 84\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

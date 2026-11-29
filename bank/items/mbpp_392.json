@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_392",
+ "source": "families/mbpp-basics",
+ "entry": "get_max_sum",
+ "spec": "Write a function to find the maximum sum possible by using the given equation f(n) = max( (f(n/2) + f(n/3) + f(n/4) + f(n/5)), n).\n\nDefine the function as `get_max_sum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "f77b3d55927c071a",
+ "test_digest": "b4fbf4d7bdcffd1f",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import get_max_sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert get_max_sum(60) == 106\n        assert get_max_sum(10) == 12\n        assert get_max_sum(2) == 2\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

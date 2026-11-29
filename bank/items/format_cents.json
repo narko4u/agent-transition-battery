@@ -1,0 +1,11 @@
+{
+ "id": "format_cents",
+ "source": "families/python-basics",
+ "entry": "format_cents",
+ "spec": "Write format_cents(c) -> str.\nFormat an integer number of cents as dollars with two decimals and commas in the whole part.\n123456 is \"$1,234.56\". Zero is \"$0.00\". A negative value puts the minus before the dollar sign:\n-123 is \"-$1.23\".",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "a50b8886cf93ebb0",
+ "test_digest": "811df81742ae8859",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import format_cents\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(format_cents(123456), \"$1,234.56\")\n        self.assertEqual(format_cents(0), \"$0.00\")\n        self.assertEqual(format_cents(-123), \"-$1.23\")\n        self.assertEqual(format_cents(5), \"$0.05\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

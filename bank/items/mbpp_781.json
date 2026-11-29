@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_781",
+ "source": "families/mbpp-basics",
+ "entry": "count_divisors",
+ "spec": "Write a python function to check whether the count of divisors is even. https://www.w3resource.com/python-exercises/basic/python-basic-1-exercise-24.php\n\nDefine the function as `count_divisors`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "72459ce01834b22d",
+ "test_digest": "ad34abc27e767d97",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_divisors  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_divisors(10)\n        assert not count_divisors(100)\n        assert count_divisors(125)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

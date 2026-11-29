@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_579",
+ "source": "families/mbpp-basics",
+ "entry": "find_dissimilar",
+ "spec": "Write a function to find the dissimilar elements in the given two tuples.\n\nDefine the function as `find_dissimilar`.",
+ "band": "middle",
+ "seed_score": 0.6667,
+ "digest": "0874af1c0a7bab08",
+ "test_digest": "93ac756d0efaf24e",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_dissimilar  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_dissimilar((3, 4, 5, 6), (5, 7, 4, 10)) == (3, 6, 7, 10)\n        assert find_dissimilar((1, 2, 3, 4), (7, 2, 3, 9)) == (1, 4, 7, 9)\n        assert find_dissimilar((21, 11, 25, 26), (26, 34, 21, 36)) == (34, 36, 11, 25)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

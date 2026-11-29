@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_232",
+ "source": "families/mbpp-basics",
+ "entry": "larg_nnum",
+ "spec": "Write a function that takes in a list and an integer n and returns a list containing the n largest items from the list.\n\nDefine the function as `larg_nnum`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "bdf4110f7ecf2a99",
+ "test_digest": "80dda02b570d3aae",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import larg_nnum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert set(larg_nnum([10, 20, 50, 70, 90, 20, 50, 40, 60, 80, 100],2))==set([100,90])\n        assert set(larg_nnum([10, 20, 50, 70, 90, 20, 50, 40, 60, 80, 100],5))==set([100,90,80,70,60])\n        assert set(larg_nnum([10, 20, 50, 70, 90, 20, 50, 40, 60, 80, 100],3))==set([100,90,80])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

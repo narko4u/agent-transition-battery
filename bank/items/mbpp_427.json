@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_427",
+ "source": "families/mbpp-basics",
+ "entry": "change_date_format",
+ "spec": "Write a function to convert a date of yyyy-mm-dd format to dd-mm-yyyy format.\n\nDefine the function as `change_date_format`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "684f6ec26bcd3c7c",
+ "test_digest": "8e0c1832c80587ea",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import change_date_format  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert change_date_format(\"2026-01-02\") == '02-01-2026'\n        assert change_date_format(\"2020-11-13\") == '13-11-2020'\n        assert change_date_format(\"2021-04-26\") == '26-04-2021'\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

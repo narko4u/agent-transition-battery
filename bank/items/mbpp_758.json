@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_758",
+ "source": "families/mbpp-basics",
+ "entry": "unique_sublists",
+ "spec": "Write a function to count lists within a list. The function should return a dictionary where every list is converted to a tuple and the value of such tuple is the number of its occurencies in the original list.\n\nDefine the function as `unique_sublists`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "f74b8e8ca087b56c",
+ "test_digest": "df7fc819ad0956c2",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import unique_sublists  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert unique_sublists([[1, 3], [5, 7], [1, 3], [13, 15, 17], [5, 7], [9, 11]] )=={(1, 3): 2, (5, 7): 2, (13, 15, 17): 1, (9, 11): 1}\n        assert unique_sublists([['green', 'orange'], ['black'], ['green', 'orange'], ['white']])=={('green', 'orange'): 2, ('black',): 1, ('white',): 1}\n        assert unique_sublists([[10, 20, 30, 40], [60, 70, 50, 50], [90, 100, 200]])=={(10, 20, 30, 40): 1, (60, 70, 50, 50): 1, (90, 100, 200): 1}\n        assert unique_sublists([['john']])=={('john',): 1}\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

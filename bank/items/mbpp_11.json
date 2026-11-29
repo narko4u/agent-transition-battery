@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_11",
+ "source": "families/mbpp-basics",
+ "entry": "remove_Occ",
+ "spec": "Write a python function to remove first and last occurrence of a given character from the string.\n\nDefine the function as `remove_Occ`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "f4321bb57476e42f",
+ "test_digest": "07217b1ee149c77d",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import remove_Occ  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert remove_Occ(\"hello\",\"l\") == \"heo\"\n        assert remove_Occ(\"abcda\",\"a\") == \"bcd\"\n        assert remove_Occ(\"PHP\",\"P\") == \"H\"\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

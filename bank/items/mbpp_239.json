@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_239",
+ "source": "families/mbpp-basics",
+ "entry": "get_total_number_of_sequences",
+ "spec": "Write a function that takes in positive integers m and n and finds the number of possible sequences of length n, such that each element is a positive integer and is greater than or equal to twice the previous element but less than or equal to m.\n\nDefine the function as `get_total_number_of_sequences`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "c0d9eaeeeaf7a3ce",
+ "test_digest": "8e3b572505fc6a64",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import get_total_number_of_sequences  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert get_total_number_of_sequences(10, 4) == 4\n        assert get_total_number_of_sequences(5, 2) == 6\n        assert get_total_number_of_sequences(16, 3) == 84\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

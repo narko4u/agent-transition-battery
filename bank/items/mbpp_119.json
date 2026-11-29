@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_119",
+ "source": "families/mbpp-basics",
+ "entry": "search",
+ "spec": "Write a python function to find the element that appears only once in a sorted array.\n\nDefine the function as `search`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "68886a4f0e347b6b",
+ "test_digest": "a6d972c05da5a24b",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import search  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert search([1,1,2,2,3]) == 3\n        assert search([1,1,3,3,4,4,5,5,7,7,8]) == 8\n        assert search([1,2,2,3,3,4,4]) == 1\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

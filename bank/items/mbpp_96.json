@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_96",
+ "source": "families/mbpp-basics",
+ "entry": "divisor",
+ "spec": "Write a python function to find the number of divisors of a given integer.\n\nDefine the function as `divisor`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "6f3a045f2f630278",
+ "test_digest": "cdc00755e7a1ce94",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import divisor  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert divisor(15) == 4\n        assert divisor(12) == 6\n        assert divisor(9) == 3\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_580",
+ "source": "families/mbpp-basics",
+ "entry": "even_ele",
+ "spec": "Write a function to remove uneven elements in the nested mixed tuple.\n\nDefine the function as `even_ele`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "c35e44362001c358",
+ "test_digest": "9b3c8b477c7cd070",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import even_ele  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert extract_even((4, 5, (7, 6, (2, 4)), 6, 8)) == (4, (6, (2, 4)), 6, 8)\n        assert extract_even((5, 6, (8, 7, (4, 8)), 7, 9)) == (6, (8, (4, 8)))\n        assert extract_even((5, 6, (9, 8, (4, 6)), 8, 10)) == (6, (8, (4, 6)), 8, 10)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

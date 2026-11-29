@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_640",
+ "source": "families/mbpp-basics",
+ "entry": "remove_parenthesis",
+ "spec": "Write a function to remove the parenthesis and what is inbetween them from a string.\n\nDefine the function as `remove_parenthesis`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "d7796ccef4f599ec",
+ "test_digest": "5a34d76c6214e8b4",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import remove_parenthesis  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert remove_parenthesis([\"python (chrome)\"])==(\"python\")\n        assert remove_parenthesis([\"string(.abc)\"])==(\"string\")\n        assert remove_parenthesis([\"alpha(num)\"])==(\"alpha\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

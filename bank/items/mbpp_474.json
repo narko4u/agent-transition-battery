@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_474",
+ "source": "families/mbpp-basics",
+ "entry": "replace_char",
+ "spec": "Write a function to replace characters in a string.\n\nDefine the function as `replace_char`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "a1240905cd171d63",
+ "test_digest": "d983935c41446ccd",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import replace_char  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert replace_char(\"polygon\",'y','l')==(\"pollgon\")\n        assert replace_char(\"character\",'c','a')==(\"aharaater\")\n        assert replace_char(\"python\",'l','a')==(\"python\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

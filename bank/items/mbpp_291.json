@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_291",
+ "source": "families/mbpp-basics",
+ "entry": "count_no_of_ways",
+ "spec": "Write a function to find out the number of ways of painting the fence such that at most 2 adjacent posts have the same color for the given fence with n posts and k colors.\n\nDefine the function as `count_no_of_ways`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b849109238a3ef8f",
+ "test_digest": "341f3fc49c772a6d",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_no_of_ways  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_no_of_ways(2, 4) == 16\n        assert count_no_of_ways(3, 2) == 6\n        assert count_no_of_ways(4, 4) == 228\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

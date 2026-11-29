@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_63",
+ "source": "families/mbpp-basics",
+ "entry": "max_difference",
+ "spec": "Write a function to find the maximum difference between available pairs in the given tuple list.\n\nDefine the function as `max_difference`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "4a444a7b0a90b478",
+ "test_digest": "892d132a8d03e469",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import max_difference  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) == 7\n        assert max_difference([(4, 6), (2, 17), (9, 13), (11, 12)]) == 15\n        assert max_difference([(12, 35), (21, 27), (13, 23), (41, 22)]) == 23\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

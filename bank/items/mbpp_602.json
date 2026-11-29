@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_602",
+ "source": "families/mbpp-basics",
+ "entry": "first_repeated_char",
+ "spec": "Write a python function to find the first repeated character in a given string.\n\nDefine the function as `first_repeated_char`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "db0176dcb074b345",
+ "test_digest": "8b1feec6248764b4",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import first_repeated_char  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert first_repeated_char(\"abcabc\") == \"a\"\n        assert first_repeated_char(\"abc\") == None\n        assert first_repeated_char(\"123123\") == \"1\"\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

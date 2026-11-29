@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_274",
+ "source": "families/mbpp-basics",
+ "entry": "even_binomial_Coeff_Sum",
+ "spec": "Write a python function that takes in a positive integer n and finds the sum of even index binomial coefficients.\n\nDefine the function as `even_binomial_Coeff_Sum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "b72dd21d4c7e7014",
+ "test_digest": "9c7067df79812f93",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import even_binomial_Coeff_Sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert even_binomial_Coeff_Sum(4) == 8\n        assert even_binomial_Coeff_Sum(6) == 32\n        assert even_binomial_Coeff_Sum(2) == 2\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

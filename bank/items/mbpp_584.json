@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_584",
+ "source": "families/mbpp-basics",
+ "entry": "find_adverbs",
+ "spec": "Write a function to find the first adverb ending with ly and its positions in a given string.\n\nDefine the function as `find_adverbs`.",
+ "band": "hard",
+ "seed_score": 0.0,
+ "digest": "3a101aa5ea5d7196",
+ "test_digest": "31b8d8aec5cccb0e",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_adverbs  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_adverbs(\"Clearly, he has no excuse for such behavior.\") == '0-7: Clearly'\n        assert find_adverbs(\"Please handle the situation carefuly\") == '28-36: carefuly'\n        assert find_adverbs(\"Complete the task quickly\") == '18-25: quickly'\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

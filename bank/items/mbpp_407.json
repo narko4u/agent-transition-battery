@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_407",
+ "source": "families/mbpp-basics",
+ "entry": "rearrange_bigger",
+ "spec": "Write a function to create the next bigger number by rearranging the digits of a given number.\n\nDefine the function as `rearrange_bigger`.",
+ "band": "hard",
+ "seed_score": 0.3333,
+ "digest": "61196fd751b7f4a1",
+ "test_digest": "15cf6091e6f36db1",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import rearrange_bigger  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert rearrange_bigger(12)==21\n        assert rearrange_bigger(10)==False\n        assert rearrange_bigger(102)==120\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

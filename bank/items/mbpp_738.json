@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_738",
+ "source": "families/mbpp-basics",
+ "entry": "geometric_sum",
+ "spec": "Write a function to calculate the geometric sum of n-1. https://www.w3resource.com/python-exercises/data-structures-and-algorithms/python-recursion-exercise-9.php\n\nDefine the function as `geometric_sum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "699899fa767a01e9",
+ "test_digest": "5571bc7912d714c7",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import geometric_sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert geometric_sum(7) == 1.9921875\n        assert geometric_sum(4) == 1.9375\n        assert geometric_sum(8) == 1.99609375\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

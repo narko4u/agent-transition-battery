@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_476",
+ "source": "families/mbpp-basics",
+ "entry": "big_sum",
+ "spec": "Write a python function to find the sum of the largest and smallest value in a given array.\n\nDefine the function as `big_sum`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "207e68f6635183de",
+ "test_digest": "47a9be703c9e2c10",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import big_sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert big_sum([1,2,3]) == 4\n        assert big_sum([-1,2,3,4]) == 3\n        assert big_sum([2,3,6]) == 8\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_72",
+ "source": "families/mbpp-basics",
+ "entry": "dif_Square",
+ "spec": "Write a python function to check whether the given number can be represented as the difference of two squares or not.\n\nDefine the function as `dif_Square`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "f0bff722d925af13",
+ "test_digest": "13cc77992eb821a6",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import dif_Square  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert dif_Square(5) == True\n        assert dif_Square(10) == False\n        assert dif_Square(15) == True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

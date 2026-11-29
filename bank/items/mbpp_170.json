@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_170",
+ "source": "families/mbpp-basics",
+ "entry": "sum_range_list",
+ "spec": "Write a function to find the sum of numbers in a list within a range specified by two indices.\n\nDefine the function as `sum_range_list`.",
+ "band": "unbanded",
+ "seed_score": null,
+ "digest": "abbb7d105b60fff8",
+ "test_digest": "aa51b07ae57a0707",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sum_range_list  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sum_range_list([2,1,5,6,8,3,4,9,10,11,8,12], 8, 10) == 29\n        assert sum_range_list([2,1,5,6,8,3,4,9,10,11,8,12], 5, 7) == 16\n        assert sum_range_list([2,1,5,6,8,3,4,9,10,11,8,12], 7, 10) == 38\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}

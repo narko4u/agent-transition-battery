@@ -1,0 +1,11 @@
+{
+ "id": "mbpp_308",
+ "source": "families/mbpp-basics",
+ "entry": "large_product",
+ "spec": "Write a function to find the specified number of largest products from two given lists, selecting one factor from each list.\n\nDefine the function as `large_product`.",
+ "band": "easy",
+ "seed_score": 1.0,
+ "digest": "92fbb08c57e49472",
+ "test_digest": "bcd30cc2e060e534",
+ "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import large_product  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert large_product([1, 2, 3, 4, 5, 6],[3, 6, 8, 9, 10, 6],3)==[60, 54, 50]\n        assert large_product([1, 2, 3, 4, 5, 6],[3, 6, 8, 9, 10, 6],4)==[60, 54, 50, 48]\n        assert large_product([1, 2, 3, 4, 5, 6],[3, 6, 8, 9, 10, 6],5)==[60, 54, 50, 48, 45]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+}
