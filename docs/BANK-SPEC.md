@@ -51,6 +51,6 @@ reproducible win in the record.
 ## What is not yet decided
 
 Where the eight hundred items come from. The pool of 427 MBPP tasks we already hold, plus 307 devpool tasks,
-is not enough on its own once bands are balanced and the frozen band is carved out, and MBPP is public, so
+is not enough on its own once bands are balanced and the frozen band is carved out. MBPP is also public, so
 every model has seen it. Synthesising harder variants from the pool is the likely route, which is the same
 machinery Absolute Zero uses for self-play, so the two stages share code rather than duplicating it.

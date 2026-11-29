@@ -295,7 +295,13 @@ battery, which is a conflict of interest we can reduce but not remove. The liter
 quoted from the papers, not re-run and ten of the twenty-four report no experiment at all. The pass
 rules in Section 4 are design decisions, not findings.
 
-Our own results carry three further threats, all of which we hit.
+Our own results carry four further threats, all of which we hit.
+
+The instrument's resolution is itself a finding. Simulating the paired design we actually use puts the power
+of a sixty-item family against a five point difference at about eight per cent. Every null in this paper is
+therefore a statement that no large effect is visible at that size, not that the effect is absent. Eight
+hundred items reaches eighty-six to ninety-eight per cent power against five points, and that sets the size
+of the evaluation bank the next round needs.
 
 The instrument may be the finding. We report that GEPA's gain was an empty-completion defect in our
 client. That raises the question of whether any earlier number in this paper is also an artefact. The
