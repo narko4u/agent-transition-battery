@@ -306,3 +306,30 @@ harder family, which is why it was the right place to look for a slope.
 And the loop is doing selection, not magic. Three sampled attempts with no selection would have scored
 whatever the samples happened to contain. The gain comes from executing code and choosing, which is the
 cheapest form of verification we have.
+
+## P-007, P-008, P-009: case memory, three failures and what each one taught
+
+The idea was simple enough: keep a store of attempts, and when a task fails the same way as a previously
+solved one, show the model the body that fixed it. Three runs, three different reasons it did not work.
+
+| run | design | result | reason |
+|---|---|---|---|
+| P-007 | store, one lookup, 2 repair rounds | 11/20 against 14/20 for the bare loop | repairs overwrote correct programs |
+| P-008 | monotone repair, signature from the exception message | 13/20 both arms, 0 hints | every `AssertionError` has an empty message, so the key was the constant `AssertionError|` |
+| P-009 | signature from the failing assert shape, store trained on tasks 0-20, measured on 20-40 | 17/20 both arms, 0 hints | the key names the task's own function, so no two tasks can ever share one |
+
+Store audit for P-009: 40 cases, 16 passed after a repair and carry a usable signature, 14 passed first try
+and carry none, 10 failed, 6 distinct failure signatures, and every one of them embeds its own entry point.
+
+`AssertionError|assert dog_age(N) == N` can only ever be produced by a task about dogs. That is not a bug to
+patch, it is the structure of the key. A coarser key, for example the exception class plus operand types,
+would collide more often, but the hint it retrieves then says almost nothing, and the earlier measurement of
+generic lessons was a null with a 10-point loss in one arm.
+
+Verdict: error-grounded hint transfer is parked. It needs either a store of hundreds of verified cases with
+a semantic key and a learned retrieval step, or it needs to stay parked. String keys on assert shapes are not
+a memory, they are an index of one task each.
+
+One incidental measurement worth keeping: identical code scored 13/20 on tasks 0-20 and 17/20 on tasks 20-40
+of the same family. Twenty-task blocks differ by twenty points in difficulty, which is the quantitative case
+for the evaluation bank.
