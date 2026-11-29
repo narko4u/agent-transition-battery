@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "count_char_position",
  "spec": "Write a function to count the number of characters in a string that occur at the same position in the string as in the English alphabet (case insensitive).\n\nDefine the function as `count_char_position`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "1f6cfd3291c22b71",
  "test_digest": "6f05fc089ff6b996",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_char_position  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_char_position(\"xbcefg\") == 2\n        assert count_char_position(\"ABcED\") == 3\n        assert count_char_position(\"AbgdeF\") == 5\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

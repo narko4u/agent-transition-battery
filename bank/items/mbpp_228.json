@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "all_Bits_Set_In_The_Given_Range",
  "spec": "Write a python function to check whether all the bits are unset in the given range or not.\n\nDefine the function as `all_Bits_Set_In_The_Given_Range`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "781d6eb7cdbd408d",
  "test_digest": "eec73f28cbc62628",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import all_Bits_Set_In_The_Given_Range  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert all_Bits_Set_In_The_Given_Range(4,1,2) == True\n        assert all_Bits_Set_In_The_Given_Range(17,2,4) == True\n        assert all_Bits_Set_In_The_Given_Range(39,4,6) == False\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

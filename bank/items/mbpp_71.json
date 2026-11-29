@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "comb_sort",
  "spec": "Write a function to sort a list of elements.\n\nDefine the function as `comb_sort`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "718dab7cf63686f1",
  "test_digest": "1975729e1ff119b7",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import comb_sort  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert comb_sort([5, 15, 37, 25, 79]) == [5, 15, 25, 37, 79]\n        assert comb_sort([41, 32, 15, 19, 22]) == [15, 19, 22, 32, 41]\n        assert comb_sort([99, 15, 13, 47]) == [13, 15, 47, 99]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

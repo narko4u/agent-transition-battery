@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "multiply_num",
  "spec": "Write a function to multiply all the numbers in a list and divide with the length of the list.\n\nDefine the function as `multiply_num`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "5e2072cab306fc5d",
  "test_digest": "e7a4d6c249058d89",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import multiply_num  # noqa: F401\nimport math\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert math.isclose(multiply_num((8, 2, 3, -1, 7)), -67.2, rel_tol=0.001)\n        assert math.isclose(multiply_num((-10,-20,-30)), -2000.0, rel_tol=0.001)\n        assert math.isclose(multiply_num((19,15,18)), 1710.0, rel_tol=0.001)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

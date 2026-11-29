@@ -3,8 +3,8 @@
  "source": "families/text-basics",
  "entry": "initials",
  "spec": "Write initials(name) -> str.\nSplit the name on whitespace, take the first character of each part, uppercase it, join the\nletters with a full stop and end with a full stop. \"Ada Lovelace\" is \"A.L.\". An empty or\nwhitespace-only name returns \"\".",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "b0bf702a9c4f4a0a",
  "test_digest": "cd5c8e9fc1a56f33",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import initials\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(initials(\"Ada Lovelace\"), \"A.L.\")\n        self.assertEqual(initials(\"grace brewster hopper\"), \"G.B.H.\")\n        self.assertEqual(initials(\"  \"), \"\")\n        self.assertEqual(initials(\"x\"), \"X.\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

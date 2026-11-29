@@ -55,14 +55,16 @@ def band_for(score):
 def seed_scores():
     """Measured seed outcomes per item, from the devpool sweep."""
     out = {}
-    p = Path('/home/vault/work/seed-scores-devpool.json')
-    if not p.exists():
-        return out
-    data = json.loads(p.read_text())
-    for item_id, rec in (data.get('results') or {}).items():
-        if isinstance(rec, dict):
-            # dense score where the sweep recorded one, because a binary pass hides partial credit
-            out[item_id] = float(rec.get('score', 1.0 if rec.get('pass') else 0.0))
+    for path in ('/home/vault/work/seed-scores-devpool.json',
+                 '/home/vault/work/bank-unbanded-scores.json'):
+        p = Path(path)
+        if not p.exists():
+            continue
+        data = json.loads(p.read_text())
+        for item_id, rec in (data.get('results') or {}).items():
+            if isinstance(rec, dict):
+                # dense score where the sweep recorded one, because a binary pass hides partial credit
+                out[item_id] = float(rec.get('score', 1.0 if rec.get('pass') else 0.0))
     for name in ('p004r-hold60.json', 'p003-hold60.json', 'local-4b-hold60.json'):
         q = ROOT / 'runs' / name
         if not q.exists():

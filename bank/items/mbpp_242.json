@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "count_charac",
  "spec": "Write a function to count the total number of characters in a string.\n\nDefine the function as `count_charac`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "5a95fba403509015",
  "test_digest": "ab53689eb52e2ac5",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import count_charac  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert count_charac(\"python programming\")==18\n        assert count_charac(\"language\")==8\n        assert count_charac(\"words\")==5\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

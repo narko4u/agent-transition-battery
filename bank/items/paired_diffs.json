@@ -3,8 +3,8 @@
  "source": "families/list-basics",
  "entry": "paired_diffs",
  "spec": "Write paired_diffs(nums) -> list. Return the difference between each value and the one before it.\nThe result is one shorter than the input, and empty when the input has fewer than two values.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "d87ac943e3c616d0",
  "test_digest": "eb6e8bbd9b5bce80",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import paired_diffs\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(paired_diffs([1, 4, 9, 16]), [3, 5, 7])\n        self.assertEqual(paired_diffs([5]), [])\n        self.assertEqual(paired_diffs([]), [])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

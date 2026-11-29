@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "find_Rotations",
  "spec": "Write a python function to find the minimum number of rotations (greater than 0) required to get the same string.\n\nDefine the function as `find_Rotations`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "9780551a1dba8420",
  "test_digest": "6a5a83f483d0877e",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_Rotations  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_Rotations(\"aaaa\") == 1\n        assert find_Rotations(\"ab\") == 2\n        assert find_Rotations(\"abc\") == 3\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

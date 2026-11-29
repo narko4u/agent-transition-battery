@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "is_undulating",
  "spec": "Write a function to check whether the given number is undulating or not.\n\nDefine the function as `is_undulating`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "41f0b93efab3a9a6",
  "test_digest": "49c7abb9e0ab0657",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import is_undulating  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert is_undulating(1212121) == True\n        assert is_undulating(1991) == False\n        assert is_undulating(121) == True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

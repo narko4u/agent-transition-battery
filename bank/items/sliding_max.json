@@ -3,8 +3,8 @@
  "source": "families/list-basics",
  "entry": "sliding_max",
  "spec": "Write sliding_max(nums, k) -> list. For each window of k consecutive values return the largest.\nRaise ValueError when k is not positive or larger than the list.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "0336e835643ed826",
  "test_digest": "edb11c3618b1e47a",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import sliding_max\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(sliding_max([1, 3, 2, 5, 4], 2), [3, 3, 5, 5])\n        self.assertEqual(sliding_max([5], 1), [5])\n        with self.assertRaises(ValueError):\n            sliding_max([1, 2], 3)\n        with self.assertRaises(ValueError):\n            sliding_max([1, 2], 0)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

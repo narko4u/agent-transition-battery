@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "list_to_float",
  "spec": "Write a function to convert all possible convertible elements in a list of lists to floats.\n\nDefine the function as `list_to_float`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "hard",
+ "seed_score": 0.0,
  "digest": "d41413a456edad47",
  "test_digest": "fc158d792d48efdc",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import list_to_float  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert list_to_float( [(\"3\", \"4\"), (\"1\", \"26.45\"), (\"7.32\", \"8\"), (\"4\", \"8\")] ) == [(3.0, 4.0), (1.0, 26.45), (7.32, 8.0), (4.0, 8.0)]\n        assert list_to_float( [(\"4\", \"4\"), (\"2\", \"27\"), (\"4.12\", \"9\"), (\"7\", \"11\")] ) == [(4.0, 4.0), (2.0, 27.0), (4.12, 9.0), (7.0, 11.0)]\n        assert list_to_float( [(\"6\", \"78\"), (\"5\", \"26.45\"), (\"1.33\", \"4\"), (\"82\", \"13\")] ) == [(6.0, 78.0), (5.0, 26.45), (1.33, 4.0), (82.0, 13.0)]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

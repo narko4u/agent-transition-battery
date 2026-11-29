@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "text_lowercase_underscore",
  "spec": "Write a function to that returns true if the input string contains sequences of lowercase letters joined with an underscore and false otherwise.\n\nDefine the function as `text_lowercase_underscore`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "4c1222125e067baa",
  "test_digest": "4ce3cb53ace1e59d",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import text_lowercase_underscore  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert text_lowercase_underscore(\"aab_cbbbc\")==(True)\n        assert text_lowercase_underscore(\"aab_Abbbc\")==(False)\n        assert text_lowercase_underscore(\"Aaab_abbbc\")==(False)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

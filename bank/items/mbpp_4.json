@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "heap_queue_largest",
  "spec": "Write a function to find the n largest integers from a given list of numbers, returned in descending order.\n\nDefine the function as `heap_queue_largest`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "793cb409a83f603c",
  "test_digest": "5f9536278067221a",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import heap_queue_largest  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert heap_queue_largest( [25, 35, 22, 85, 14, 65, 75, 22, 58],3)==[85, 75, 65]\n        assert heap_queue_largest( [25, 35, 22, 85, 14, 65, 75, 22, 58],2)==[85, 75]\n        assert heap_queue_largest( [25, 35, 22, 85, 14, 65, 75, 22, 58],5)==[85, 75, 65, 58, 35]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

@@ -3,8 +3,8 @@
  "source": "families/python-basics",
  "entry": "top_k",
  "spec": "Write top_k(nums, k) -> list.\nReturn the k largest numbers in descending order. k <= 0 returns []. If k exceeds the length,\nreturn every number sorted descending.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "af1df7044f24ae2c",
  "test_digest": "92815176a0b5a16d",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import top_k\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(top_k([3,1,4,1,5], 2), [5, 4])\n        self.assertEqual(top_k([1,2], 5), [2, 1])\n        self.assertEqual(top_k([1,2], 0), [])\n        self.assertEqual(top_k([], 3), [])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

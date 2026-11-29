@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "replace_blank",
  "spec": "Write a function that takes in a string and character, replaces blank spaces in the string with the character, and returns the string.\n\nDefine the function as `replace_blank`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "360ea626a67c1063",
  "test_digest": "51ba016a41a63b0f",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import replace_blank  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert replace_blank(\"hello people\",'@')==(\"hello@people\")\n        assert replace_blank(\"python program language\",'$')==(\"python$program$language\")\n        assert replace_blank(\"blank space\",\"-\")==(\"blank-space\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

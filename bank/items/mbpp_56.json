@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "rev",
  "spec": "Write a python function to check if a given number is one less than twice its reverse.\n\nDefine the function as `rev`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "hard",
+ "seed_score": 0.0,
  "digest": "a9dbc8bc0876b9d1",
  "test_digest": "cc5da7c7205314d5",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import rev  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert check(70) == False\n        assert check(23) == False\n        assert check(73) == True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

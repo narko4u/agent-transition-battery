@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "power",
  "spec": "Write a function to calculate the value of 'a' to the power 'b'.\n\nDefine the function as `power`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "1eae89d453d40f0d",
  "test_digest": "33c96d5616d834d1",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import power  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert power(3,4) == 81\n        assert power(2,3) == 8\n        assert power(5,5) == 3125\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

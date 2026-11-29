@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "smallest_num",
  "spec": "Write a python function to find smallest number in a list.\n\nDefine the function as `smallest_num`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "44164f4ef2853c10",
  "test_digest": "7d54957ab643676c",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import smallest_num  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert smallest_num([10, 20, 1, 45, 99]) == 1\n        assert smallest_num([1, 2, 3]) == 1\n        assert smallest_num([45, 46, 50, 60]) == 45\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

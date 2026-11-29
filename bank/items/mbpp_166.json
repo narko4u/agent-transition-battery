@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "find_even_pair",
  "spec": "Write a function that counts the number of pairs of integers in a list that xor to an even number.\n\nDefine the function as `find_even_pair`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "a391d50ac0dc0508",
  "test_digest": "85f4c95d0bb7c611",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_even_pair  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert find_even_pair([5, 4, 7, 2, 1]) == 4\n        assert find_even_pair([7, 2, 8, 1, 0, 5, 11]) == 9\n        assert find_even_pair([1, 2, 3]) == 1\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

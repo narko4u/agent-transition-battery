@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "is_Sum_Of_Powers_Of_Two",
  "spec": "Write a python function to check whether the given number can be represented as sum of non-zero powers of 2 or not.\n\nDefine the function as `is_Sum_Of_Powers_Of_Two`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "0467e86a746e633f",
  "test_digest": "22c762732596255d",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import is_Sum_Of_Powers_Of_Two  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert is_Sum_Of_Powers_Of_Two(10) == True\n        assert is_Sum_Of_Powers_Of_Two(7) == False\n        assert is_Sum_Of_Powers_Of_Two(14) == True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

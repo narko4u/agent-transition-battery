@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "recursive_list_sum",
  "spec": "Write a function to flatten a list and sum all of its elements.\n\nDefine the function as `recursive_list_sum`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "1145867d96b0a6d6",
  "test_digest": "819d254666cc6ff4",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import recursive_list_sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert recursive_list_sum(([1, 2, [3,4],[5,6]]))==21\n        assert recursive_list_sum(([7, 10, [15,14],[19,41]]))==106\n        assert recursive_list_sum(([10, 20, [30,40],[50,60]]))==210\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

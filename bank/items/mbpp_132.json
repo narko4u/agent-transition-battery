@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "tup_string",
  "spec": "Write a function to convert a tuple to a string.\n\nDefine the function as `tup_string`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "a930ef726d0f753f",
  "test_digest": "9e7976d6303d8abb",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import tup_string  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert tup_string(('e', 'x', 'e', 'r', 'c', 'i', 's', 'e', 's'))==(\"exercises\")\n        assert tup_string(('p','y','t','h','o','n'))==(\"python\")\n        assert tup_string(('p','r','o','g','r','a','m'))==(\"program\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

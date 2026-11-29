@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "tuple_to_int",
  "spec": "Write a function to convert a given tuple of positive integers into a single integer.\n\nDefine the function as `tuple_to_int`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "08f06dd1593fdd75",
  "test_digest": "03e83040eecac26f",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import tuple_to_int  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert tuple_to_int((1,2,3))==123\n        assert tuple_to_int((4,5,6))==456\n        assert tuple_to_int((5,6,7))==567\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

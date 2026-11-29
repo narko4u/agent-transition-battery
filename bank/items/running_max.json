@@ -3,8 +3,8 @@
  "source": "families/list-basics",
  "entry": "running_max",
  "spec": "Write running_max(nums) -> list. Each element is the largest value seen so far. Empty input gives\nan empty list.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "30f3dc20b79d72fe",
  "test_digest": "d2549ec92655c2cf",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import running_max\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(running_max([1, 3, 2, 5]), [1, 3, 3, 5])\n        self.assertEqual(running_max([-1, -5]), [-1, -1])\n        self.assertEqual(running_max([]), [])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

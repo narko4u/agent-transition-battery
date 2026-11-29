@@ -3,8 +3,8 @@
  "source": "families/text-basics",
  "entry": "wrap_text",
  "spec": "Write wrap_text(text, width) -> list of strings.\nBreak the text into lines of at most width characters at spaces. Never split a word. A word\nlonger than width goes on its own line. Collapse runs of spaces to one. Empty or whitespace\ntext returns [].",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "c9e061e5d2674dea",
  "test_digest": "465227cc0ed8ba2d",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import wrap_text\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(wrap_text(\"the quick brown fox\", 10), ['the quick', 'brown fox'])\n        self.assertEqual(wrap_text(\"a bb ccc\", 3), ['a', 'bb', 'ccc'])\n        self.assertEqual(wrap_text(\"   \", 5), [])\n        self.assertEqual(wrap_text(\"abcdef\", 3), ['abcdef'])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

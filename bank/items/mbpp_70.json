@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "find_equal_tuple",
  "spec": "Write a function to find whether all the given tuples have equal length or not.\n\nDefine the function as `find_equal_tuple`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "hard",
+ "seed_score": 0.0,
  "digest": "daf8ee95adca1b1a",
  "test_digest": "a0cf5132a6496178",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import find_equal_tuple  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert get_equal([(11, 22, 33), (44, 55, 66)]) == True\n        assert get_equal([(1, 2, 3), (4, 5, 6, 7)]) == False\n        assert get_equal([(1, 2), (3, 4)]) == True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

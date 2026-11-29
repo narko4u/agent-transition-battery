@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "pancake_sort",
  "spec": "Write a function to sort a list of elements.\n\nDefine the function as `pancake_sort`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "d61849f9606c54fc",
  "test_digest": "5b177be2b82fde92",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import pancake_sort  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert pancake_sort([15, 79, 25, 38, 69]) == [15, 25, 38, 69, 79]\n        assert pancake_sort([98, 12, 54, 36, 85]) == [12, 36, 54, 85, 98]\n        assert pancake_sort([41, 42, 32, 12, 23]) == [12, 23, 32, 41, 42]\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

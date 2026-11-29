@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "tetrahedral_number",
  "spec": "Write a function to find the nth tetrahedral number.\n\nDefine the function as `tetrahedral_number`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "f9bfdf1b6247459d",
  "test_digest": "818ba2d6f999c5d4",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import tetrahedral_number  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert tetrahedral_number(5) == 35\n        assert tetrahedral_number(6) == 56\n        assert tetrahedral_number(7) == 84\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

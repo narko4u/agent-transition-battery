@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "odd_values_string",
  "spec": "Write a python function to remove the characters which have odd index values of a given string.\n\nDefine the function as `odd_values_string`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "cbefac971f9164a7",
  "test_digest": "d8ac85c8697f8525",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import odd_values_string  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert odd_values_string('abcdef') == 'ace'\n        assert odd_values_string('python') == 'pto'\n        assert odd_values_string('data') == 'dt'\n        assert odd_values_string('lambs') == 'lms'\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

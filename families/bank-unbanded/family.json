@@ -1,0 +1,1097 @@
+{
+ "name": "unbanded",
+ "tasks": [
+  {
+   "id": "slugify",
+   "entry": "slugify",
+   "spec": "Write slugify(text) -> str.\nLowercase. Replace every run of characters that are not ASCII letters or digits with a single\nhyphen. Strip leading and trailing hyphens. Return \"\" when nothing remains.",
+   "tests": "tests/test_slugify.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "parse_duration",
+   "entry": "parse_duration",
+   "spec": "Write parse_duration(text) -> int seconds.\nAccept an optional sequence of <int><unit> where unit is h, m or s, in that order, each at most\nonce. \"1h30m45s\" is 5445. \"90s\" is 90. \"2m\" is 120. An empty string is 0. Any other form,\nincluding a bad unit or a repeated unit, raises ValueError.",
+   "tests": "tests/test_parse_duration.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "chunk",
+   "entry": "chunk",
+   "spec": "Write chunk(seq, n) -> list of lists.\nSplit seq into consecutive lists of length n, the last one shorter if needed. n must be a\npositive int, otherwise raise ValueError. chunk([], 3) is [].",
+   "tests": "tests/test_chunk.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "clamp",
+   "entry": "clamp",
+   "spec": "Write clamp(x, lo, hi) -> number.\nReturn x limited to the inclusive range [lo, hi]. Raise ValueError when lo > hi.",
+   "tests": "tests/test_clamp.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "median",
+   "entry": "median",
+   "spec": "Write median(nums) -> float.\nReturn the median of a non-empty sequence of numbers. An even length returns the mean of the two\nmiddle values as a float. An empty sequence raises ValueError.",
+   "tests": "tests/test_median.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "dedupe",
+   "entry": "dedupe",
+   "spec": "Write dedupe(items) -> list.\nKeep the first occurrence of each item, preserving order. Works for unhashable items too, so\nuse equality rather than a set.",
+   "tests": "tests/test_dedupe.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "rotate",
+   "entry": "rotate",
+   "spec": "Write rotate(items, k) -> list.\nRotate the sequence right by k places. A negative k rotates left. k may exceed the length.\nAn empty sequence returns [].",
+   "tests": "tests/test_rotate.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "is_palindrome",
+   "entry": "is_palindrome",
+   "spec": "Write is_palindrome(text) -> bool.\nIgnore case and every character that is not an ASCII letter or digit. An empty result is True.",
+   "tests": "tests/test_is_palindrome.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "human_bytes",
+   "entry": "human_bytes",
+   "spec": "Write human_bytes(n) -> str.\nBelow 1000 return \"<n> B\". Otherwise use KB, MB or GB at 1000 steps, one decimal place, and drop\na trailing \".0\". 1000 is \"1 KB\". 1500 is \"1.5 KB\". 1000000 is \"1 MB\".",
+   "tests": "tests/test_human_bytes.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "parse_query",
+   "entry": "parse_query",
+   "spec": "Write parse_query(qs) -> dict.\nSplit on \"&\", then on the first \"=\". A missing value is \"\". A repeated key keeps the last value.\nA plus becomes a space. An empty string returns {}.",
+   "tests": "tests/test_parse_query.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "format_cents",
+   "entry": "format_cents",
+   "spec": "Write format_cents(c) -> str.\nFormat an integer number of cents as dollars with two decimals and commas in the whole part.\n123456 is \"$1,234.56\". Zero is \"$0.00\". A negative value puts the minus before the dollar sign:\n-123 is \"-$1.23\".",
+   "tests": "tests/test_format_cents.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "merge_intervals",
+   "entry": "merge_intervals",
+   "spec": "Write merge_intervals(intervals) -> list.\nEach interval is a two-item sequence [start, end] with start <= end. Merge overlapping and\ntouching intervals and return them sorted by start. [[1,3],[2,6],[8,10]] gives [[1,6],[8,10]].\n[[1,2],[2,3]] gives [[1,3]]. An empty list gives [].",
+   "tests": "tests/test_merge_intervals.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "word_freq",
+   "entry": "word_freq",
+   "spec": "Write word_freq(text, n) -> list of (word, count).\nLowercase the text and split on every run of characters that are not ASCII letters. Ignore\nempty strings. Sort by count descending, then word ascending. Return at most n pairs. n <= 0\nreturns [].",
+   "tests": "tests/test_word_freq.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "rle_encode",
+   "entry": "rle_encode",
+   "spec": "Write rle_encode(s) -> str.\nRun-length encode: each run of one character becomes the character followed by its decimal\ncount, including runs of length one. \"aaabb\" is \"a3b2\". \"\" is \"\".",
+   "tests": "tests/test_rle_encode.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "rle_decode",
+   "entry": "rle_decode",
+   "spec": "Write rle_decode(s) -> str.\nInverse of rle_encode. A letter followed by a positive decimal count repeats the letter that\nmany times. \"a3b2\" is \"aaabb\". \"\" is \"\". A malformed string, including a missing count or a\ncount of zero, raises ValueError.",
+   "tests": "tests/test_rle_decode.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "top_k",
+   "entry": "top_k",
+   "spec": "Write top_k(nums, k) -> list.\nReturn the k largest numbers in descending order. k <= 0 returns []. If k exceeds the length,\nreturn every number sorted descending.",
+   "tests": "tests/test_top_k.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_2",
+   "entry": "similar_elements",
+   "spec": "Write a function to find the shared elements from the given two lists.\n\nDefine the function as `similar_elements`.",
+   "tests": "tests/test_mbpp_2.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_3",
+   "entry": "is_not_prime",
+   "spec": "Write a python function to identify non-prime numbers.\n\nDefine the function as `is_not_prime`.",
+   "tests": "tests/test_mbpp_3.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_4",
+   "entry": "heap_queue_largest",
+   "spec": "Write a function to find the n largest integers from a given list of numbers, returned in descending order.\n\nDefine the function as `heap_queue_largest`.",
+   "tests": "tests/test_mbpp_4.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_6",
+   "entry": "is_Power_Of_Two",
+   "spec": "Write a python function to check whether the two numbers differ at one bit position only or not.\n\nDefine the function as `is_Power_Of_Two`.",
+   "tests": "tests/test_mbpp_6.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_7",
+   "entry": "find_char_long",
+   "spec": "Write a function to find all words which are at least 4 characters long in a string.\n\nDefine the function as `find_char_long`.",
+   "tests": "tests/test_mbpp_7.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_8",
+   "entry": "square_nums",
+   "spec": "Write a function to find squares of individual elements in a list.\n\nDefine the function as `square_nums`.",
+   "tests": "tests/test_mbpp_8.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_9",
+   "entry": "find_Rotations",
+   "spec": "Write a python function to find the minimum number of rotations (greater than 0) required to get the same string.\n\nDefine the function as `find_Rotations`.",
+   "tests": "tests/test_mbpp_9.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_11",
+   "entry": "remove_Occ",
+   "spec": "Write a python function to remove first and last occurrence of a given character from the string.\n\nDefine the function as `remove_Occ`.",
+   "tests": "tests/test_mbpp_11.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_12",
+   "entry": "sort_matrix",
+   "spec": "Write a function to sort a given matrix in ascending order according to the sum of its rows.\n\nDefine the function as `sort_matrix`.",
+   "tests": "tests/test_mbpp_12.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_14",
+   "entry": "find_Volume",
+   "spec": "Write a python function to find the volume of a triangular prism.\n\nDefine the function as `find_Volume`.",
+   "tests": "tests/test_mbpp_14.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_16",
+   "entry": "text_lowercase_underscore",
+   "spec": "Write a function to that returns true if the input string contains sequences of lowercase letters joined with an underscore and false otherwise.\n\nDefine the function as `text_lowercase_underscore`.",
+   "tests": "tests/test_mbpp_16.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_17",
+   "entry": "square_perimeter",
+   "spec": "Write a function that returns the perimeter of a square given its side length as input.\n\nDefine the function as `square_perimeter`.",
+   "tests": "tests/test_mbpp_17.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_18",
+   "entry": "str_to_list",
+   "spec": "Write a function to remove characters from the first string which are present in the second string.\n\nDefine the function as `str_to_list`.",
+   "tests": "tests/test_mbpp_18.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_19",
+   "entry": "test_duplicate",
+   "spec": "Write a function to find whether a given array of integers contains any duplicate element.\n\nDefine the function as `test_duplicate`.",
+   "tests": "tests/test_mbpp_19.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_20",
+   "entry": "is_woodall",
+   "spec": "Write a function to check if the given number is woodball or not.\n\nDefine the function as `is_woodall`.",
+   "tests": "tests/test_mbpp_20.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_56",
+   "entry": "rev",
+   "spec": "Write a python function to check if a given number is one less than twice its reverse.\n\nDefine the function as `rev`.",
+   "tests": "tests/test_mbpp_56.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_57",
+   "entry": "find_Max_Num",
+   "spec": "Write a python function to find the largest number that can be formed with the given list of digits.\n\nDefine the function as `find_Max_Num`.",
+   "tests": "tests/test_mbpp_57.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_58",
+   "entry": "opposite_Signs",
+   "spec": "Write a python function to check whether the given two integers have opposite sign or not.\n\nDefine the function as `opposite_Signs`.",
+   "tests": "tests/test_mbpp_58.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_59",
+   "entry": "is_octagonal",
+   "spec": "Write a function to find the nth octagonal number.\n\nDefine the function as `is_octagonal`.",
+   "tests": "tests/test_mbpp_59.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_61",
+   "entry": "count_Substrings",
+   "spec": "Write a python function to count the number of substrings with the sum of digits equal to their length.\n\nDefine the function as `count_Substrings`.",
+   "tests": "tests/test_mbpp_61.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_62",
+   "entry": "smallest_num",
+   "spec": "Write a python function to find smallest number in a list.\n\nDefine the function as `smallest_num`.",
+   "tests": "tests/test_mbpp_62.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_63",
+   "entry": "max_difference",
+   "spec": "Write a function to find the maximum difference between available pairs in the given tuple list.\n\nDefine the function as `max_difference`.",
+   "tests": "tests/test_mbpp_63.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_64",
+   "entry": "subject_marks",
+   "spec": "Write a function to sort a list of tuples using the second value of each tuple.\n\nDefine the function as `subject_marks`.",
+   "tests": "tests/test_mbpp_64.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_65",
+   "entry": "recursive_list_sum",
+   "spec": "Write a function to flatten a list and sum all of its elements.\n\nDefine the function as `recursive_list_sum`.",
+   "tests": "tests/test_mbpp_65.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_66",
+   "entry": "pos_count",
+   "spec": "Write a python function to count the number of positive numbers in a list.\n\nDefine the function as `pos_count`.",
+   "tests": "tests/test_mbpp_66.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_67",
+   "entry": "bell_number",
+   "spec": "Write a function to find the number of ways to partition a set of Bell numbers.\n\nDefine the function as `bell_number`.",
+   "tests": "tests/test_mbpp_67.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_68",
+   "entry": "is_Monotonic",
+   "spec": "Write a python function to check whether the given array is monotonic or not.\n\nDefine the function as `is_Monotonic`.",
+   "tests": "tests/test_mbpp_68.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_69",
+   "entry": "is_sublist",
+   "spec": "Write a function to check whether a list contains the given sublist or not.\n\nDefine the function as `is_sublist`.",
+   "tests": "tests/test_mbpp_69.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_70",
+   "entry": "find_equal_tuple",
+   "spec": "Write a function to find whether all the given tuples have equal length or not.\n\nDefine the function as `find_equal_tuple`.",
+   "tests": "tests/test_mbpp_70.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_71",
+   "entry": "comb_sort",
+   "spec": "Write a function to sort a list of elements.\n\nDefine the function as `comb_sort`.",
+   "tests": "tests/test_mbpp_71.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_72",
+   "entry": "dif_Square",
+   "spec": "Write a python function to check whether the given number can be represented as the difference of two squares or not.\n\nDefine the function as `dif_Square`.",
+   "tests": "tests/test_mbpp_72.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_74",
+   "entry": "is_samepatterns",
+   "spec": "Write a function to check whether it follows the sequence given in the patterns array.\n\nDefine the function as `is_samepatterns`.",
+   "tests": "tests/test_mbpp_74.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_75",
+   "entry": "find_tuples",
+   "spec": "Write a function to find tuples which have all elements divisible by k from the given list of tuples.\n\nDefine the function as `find_tuples`.",
+   "tests": "tests/test_mbpp_75.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_77",
+   "entry": "is_Diff",
+   "spec": "Write a python function to find whether a number is divisible by 11.\n\nDefine the function as `is_Diff`.",
+   "tests": "tests/test_mbpp_77.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_79",
+   "entry": "word_len",
+   "spec": "Write a python function to check whether the length of the word is odd or not.\n\nDefine the function as `word_len`.",
+   "tests": "tests/test_mbpp_79.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_80",
+   "entry": "tetrahedral_number",
+   "spec": "Write a function to find the nth tetrahedral number.\n\nDefine the function as `tetrahedral_number`.",
+   "tests": "tests/test_mbpp_80.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_82",
+   "entry": "volume_sphere",
+   "spec": "Write a function to find the volume of a sphere.\n\nDefine the function as `volume_sphere`.",
+   "tests": "tests/test_mbpp_82.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_83",
+   "entry": "get_Char",
+   "spec": "Write a python function to find the character made by adding the ASCII value of all the characters of the given string modulo 26.\n\nDefine the function as `get_Char`.",
+   "tests": "tests/test_mbpp_83.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_84",
+   "entry": "sequence",
+   "spec": "Write a function to find the nth number in the newman conway sequence.\n\nDefine the function as `sequence`.",
+   "tests": "tests/test_mbpp_84.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_85",
+   "entry": "surfacearea_sphere",
+   "spec": "Write a function to find the surface area of a sphere.\n\nDefine the function as `surfacearea_sphere`.",
+   "tests": "tests/test_mbpp_85.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_86",
+   "entry": "centered_hexagonal_number",
+   "spec": "Write a function to find nth centered hexagonal number.\n\nDefine the function as `centered_hexagonal_number`.",
+   "tests": "tests/test_mbpp_86.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_87",
+   "entry": "merge_dictionaries_three",
+   "spec": "Write a function to merge three dictionaries into a single dictionary.\n\nDefine the function as `merge_dictionaries_three`.",
+   "tests": "tests/test_mbpp_87.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_88",
+   "entry": "freq_count",
+   "spec": "Write a function to get the frequency of all the elements in a list, returned as a dictionary.\n\nDefine the function as `freq_count`.",
+   "tests": "tests/test_mbpp_88.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_89",
+   "entry": "closest_num",
+   "spec": "Write a function to find the closest smaller number than n.\n\nDefine the function as `closest_num`.",
+   "tests": "tests/test_mbpp_89.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_90",
+   "entry": "len_log",
+   "spec": "Write a python function to find the length of the longest word.\n\nDefine the function as `len_log`.",
+   "tests": "tests/test_mbpp_90.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_91",
+   "entry": "find_substring",
+   "spec": "Write a function to check if a string is present as a substring in a given list of string values.\n\nDefine the function as `find_substring`.",
+   "tests": "tests/test_mbpp_91.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_92",
+   "entry": "is_undulating",
+   "spec": "Write a function to check whether the given number is undulating or not.\n\nDefine the function as `is_undulating`.",
+   "tests": "tests/test_mbpp_92.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_93",
+   "entry": "power",
+   "spec": "Write a function to calculate the value of 'a' to the power 'b'.\n\nDefine the function as `power`.",
+   "tests": "tests/test_mbpp_93.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_94",
+   "entry": "index_minimum",
+   "spec": "Given a list of tuples, write a function that returns the first value of the tuple with the smallest second value.\n\nDefine the function as `index_minimum`.",
+   "tests": "tests/test_mbpp_94.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_95",
+   "entry": "Find_Min_Length",
+   "spec": "Write a python function to find the length of the smallest list in a list of lists.\n\nDefine the function as `Find_Min_Length`.",
+   "tests": "tests/test_mbpp_95.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_96",
+   "entry": "divisor",
+   "spec": "Write a python function to find the number of divisors of a given integer.\n\nDefine the function as `divisor`.",
+   "tests": "tests/test_mbpp_96.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_97",
+   "entry": "frequency_lists",
+   "spec": "Write a function to find frequency of each element in a flattened list of lists, returned in a dictionary.\n\nDefine the function as `frequency_lists`.",
+   "tests": "tests/test_mbpp_97.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_98",
+   "entry": "multiply_num",
+   "spec": "Write a function to multiply all the numbers in a list and divide with the length of the list.\n\nDefine the function as `multiply_num`.",
+   "tests": "tests/test_mbpp_98.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_99",
+   "entry": "decimal_to_binary",
+   "spec": "Write a function to convert the given decimal number to its binary equivalent, represented as a string with no leading zeros.\n\nDefine the function as `decimal_to_binary`.",
+   "tests": "tests/test_mbpp_99.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_100",
+   "entry": "next_smallest_palindrome",
+   "spec": "Write a function to find the next smallest palindrome of a specified integer, returned as an integer.\n\nDefine the function as `next_smallest_palindrome`.",
+   "tests": "tests/test_mbpp_100.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_101",
+   "entry": "kth_element",
+   "spec": "Write a function to find the kth element in the given array using 1-based indexing.\n\nDefine the function as `kth_element`.",
+   "tests": "tests/test_mbpp_101.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_102",
+   "entry": "snake_to_camel",
+   "spec": "Write a function to convert a snake case string to camel case string.\n\nDefine the function as `snake_to_camel`.",
+   "tests": "tests/test_mbpp_102.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_103",
+   "entry": "eulerian_num",
+   "spec": "Write a function to find the Eulerian number a(n, m).\n\nDefine the function as `eulerian_num`.",
+   "tests": "tests/test_mbpp_103.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_104",
+   "entry": "sort_sublists",
+   "spec": "Write a function to sort each sublist of strings in a given list of lists.\n\nDefine the function as `sort_sublists`.",
+   "tests": "tests/test_mbpp_104.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_105",
+   "entry": "count",
+   "spec": "Write a python function to count true booleans in the given list.\n\nDefine the function as `count`.",
+   "tests": "tests/test_mbpp_105.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_106",
+   "entry": "add_lists",
+   "spec": "Write a function to append the given list to the given tuples.\n\nDefine the function as `add_lists`.",
+   "tests": "tests/test_mbpp_106.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_108",
+   "entry": "merge_sorted_list",
+   "spec": "Write a function to merge three lists into a single sorted list.\n\nDefine the function as `merge_sorted_list`.",
+   "tests": "tests/test_mbpp_108.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_109",
+   "entry": "odd_Equivalent",
+   "spec": "Write a python function to find the number of numbers with an odd value when rotating a binary string the given number of times.\n\nDefine the function as `odd_Equivalent`.",
+   "tests": "tests/test_mbpp_109.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_111",
+   "entry": "common_in_nested_lists",
+   "spec": "Write a function to find the common elements in given nested lists.\n\nDefine the function as `common_in_nested_lists`.",
+   "tests": "tests/test_mbpp_111.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_113",
+   "entry": "check_integer",
+   "spec": "Write a function to check if a string represents an integer or not.\n\nDefine the function as `check_integer`.",
+   "tests": "tests/test_mbpp_113.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_115",
+   "entry": "empty_dit",
+   "spec": "Write a function to check whether all dictionaries in a list are empty or not.\n\nDefine the function as `empty_dit`.",
+   "tests": "tests/test_mbpp_115.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_116",
+   "entry": "tuple_to_int",
+   "spec": "Write a function to convert a given tuple of positive integers into a single integer.\n\nDefine the function as `tuple_to_int`.",
+   "tests": "tests/test_mbpp_116.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_117",
+   "entry": "list_to_float",
+   "spec": "Write a function to convert all possible convertible elements in a list of lists to floats.\n\nDefine the function as `list_to_float`.",
+   "tests": "tests/test_mbpp_117.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_118",
+   "entry": "string_to_list",
+   "spec": "Write a function to convert a string to a list of strings split on the space character.\n\nDefine the function as `string_to_list`.",
+   "tests": "tests/test_mbpp_118.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_119",
+   "entry": "search",
+   "spec": "Write a python function to find the element that appears only once in a sorted array.\n\nDefine the function as `search`.",
+   "tests": "tests/test_mbpp_119.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_120",
+   "entry": "max_product_tuple",
+   "spec": "Write a function to find the maximum absolute product between numbers in pairs of tuples within a given list.\n\nDefine the function as `max_product_tuple`.",
+   "tests": "tests/test_mbpp_120.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_123",
+   "entry": "amicable_numbers_sum",
+   "spec": "Write a function to sum all amicable numbers from 1 to a specified number.\n\nDefine the function as `amicable_numbers_sum`.",
+   "tests": "tests/test_mbpp_123.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_124",
+   "entry": "angle_complex",
+   "spec": "Write a function to get the angle of a complex number.\n\nDefine the function as `angle_complex`.",
+   "tests": "tests/test_mbpp_124.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_125",
+   "entry": "find_length",
+   "spec": "Write a function to find the maximum difference between the number of 0s and number of 1s in any sub-string of the given binary string.\n\nDefine the function as `find_length`.",
+   "tests": "tests/test_mbpp_125.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_126",
+   "entry": "sum",
+   "spec": "Write a python function to find the sum of common divisors of two given numbers.\n\nDefine the function as `sum`.",
+   "tests": "tests/test_mbpp_126.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_127",
+   "entry": "multiply_int",
+   "spec": "Write a function to multiply two integers.\n\nDefine the function as `multiply_int`.",
+   "tests": "tests/test_mbpp_127.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_128",
+   "entry": "long_words",
+   "spec": "Write a function to find words that are longer than n characters from a given list of words.\n\nDefine the function as `long_words`.",
+   "tests": "tests/test_mbpp_128.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_129",
+   "entry": "magic_square_test",
+   "spec": "Write a function to calculate whether the matrix is a magic square.\n\nDefine the function as `magic_square_test`.",
+   "tests": "tests/test_mbpp_129.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_130",
+   "entry": "max_occurrences",
+   "spec": "Write a function to find the item with maximum frequency in a given list.\n\nDefine the function as `max_occurrences`.",
+   "tests": "tests/test_mbpp_130.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_131",
+   "entry": "reverse_vowels",
+   "spec": "Write a python function to reverse only the vowels of a given string (where y is not a vowel).\n\nDefine the function as `reverse_vowels`.",
+   "tests": "tests/test_mbpp_131.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_132",
+   "entry": "tup_string",
+   "spec": "Write a function to convert a tuple to a string.\n\nDefine the function as `tup_string`.",
+   "tests": "tests/test_mbpp_132.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_133",
+   "entry": "sum_negativenum",
+   "spec": "Write a function to calculate the sum of the negative numbers of a given list of numbers.\n\nDefine the function as `sum_negativenum`.",
+   "tests": "tests/test_mbpp_133.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_135",
+   "entry": "hexagonal_num",
+   "spec": "Write a function to find the nth hexagonal number.\n\nDefine the function as `hexagonal_num`.",
+   "tests": "tests/test_mbpp_135.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_137",
+   "entry": "zero_count",
+   "spec": "Write a function to find the ratio of zeroes to non-zeroes in an array of integers.\n\nDefine the function as `zero_count`.",
+   "tests": "tests/test_mbpp_137.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_138",
+   "entry": "is_Sum_Of_Powers_Of_Two",
+   "spec": "Write a python function to check whether the given number can be represented as sum of non-zero powers of 2 or not.\n\nDefine the function as `is_Sum_Of_Powers_Of_Two`.",
+   "tests": "tests/test_mbpp_138.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_139",
+   "entry": "circle_circumference",
+   "spec": "Write a function to find the circumference of a circle.\n\nDefine the function as `circle_circumference`.",
+   "tests": "tests/test_mbpp_139.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_140",
+   "entry": "extract_singly",
+   "spec": "Write a function to flatten the list of lists into a single set of numbers.\n\nDefine the function as `extract_singly`.",
+   "tests": "tests/test_mbpp_140.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_141",
+   "entry": "pancake_sort",
+   "spec": "Write a function to sort a list of elements.\n\nDefine the function as `pancake_sort`.",
+   "tests": "tests/test_mbpp_141.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_142",
+   "entry": "count_samepair",
+   "spec": "Write a function to count number items that are identical in the same position of three given lists.\n\nDefine the function as `count_samepair`.",
+   "tests": "tests/test_mbpp_142.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_143",
+   "entry": "find_lists",
+   "spec": "Write a function to find number of lists present in the given tuple.\n\nDefine the function as `find_lists`.",
+   "tests": "tests/test_mbpp_143.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_145",
+   "entry": "max_Abs_Diff",
+   "spec": "Write a python function to find the maximum difference between any two elements in a given array.\n\nDefine the function as `max_Abs_Diff`.",
+   "tests": "tests/test_mbpp_145.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_160",
+   "entry": "find_solution",
+   "spec": "Write a function that returns integers x and y that satisfy ax + by = n as a tuple, or return None if no solution exists.\n\nDefine the function as `find_solution`.",
+   "tests": "tests/test_mbpp_160.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_161",
+   "entry": "remove_elements",
+   "spec": "Write a function to remove all elements from a given list present in another list.\n\nDefine the function as `remove_elements`.",
+   "tests": "tests/test_mbpp_161.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_162",
+   "entry": "sum_series",
+   "spec": "Write a function to calculate the sum (n - 2*i) from i=0 to n // 2, for instance n + (n-2) + (n-4)... (until n-x =< 0).\n\nDefine the function as `sum_series`.",
+   "tests": "tests/test_mbpp_162.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_163",
+   "entry": "area_polygon",
+   "spec": "Write a function to calculate the area of a regular polygon given the length and number of its sides.\n\nDefine the function as `area_polygon`.",
+   "tests": "tests/test_mbpp_163.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_164",
+   "entry": "div_sum",
+   "spec": "Write a function to determine if the sum of the divisors of two integers are the same.\n\nDefine the function as `div_sum`.",
+   "tests": "tests/test_mbpp_164.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_165",
+   "entry": "count_char_position",
+   "spec": "Write a function to count the number of characters in a string that occur at the same position in the string as in the English alphabet (case insensitive).\n\nDefine the function as `count_char_position`.",
+   "tests": "tests/test_mbpp_165.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_166",
+   "entry": "find_even_pair",
+   "spec": "Write a function that counts the number of pairs of integers in a list that xor to an even number.\n\nDefine the function as `find_even_pair`.",
+   "tests": "tests/test_mbpp_166.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_167",
+   "entry": "next_power_of_2",
+   "spec": "Write a python function to find the smallest power of 2 greater than or equal to n.\n\nDefine the function as `next_power_of_2`.",
+   "tests": "tests/test_mbpp_167.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_168",
+   "entry": "frequency",
+   "spec": "Write a function to count the number of occurrences of a number in a given list.\n\nDefine the function as `frequency`.",
+   "tests": "tests/test_mbpp_168.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_170",
+   "entry": "sum_range_list",
+   "spec": "Write a function to find the sum of numbers in a list within a range specified by two indices.\n\nDefine the function as `sum_range_list`.",
+   "tests": "tests/test_mbpp_170.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_171",
+   "entry": "perimeter_pentagon",
+   "spec": "Write a function to find the perimeter of a regular pentagon from the length of its sides.\n\nDefine the function as `perimeter_pentagon`.",
+   "tests": "tests/test_mbpp_171.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_172",
+   "entry": "count_occurance",
+   "spec": "Write a function to count the number of occurence of the string 'std' in a given string.\n\nDefine the function as `count_occurance`.",
+   "tests": "tests/test_mbpp_172.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_222",
+   "entry": "check_type",
+   "spec": "Write a function to check if all the elements in tuple have same data type or not.\n\nDefine the function as `check_type`.",
+   "tests": "tests/test_mbpp_222.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_223",
+   "entry": "is_majority",
+   "spec": "Write a function that takes in a sorted array, its length (n), and an element and returns whether the element is the majority element in the given sorted array. (The majority element is the element that occurs more than n/2 times.)\n\nDefine the function as `is_majority`.",
+   "tests": "tests/test_mbpp_223.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_224",
+   "entry": "count_Set_Bits",
+   "spec": "Write a python function to count the number of set bits (binary digits with value 1) in a given number.\n\nDefine the function as `count_Set_Bits`.",
+   "tests": "tests/test_mbpp_224.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_226",
+   "entry": "odd_values_string",
+   "spec": "Write a python function to remove the characters which have odd index values of a given string.\n\nDefine the function as `odd_values_string`.",
+   "tests": "tests/test_mbpp_226.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_227",
+   "entry": "min_of_three",
+   "spec": "Write a function to find minimum of three numbers.\n\nDefine the function as `min_of_three`.",
+   "tests": "tests/test_mbpp_227.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_228",
+   "entry": "all_Bits_Set_In_The_Given_Range",
+   "spec": "Write a python function to check whether all the bits are unset in the given range or not.\n\nDefine the function as `all_Bits_Set_In_The_Given_Range`.",
+   "tests": "tests/test_mbpp_228.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_229",
+   "entry": "re_arrange_array",
+   "spec": "Write a function that takes in an array and an integer n, and re-arranges the first n elements of the given array so that all negative elements appear before positive ones, and where the relative order among negative and positive elements is preserved.\n\nDefine the function as `re_arrange_array`.",
+   "tests": "tests/test_mbpp_229.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_230",
+   "entry": "replace_blank",
+   "spec": "Write a function that takes in a string and character, replaces blank spaces in the string with the character, and returns the string.\n\nDefine the function as `replace_blank`.",
+   "tests": "tests/test_mbpp_230.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_232",
+   "entry": "larg_nnum",
+   "spec": "Write a function that takes in a list and an integer n and returns a list containing the n largest items from the list.\n\nDefine the function as `larg_nnum`.",
+   "tests": "tests/test_mbpp_232.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_233",
+   "entry": "lateralsuface_cylinder",
+   "spec": "Write a function to find the lateral surface area of a cylinder.\n\nDefine the function as `lateralsuface_cylinder`.",
+   "tests": "tests/test_mbpp_233.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_234",
+   "entry": "volume_cube",
+   "spec": "Write a function to find the volume of a cube given its side length.\n\nDefine the function as `volume_cube`.",
+   "tests": "tests/test_mbpp_234.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_235",
+   "entry": "even_bit_set_number",
+   "spec": "Write a python function to set all even bits of a given number.\n\nDefine the function as `even_bit_set_number`.",
+   "tests": "tests/test_mbpp_235.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_237",
+   "entry": "check_occurences",
+   "spec": "Write a function that takes in a list of tuples and returns a dictionary mapping each unique tuple to the number of times it occurs in the list.\n\nDefine the function as `check_occurences`.",
+   "tests": "tests/test_mbpp_237.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_238",
+   "entry": "number_of_substrings",
+   "spec": "Write a python function to count the number of non-empty substrings of a given string.\n\nDefine the function as `number_of_substrings`.",
+   "tests": "tests/test_mbpp_238.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_239",
+   "entry": "get_total_number_of_sequences",
+   "spec": "Write a function that takes in positive integers m and n and finds the number of possible sequences of length n, such that each element is a positive integer and is greater than or equal to twice the previous element but less than or equal to m.\n\nDefine the function as `get_total_number_of_sequences`.",
+   "tests": "tests/test_mbpp_239.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_240",
+   "entry": "replace_list",
+   "spec": "Write a function that takes in two lists and replaces the last element of the first list with the elements of the second list.\n\nDefine the function as `replace_list`.",
+   "tests": "tests/test_mbpp_240.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "mbpp_242",
+   "entry": "count_charac",
+   "spec": "Write a function to count the total number of characters in a string.\n\nDefine the function as `count_charac`.",
+   "tests": "tests/test_mbpp_242.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "initials",
+   "entry": "initials",
+   "spec": "Write initials(name) -> str.\nSplit the name on whitespace, take the first character of each part, uppercase it, join the\nletters with a full stop and end with a full stop. \"Ada Lovelace\" is \"A.L.\". An empty or\nwhitespace-only name returns \"\".",
+   "tests": "tests/test_initials.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "wrap_text",
+   "entry": "wrap_text",
+   "spec": "Write wrap_text(text, width) -> list of strings.\nBreak the text into lines of at most width characters at spaces. Never split a word. A word\nlonger than width goes on its own line. Collapse runs of spaces to one. Empty or whitespace\ntext returns [].",
+   "tests": "tests/test_wrap_text.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "csv_field",
+   "entry": "csv_field",
+   "spec": "Write csv_field(value) -> str.\nIf the value contains a comma, a double quote or a newline, return it wrapped in double quotes\nwith every internal double quote doubled. Otherwise return it unchanged. The value is a string\nalready.",
+   "tests": "tests/test_csv_field.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "pluralise",
+   "entry": "pluralise",
+   "spec": "Write pluralise(word) -> str.\nIf the word ends in s, x, z, ch or sh, add \"es\". If it ends in a consonant followed by y,\nreplace the y with \"ies\". Otherwise add \"s\". Treat the word case-sensitively.",
+   "tests": "tests/test_pluralise.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "fold_accents",
+   "entry": "fold_accents",
+   "spec": "Write fold_accents(text) -> str.\nReturn the text with diacritics removed from Latin characters: decompose each character with\nUnicode NFD and drop combining marks. Other characters are unchanged.",
+   "tests": "tests/test_fold_accents.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "title_case",
+   "entry": "title_case",
+   "spec": "Write title_case(text) -> str.\nCapitalise the first letter of each word and lowercase the rest, except for these small words\nwhen they are neither first nor last: a, an, the, of, in, on, and, or, for, to, at, by, with.\nEverything else keeps normal capitalisation of the first letter.",
+   "tests": "tests/test_title_case.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "ellipsize",
+   "entry": "ellipsize",
+   "spec": "Write ellipsize(text, n) -> str.\nIf the length of text is at most n, return it unchanged. Otherwise take the first n characters,\nremove trailing spaces, append three dots and return that.",
+   "tests": "tests/test_ellipsize.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "parse_kv",
+   "entry": "parse_kv",
+   "spec": "Write parse_kv(text) -> dict.\nSplit on semicolons. Trim spaces around each part and around key and value. Skip empty parts.\nSplit each part on the first equals sign. A part with no equals sign raises ValueError. A\nrepeated key keeps the last value. An empty string returns {}.",
+   "tests": "tests/test_parse_kv.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "caesar",
+   "entry": "caesar",
+   "spec": "Write caesar(text, k) -> str.\nShift every ASCII letter forward by k positions, wrapping around the alphabet and preserving\ncase. Characters that are not ASCII letters are unchanged. k may be negative.",
+   "tests": "tests/test_caesar.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "anagram_key",
+   "entry": "anagram_key",
+   "spec": "Write anagram_key(word) -> str.\nLowercase the word, drop every character that is not an ASCII letter, sort the remaining\ncharacters and return the string.",
+   "tests": "tests/test_anagram_key.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "interleave",
+   "entry": "interleave",
+   "spec": "Write interleave(a, b) -> list. Take elements alternately from a then b, and append whatever is\nleft of the longer sequence at the end.",
+   "tests": "tests/test_interleave.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "dedupe_adjacent",
+   "entry": "dedupe_adjacent",
+   "spec": "Write dedupe_adjacent(seq) -> list. Remove consecutive duplicates, keeping the first of each run.\nNon-consecutive repeats stay.",
+   "tests": "tests/test_dedupe_adjacent.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "longest_run",
+   "entry": "longest_run",
+   "spec": "Write longest_run(seq) -> int. Return the length of the longest run of identical consecutive\nvalues. An empty sequence is 0.",
+   "tests": "tests/test_longest_run.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "sliding_max",
+   "entry": "sliding_max",
+   "spec": "Write sliding_max(nums, k) -> list. For each window of k consecutive values return the largest.\nRaise ValueError when k is not positive or larger than the list.",
+   "tests": "tests/test_sliding_max.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "partition",
+   "entry": "partition",
+   "spec": "Write partition(nums, threshold) -> tuple of two lists. First the values below threshold, then the\nvalues at or above it, each in their original order.",
+   "tests": "tests/test_partition.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "flatten_depth",
+   "entry": "flatten_depth",
+   "spec": "Write flatten_depth(seq, depth) -> list. Flatten nested lists and tuples up to depth levels.\ndepth 0 returns the input as a list. Negative depth raises ValueError.",
+   "tests": "tests/test_flatten_depth.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "remove_dupes_keep_last",
+   "entry": "remove_dupes_keep_last",
+   "spec": "Write remove_dupes_keep_last(seq) -> list. Keep only the last occurrence of each value, preserving\nthe order of those last occurrences.",
+   "tests": "tests/test_remove_dupes_keep_last.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "paired_diffs",
+   "entry": "paired_diffs",
+   "spec": "Write paired_diffs(nums) -> list. Return the difference between each value and the one before it.\nThe result is one shorter than the input, and empty when the input has fewer than two values.",
+   "tests": "tests/test_paired_diffs.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "chunk_by_sign",
+   "entry": "chunk_by_sign",
+   "spec": "Write chunk_by_sign(nums) -> list of lists. Group consecutive values by sign, where negative,\nzero and positive are three different groups. Each group is a list in original order.",
+   "tests": "tests/test_chunk_by_sign.py",
+   "timeout_s": 60
+  },
+  {
+   "id": "running_max",
+   "entry": "running_max",
+   "spec": "Write running_max(nums) -> list. Each element is the largest value seen so far. Empty input gives\nan empty list.",
+   "tests": "tests/test_running_max.py",
+   "timeout_s": 60
+  }
+ ]
+}

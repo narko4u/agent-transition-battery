@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "eulerian_num",
  "spec": "Write a function to find the Eulerian number a(n, m).\n\nDefine the function as `eulerian_num`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "16394dff69981719",
  "test_digest": "48ed9804921b0ec2",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import eulerian_num  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert eulerian_num(3, 1) == 4\n        assert eulerian_num(4, 1) == 11\n        assert eulerian_num(5, 3) == 26\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

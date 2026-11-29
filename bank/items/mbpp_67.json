@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "bell_number",
  "spec": "Write a function to find the number of ways to partition a set of Bell numbers.\n\nDefine the function as `bell_number`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "9877347d7dcc4b38",
  "test_digest": "aaab48457c027903",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import bell_number  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert bell_number(2)==2\n        assert bell_number(10)==115975\n        assert bell_number(56)==6775685320645824322581483068371419745979053216268760300\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

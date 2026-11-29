@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "empty_dit",
  "spec": "Write a function to check whether all dictionaries in a list are empty or not.\n\nDefine the function as `empty_dit`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "0d96ecef1831c1cf",
  "test_digest": "c970318ad9d2b374",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import empty_dit  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert empty_dit([{},{},{}])==True\n        assert empty_dit([{1,2},{},{}])==False\n        assert empty_dit({})==True\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

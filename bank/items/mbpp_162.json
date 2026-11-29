@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "sum_series",
  "spec": "Write a function to calculate the sum (n - 2*i) from i=0 to n // 2, for instance n + (n-2) + (n-4)... (until n-x =< 0).\n\nDefine the function as `sum_series`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "dda3cc08a3995d6c",
  "test_digest": "b081d1263dc78756",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import sum_series  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert sum_series(6) == 12\n        assert sum_series(10) == 30\n        assert sum_series(9) == 25\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

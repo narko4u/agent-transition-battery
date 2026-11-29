@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "min_of_three",
  "spec": "Write a function to find minimum of three numbers.\n\nDefine the function as `min_of_three`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "fd9ea5504364bcec",
  "test_digest": "b46c0b6a83bd6388",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import min_of_three  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert min_of_three(10,20,0)==0\n        assert min_of_three(19,15,18)==15\n        assert min_of_three(-10,-20,-30)==-30\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

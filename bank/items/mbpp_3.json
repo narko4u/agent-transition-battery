@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "is_not_prime",
  "spec": "Write a python function to identify non-prime numbers.\n\nDefine the function as `is_not_prime`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "b368cb5a04cdd2e2",
  "test_digest": "0330660ae3266715",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import is_not_prime  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert is_not_prime(2) == False\n        assert is_not_prime(10) == True\n        assert is_not_prime(35) == True\n        assert is_not_prime(37) == False\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

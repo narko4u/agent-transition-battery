@@ -3,8 +3,8 @@
  "source": "families/mbpp-basics",
  "entry": "amicable_numbers_sum",
  "spec": "Write a function to sum all amicable numbers from 1 to a specified number.\n\nDefine the function as `amicable_numbers_sum`.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "hard",
+ "seed_score": 0.0,
  "digest": "8a4781f1c56b414c",
  "test_digest": "e6f03acd550f2729",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import *  # noqa: F401,F403\nfrom solution import amicable_numbers_sum  # noqa: F401\n\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        assert amicable_numbers_sum(999)==504\n        assert amicable_numbers_sum(9999)==31626\n        assert amicable_numbers_sum(99)==0\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

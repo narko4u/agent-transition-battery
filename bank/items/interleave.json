@@ -3,8 +3,8 @@
  "source": "families/list-basics",
  "entry": "interleave",
  "spec": "Write interleave(a, b) -> list. Take elements alternately from a then b, and append whatever is\nleft of the longer sequence at the end.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "fbfe41b33e32d163",
  "test_digest": "3d1d0a7febf3a54a",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import interleave\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(interleave([1, 2, 3], [\"a\", \"b\"]), [1, 'a', 2, 'b', 3])\n        self.assertEqual(interleave([], [1, 2]), [1, 2])\n        self.assertEqual(interleave([], []), [])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"

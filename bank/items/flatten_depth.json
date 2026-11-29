@@ -3,8 +3,8 @@
  "source": "families/list-basics",
  "entry": "flatten_depth",
  "spec": "Write flatten_depth(seq, depth) -> list. Flatten nested lists and tuples up to depth levels.\ndepth 0 returns the input as a list. Negative depth raises ValueError.",
- "band": "unbanded",
- "seed_score": null,
+ "band": "easy",
+ "seed_score": 1.0,
  "digest": "7603cb9500a8768a",
  "test_digest": "3274ce1a85534563",
  "tests": "import os\nimport sys\nimport unittest\n\nsys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))\nfrom solution import flatten_depth\n\n\nclass TestCase(unittest.TestCase):\n    def test_cases(self):\n        self.assertEqual(flatten_depth([1, [2, [3, [4]]]], 1), [1, 2, [3, [4]]])\n        self.assertEqual(flatten_depth([1, [2, [3, [4]]]], 9), [1, 2, 3, 4])\n        self.assertEqual(flatten_depth([1, [2]], 0), [1, [2]])\n        with self.assertRaises(ValueError):\n            flatten_depth([1], -1)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
