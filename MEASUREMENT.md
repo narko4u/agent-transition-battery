@@ -397,3 +397,33 @@ Fix: bands are now assigned by the harness that measures, using attempts. Solved
 later sample is middle, never solved in three is hard. Rebanded to 544 easy, 89 hard, 11 middle across 644
 items. The middle band now exists and it was earned by measurement instead of manufactured by wording, which is
 the only way it was ever going to be real.
+
+## The null-arm rule, and the first honest agent test
+
+Every family we owned could be passed one-shot, which makes it a model test. The rule that follows from that:
+an item counts as an agent test only if a bare model, with no tools and no execution, fails it.
+
+Three sets were built against that rule. Each has a null arm (no tools) and an agent arm (writes code, the
+code is executed, the printed value is the answer). Truth is computed in Python, so no answer is hand-typed.
+
+| set | items | null arm | agent arm | delta |
+|---|---|---|---|---|
+| small, textbook constants | 12 | 7 (0.583) | 11 (0.917) | +0.333 |
+| deep, famous constants | 10 | 4 (0.400) | 8 (0.800) | +0.400 |
+| arbitrary parameters | 10 | 0 (0.000) | 9 (0.900) | +0.900 |
+
+The first two sets fail the rule and are demoted to model tasks. A model can recall pi(10^7) or the hundred
+thousandth prime, because those are published. It cannot recall the 123456th prime or the digit sum of 4321
+factorial, because nobody writes those down. **Memorisation is the escape hatch, and arbitrary parameters close
+it.**
+
+Spend for all three pilots: three cents. The arbitrary set cost 0.0106 USD and took 2.6 minutes.
+
+Two defects were caught by running it, both mine. The sandbox lacked Python's big-integer digit limit, so two
+factorial tasks produced no output at all. And the Catalan truth value omitted the division by n + 1, which
+made a correct model answer look wrong; the model was right and my published truth was wrong, verified
+independently before the fix.
+
+What this gives Phase 1 is a floor and a ceiling on the same items: zero without tools, nine of ten with them.
+Any route that raises the null arm is measuring the model. Any route that raises the agent arm is measuring the
+loop. That distinction did not exist in this repository before today.
