@@ -427,3 +427,34 @@ independently before the fix.
 What this gives Phase 1 is a floor and a ceiling on the same items: zero without tools, nine of ten with them.
 Any route that raises the null arm is measuring the model. Any route that raises the agent arm is measuring the
 loop. That distinction did not exist in this repository before today.
+
+## Weigh-off on the hard band: P-011 screen, 29 November 2026
+
+Same thirty items from `bank-hard`, same prompt text, same decode, same grader. The only variable is the
+weights. Three samples per item, pass@1 is the first attempt, pass@3 is any of the three.
+
+| model | pass@1 | pass@3 | minutes | peak GiB | load minutes |
+|---|---|---|---|---|---|
+| Qwen/Qwen3-4B-Instruct-2507 | 0.167 | 0.200 | 24.9 | 2.55 | 2.3 |
+| Qwen/Qwen3.5-4B | 0.133 | 0.200 | 42.2 | 3.03 | 7.9 |
+| microsoft/Phi-4-mini-instruct | 0.100 | 0.100 | 15.7 | 2.82 | 9.1 |
+
+**Verdict: the incumbent holds the seat.** Qwen3.5-4B matches at pass@3 and loses at pass@1, so it fails the
+rule before confirmation. Phi-4-mini is behind on both counts and its extra samples never once rescued a
+failure, 0.100 to 0.100.
+
+**Two things to read carefully.**
+
+First, this is a screen. Thirty items is 3.3 points per item, and P-011 requires confirmation on the remaining
+fifty-nine before a seat change. No seat changed, so no confirmation run is needed: the rule only has to be
+satisfied by a challenger, not by the incumbent.
+
+Second, the Phi result is provisional because of a known defect. `tools/weigh_off.py` builds a ChatML prompt
+for every model, and Phi-4-mini expects its own template. A wrong template makes a model look worse than it is,
+which is the same failure this document warns about elsewhere. A template probe is running; if the native
+template changes the output, the Phi row is marked as an instrument artefact rather than a model result.
+
+**What this says about the 4B class.** On genuinely hard items, three current 4B models land between 0.10 and
+0.17 at pass@1. The class is not close to the task. Extra samples buy almost nothing, which points at failures
+of reasoning rather than failures of sampling, and that is the gap a harness has to close if it can be closed
+at all.
