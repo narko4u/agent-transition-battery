@@ -49,12 +49,12 @@ class Store:
                 except Exception:
                     continue
 
-    def hint(self, sig):
-        """Most recent stored fix for the same failure signature, if any."""
+    def hint(self, sig, exclude_id=None):
+        """Most recent stored fix for the same failure signature, from a DIFFERENT task."""
         if not self.enabled or not sig:
             return None
         for c in reversed(self.cases):
-            if c.get('sig') == sig and c.get('ok'):
+            if c.get('sig') == sig and c.get('ok') and c.get('id') != exclude_id:
                 return c.get('code')
         return None
 
@@ -242,7 +242,7 @@ def main():
             if tot and p == tot:
                 break
             sig = signature(first)
-            hint = store.hint(sig)
+            hint = store.hint(sig, exclude_id=t['id'])
             if hint:
                 used_hint += 1
             parts = ['%s\n\nYour attempt failed these self-tests.' % user]

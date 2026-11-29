@@ -282,3 +282,27 @@ Against deepseek-flash at 52/60 and 0.867 on the same family, a local model that
 nine tasks behind and four times slower. That is the measured reason the battery keeps using the API
 model for anything it reports and the reason the local weights lane stays at 1.5B where training is
 possible at all. Report: `runs/local-4b-hold60.json`.
+
+## P-006: a local 4B that closes a loop
+
+Preregistered rule: the agent must beat its own one-shot pass rate by at least ten points on twenty
+devpool tasks, without ever seeing the grader tests. Run 2026-11-29, Qwen3-4B-Instruct-2507 at 4-bit
+on the RTX 2050, free, 23.3 minutes, 2.59 GiB peak.
+
+| arm | passed | of | accuracy |
+|---|---|---|---|
+| one-shot, greedy | 11 | 20 | 0.550 |
+| agentic: 3 samples, own tests, select, 1 repair | 14 | 20 | 0.700 |
+
+Delta +15.0 points, 3 tasks up, 0 down, exact McNemar p = 0.2500. The pilot rule clears at ten points;
+the significance bar was never meant to clear on twenty tasks, which is why the confirmation run is the
+sixty-task family at p < 0.05.
+
+Two things worth recording rather than smoothing over.
+
+The one-shot arm scores 0.550 here against 0.717 for the same model on `mbpp-hold60`. The devpool is the
+harder family, which is why it was the right place to look for a slope.
+
+And the loop is doing selection, not magic. Three sampled attempts with no selection would have scored
+whatever the samples happened to contain. The gain comes from executing code and choosing, which is the
+cheapest form of verification we have.
