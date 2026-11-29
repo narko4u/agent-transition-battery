@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "max_aggregate",
  "spec": "Write a function to calculate the maximum aggregate from the list of tuples.\n\nDefine the function as `max_aggregate`.",
- "band": "hard",
+ "band": "middle",
  "seed_score": 0.0,
  "digest": "dc0f0d7f8fdeb20a",
  "test_digest": "2351c65689c99aa7",

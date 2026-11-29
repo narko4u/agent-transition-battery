@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "min_val",
  "spec": "Write a function to find the minimum value in a given heterogeneous list.\n\nDefine the function as `min_val`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "dbfc6b4c46abd557",
  "test_digest": "f3414c3ad012d7ab",

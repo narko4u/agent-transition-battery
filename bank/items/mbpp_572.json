@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "two_unique_nums",
  "spec": "Write a python function to remove duplicate numbers from a given number of lists.\n\nDefine the function as `two_unique_nums`.",
- "band": "hard",
+ "band": "middle",
  "seed_score": 0.0,
  "digest": "c4b2bf56263eb341",
  "test_digest": "e10742a8c2faac80",

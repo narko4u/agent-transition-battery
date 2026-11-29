@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "dict_depth",
  "spec": "Write a function to find the depth of a dictionary.\n\nDefine the function as `dict_depth`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "3b363754b0c260ce",
  "test_digest": "3ca8fdeab7f0d025",

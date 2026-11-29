@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "find_Odd_Pair",
  "spec": "Write a python function to count the number of pairs whose xor value is odd.\n\nDefine the function as `find_Odd_Pair`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "66c34df8bed3d895",
  "test_digest": "fa6e1a6c29a93330",

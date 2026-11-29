@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "get_ludic",
  "spec": "Write a function to get all lucid numbers smaller than or equal to a given integer.\n\nDefine the function as `get_ludic`.",
- "band": "hard",
+ "band": "middle",
  "seed_score": 0.0,
  "digest": "3e31dd2eeefa0c2c",
  "test_digest": "6b34b2c0784bf731",

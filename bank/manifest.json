@@ -9,9 +9,9 @@
  ],
  "items": 644,
  "bands": {
-  "easy": 529,
-  "hard": 110,
-  "middle": 5
+  "easy": 544,
+  "hard": 89,
+  "middle": 11
  },
  "duplicates_rejected": 427,
  "duplicate_list": [
@@ -670,7 +670,7 @@
    "id": "mbpp_91",
    "source": "families/mbpp-basics",
    "entry": "find_substring",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "7e3041bd1abb78d4",
    "test_digest": "810de7e7abd78ec1"
@@ -904,7 +904,7 @@
    "id": "mbpp_123",
    "source": "families/mbpp-basics",
    "entry": "amicable_numbers_sum",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "8a4781f1c56b414c",
    "test_digest": "e6f03acd550f2729"
@@ -1291,7 +1291,7 @@
    "id": "mbpp_235",
    "source": "families/mbpp-basics",
    "entry": "even_bit_set_number",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "a61c38c8160e0cd4",
    "test_digest": "d46fc9928aa24da2"
@@ -1318,7 +1318,7 @@
    "id": "mbpp_239",
    "source": "families/mbpp-basics",
    "entry": "get_total_number_of_sequences",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "c0d9eaeeeaf7a3ce",
    "test_digest": "8e3b572505fc6a64"
@@ -1498,7 +1498,7 @@
    "id": "mbpp_264",
    "source": "families/mbpp-basics",
    "entry": "dog_age",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "1c11ecb41bc2b3d5",
    "test_digest": "8a662085bb293179"
@@ -1777,7 +1777,7 @@
    "id": "mbpp_299",
    "source": "families/mbpp-basics",
    "entry": "max_aggregate",
-   "band": "hard",
+   "band": "middle",
    "seed_score": 0.0,
    "digest": "dc0f0d7f8fdeb20a",
    "test_digest": "2351c65689c99aa7"
@@ -1795,7 +1795,7 @@
    "id": "mbpp_301",
    "source": "families/mbpp-basics",
    "entry": "dict_depth",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "3b363754b0c260ce",
    "test_digest": "3ca8fdeab7f0d025"
@@ -2065,7 +2065,7 @@
    "id": "mbpp_410",
    "source": "families/mbpp-basics",
    "entry": "min_val",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "dbfc6b4c46abd557",
    "test_digest": "f3414c3ad012d7ab"
@@ -2173,7 +2173,7 @@
    "id": "mbpp_424",
    "source": "families/mbpp-basics",
    "entry": "extract_rear",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "01baf1af49fdd032",
    "test_digest": "ee8219b40fbda47f"
@@ -2371,7 +2371,7 @@
    "id": "mbpp_446",
    "source": "families/mbpp-basics",
    "entry": "count_Occurrence",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "19154d215f7310c3",
    "test_digest": "02e81976358cd561"
@@ -2659,7 +2659,7 @@
    "id": "mbpp_556",
    "source": "families/mbpp-basics",
    "entry": "find_Odd_Pair",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "66c34df8bed3d895",
    "test_digest": "fa6e1a6c29a93330"
@@ -2776,7 +2776,7 @@
    "id": "mbpp_572",
    "source": "families/mbpp-basics",
    "entry": "two_unique_nums",
-   "band": "hard",
+   "band": "middle",
    "seed_score": 0.0,
    "digest": "c4b2bf56263eb341",
    "test_digest": "e10742a8c2faac80"
@@ -2965,7 +2965,7 @@
    "id": "mbpp_594",
    "source": "families/mbpp-basics",
    "entry": "diff_even_odd",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "bc2d183865a016c9",
    "test_digest": "b8e990b178a73d43"
@@ -3037,7 +3037,7 @@
    "id": "mbpp_603",
    "source": "families/mbpp-basics",
    "entry": "get_ludic",
-   "band": "hard",
+   "band": "middle",
    "seed_score": 0.0,
    "digest": "3e31dd2eeefa0c2c",
    "test_digest": "6b34b2c0784bf731"
@@ -3172,7 +3172,7 @@
    "id": "mbpp_620",
    "source": "families/mbpp-basics",
    "entry": "largest_subset",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "da2710f9d9d50e05",
    "test_digest": "914e509f9a56a072"
@@ -3226,7 +3226,7 @@
    "id": "mbpp_627",
    "source": "families/mbpp-basics",
    "entry": "find_First_Missing",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "69a9c93c0bd0acb5",
    "test_digest": "8ced9d7f572fe9c8"
@@ -3307,7 +3307,7 @@
    "id": "mbpp_638",
    "source": "families/mbpp-basics",
    "entry": "wind_chill",
-   "band": "hard",
+   "band": "middle",
    "seed_score": 0.0,
    "digest": "27dc03c030d8e6ae",
    "test_digest": "2b9e828224df5600"
@@ -3541,7 +3541,7 @@
    "id": "mbpp_742",
    "source": "families/mbpp-basics",
    "entry": "area_tetrahedron",
-   "band": "hard",
+   "band": "middle",
    "seed_score": 0.0,
    "digest": "60ca2c0ec637c13b",
    "test_digest": "b7088084cf7647db"
@@ -3658,7 +3658,7 @@
    "id": "mbpp_755",
    "source": "families/mbpp-basics",
    "entry": "second_smallest",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.25,
    "digest": "b9411b5aed560ad7",
    "test_digest": "adb4d28e9de85d1c"
@@ -3739,7 +3739,7 @@
    "id": "mbpp_765",
    "source": "families/mbpp-basics",
    "entry": "is_polite",
-   "band": "hard",
+   "band": "easy",
    "seed_score": 0.0,
    "digest": "1d040743dc9c9973",
    "test_digest": "0dd8dad7ee73ba8c"
@@ -3856,7 +3856,7 @@
    "id": "mbpp_780",
    "source": "families/mbpp-basics",
    "entry": "find_combinations",
-   "band": "hard",
+   "band": "middle",
    "seed_score": 0.0,
    "digest": "ac5e4c60828c593d",
    "test_digest": "c0f93054b985d0bc"

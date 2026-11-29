@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "is_polite",
  "spec": "Write a function to find nth polite number. geeksforgeeks.org/n-th-polite-number/\n\nDefine the function as `is_polite`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "1d040743dc9c9973",
  "test_digest": "0dd8dad7ee73ba8c",

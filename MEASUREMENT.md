@@ -367,3 +367,33 @@ moves partial credit on tasks the model fails outright is showing a real gradien
 a saturated easy band cannot give.
 
 Recorded so the next synthesis attempt starts from the algorithm, not the adjectives.
+
+## M0: the hard band has a slope, and the labels were wrong
+
+Run 2026-11-29 on the 110 items our single-shot scorer had labelled hard. Three samples per item, greedy
+first then temperature 0.8, capped at twenty cents and stopped at item 100.
+
+| metric | value |
+|---|---|
+| items measured | 100 |
+| pass at first attempt | 15 |
+| pass within three attempts | 21 |
+| mean attempts when solved | 1.33 |
+| spend | 0.2015 USD |
+| wall clock | 38.5 minutes |
+
+Two findings, one of them uncomfortable.
+
+The useful one: the band is not a floor. Twenty-one of a hundred items can be solved, and six of those only
+after the first attempt fails, which is the slope we needed. A route that raises pass@3 without raising pass@1
+is showing a real gradient rather than luck.
+
+The uncomfortable one: fifteen items labelled hard were solved on the first attempt. Their label came from a
+single-shot sweep with a different prompt, token budget and decode setting from the harness that measures now.
+Difficulty is harness-relative, so a band assigned by one scorer and measured by another is a fiction, and we
+had 110 of them.
+
+Fix: bands are now assigned by the harness that measures, using attempts. Solved first try is easy, solved on a
+later sample is middle, never solved in three is hard. Rebanded to 544 easy, 89 hard, 11 middle across 644
+items. The middle band now exists and it was earned by measurement instead of manufactured by wording, which is
+the only way it was ever going to be real.

@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "dog_age",
  "spec": "Write a function to calculate a dog's age in dog's years.\n\nDefine the function as `dog_age`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "1c11ecb41bc2b3d5",
  "test_digest": "8a662085bb293179",

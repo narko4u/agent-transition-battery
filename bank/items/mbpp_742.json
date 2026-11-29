@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "area_tetrahedron",
  "spec": "Write a function to caluclate the area of a tetrahedron.\n\nDefine the function as `area_tetrahedron`.",
- "band": "hard",
+ "band": "middle",
  "seed_score": 0.0,
  "digest": "60ca2c0ec637c13b",
  "test_digest": "b7088084cf7647db",

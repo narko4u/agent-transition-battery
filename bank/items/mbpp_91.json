@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "find_substring",
  "spec": "Write a function to check if a string is present as a substring in a given list of string values.\n\nDefine the function as `find_substring`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "7e3041bd1abb78d4",
  "test_digest": "810de7e7abd78ec1",

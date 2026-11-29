@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "extract_rear",
  "spec": "Write a function to extract only the rear index element of each string in the given tuple.\n\nDefine the function as `extract_rear`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "01baf1af49fdd032",
  "test_digest": "ee8219b40fbda47f",

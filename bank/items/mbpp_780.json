@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "find_combinations",
  "spec": "Write a function to find the combinations of sums with tuples in the given tuple list. https://www.geeksforgeeks.org/python-combinations-of-sum-with-tuples-in-tuple-list/\n\nDefine the function as `find_combinations`.",
- "band": "hard",
+ "band": "middle",
  "seed_score": 0.0,
  "digest": "ac5e4c60828c593d",
  "test_digest": "c0f93054b985d0bc",

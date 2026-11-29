@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "second_smallest",
  "spec": "Write a function to find the second smallest number in a list.\n\nDefine the function as `second_smallest`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.25,
  "digest": "b9411b5aed560ad7",
  "test_digest": "adb4d28e9de85d1c",

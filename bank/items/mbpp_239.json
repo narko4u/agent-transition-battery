@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "get_total_number_of_sequences",
  "spec": "Write a function that takes in positive integers m and n and finds the number of possible sequences of length n, such that each element is a positive integer and is greater than or equal to twice the previous element but less than or equal to m.\n\nDefine the function as `get_total_number_of_sequences`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "c0d9eaeeeaf7a3ce",
  "test_digest": "8e3b572505fc6a64",

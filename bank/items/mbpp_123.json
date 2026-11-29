@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "amicable_numbers_sum",
  "spec": "Write a function to sum all amicable numbers from 1 to a specified number.\n\nDefine the function as `amicable_numbers_sum`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "8a4781f1c56b414c",
  "test_digest": "e6f03acd550f2729",

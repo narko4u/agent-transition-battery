@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "find_First_Missing",
  "spec": "Write a python function to find the smallest missing number from a sorted list of natural numbers.\n\nDefine the function as `find_First_Missing`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "69a9c93c0bd0acb5",
  "test_digest": "8ced9d7f572fe9c8",

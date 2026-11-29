@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "even_bit_set_number",
  "spec": "Write a python function to set all even bits of a given number.\n\nDefine the function as `even_bit_set_number`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "a61c38c8160e0cd4",
  "test_digest": "d46fc9928aa24da2",

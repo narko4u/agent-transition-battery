@@ -42,6 +42,28 @@ def digest(text):
     return hashlib.sha256(text.encode('utf-8')).hexdigest()[:16]
 
 
+def attempts_bands():
+    """Bands from attempts-to-solve on the same harness that will measure progress.
+
+    A single-shot scorer produced our earlier labels and disagreed with a three-sample run on 15 of 100
+    hard items, so difficulty is harness-relative. The harness that measures is the harness that bands.
+    """
+    out = {}
+    p = Path('/home/vault/work/hard-baseline.json')
+    if not p.exists():
+        return out
+    data = json.loads(p.read_text())
+    for item_id, rec in (data.get('results') or {}).items():
+        at = rec.get('solved_at')
+        if at == 0:
+            out[item_id] = 'easy'
+        elif at is None:
+            out[item_id] = 'hard'
+        else:
+            out[item_id] = 'middle'
+    return out
+
+
 def band_for(score):
     if score is None:
         return 'unbanded'
@@ -89,6 +111,7 @@ def main():
         raise SystemExit('%s exists; pass --force to rebuild (this replaces the bank)' % out)
 
     scores = seed_scores()
+    bands_override = attempts_bands()
     items_dir = out / 'items'
     if items_dir.exists():
         shutil.rmtree(items_dir)
@@ -121,7 +144,7 @@ def main():
                 'source': src,
                 'entry': t.get('entry'),
                 'spec': t['spec'],
-                'band': band_for(score),
+                'band': bands_override.get(t['id']) or band_for(score),
                 'seed_score': score,
                 'digest': key,
                 'test_digest': digest(tests_src),

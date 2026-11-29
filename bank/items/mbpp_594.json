@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "diff_even_odd",
  "spec": "Write a function to find the difference of the first even and first odd number of a given list.\n\nDefine the function as `diff_even_odd`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "bc2d183865a016c9",
  "test_digest": "b8e990b178a73d43",

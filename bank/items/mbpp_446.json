@@ -3,7 +3,7 @@
  "source": "families/mbpp-basics",
  "entry": "count_Occurrence",
  "spec": "Write a python function to count the occurence of all elements of list in a tuple.\n\nDefine the function as `count_Occurrence`.",
- "band": "hard",
+ "band": "easy",
  "seed_score": 0.0,
  "digest": "19154d215f7310c3",
  "test_digest": "02e81976358cd561",
