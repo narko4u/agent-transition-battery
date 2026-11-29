@@ -74,8 +74,17 @@ def main():
     first = any_ = 0
     for i, t in enumerate(tasks, 1):
         user = 'Task: %s\n\nDefine exactly the function named %s.' % (t['spec'], t.get('entry'))
-        prompt = ('<|im_start|>system\n%s<|im_end|>\n<|im_start|>user\n%s<|im_end|>\n<|im_start|>assistant\n'
-                  % (SYS, user))
+        # Each model gets its own chat template. Forcing one family's format onto another is the single
+        # most common way to make a good model look bad, and it was the defect in the first Phi screen.
+        try:
+            prompt = tok.apply_chat_template([{'role': 'system', 'content': SYS},
+                                              {'role': 'user', 'content': user}],
+                                             tokenize=False, add_generation_prompt=True)
+            template = 'native'
+        except Exception:
+            prompt = ('<|im_start|>system\n%s<|im_end|>\n<|im_start|>user\n%s<|im_end|>\n<|im_start|>assistant\n'
+                      % (SYS, user))
+            template = 'chatml-fallback'
         ids = tok(prompt, return_tensors='pt', truncation=True, max_length=1600).to('cuda')
         solved_at = None
         for k in range(a.samples):
@@ -99,7 +108,7 @@ def main():
             print('%d/%d pass@1 %d pass@k %d %.1f min' % (i, len(tasks), first, any_,
                                                           (time.time() - t0) / 60), flush=True)
 
-    res = {'kind': 'weigh-off', 'model': a.model, 'family': a.family, 'items': len(rows),
+    res = {'kind': 'weigh-off', 'model': a.model, 'template': template, 'family': a.family, 'items': len(rows),
            'samples': a.samples, 'pass_at_1': round(first / len(rows), 3),
            'pass_at_k': round(any_ / len(rows), 3), 'load_minutes': round(load_min, 1),
            'minutes': round((time.time() - t0) / 60, 1),
