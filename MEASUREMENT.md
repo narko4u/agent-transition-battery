@@ -530,3 +530,41 @@ growth pass so there is an unseen block to confirm on.
 **What changes in practice.** Nothing in the code: the local harness already defaults to three samples with
 execution gating. What changes is the status of that default. It was a design choice inherited from prior art;
 it is now a measured gain on our own tasks with a paired test behind it, and it stays on.
+
+## P-015 stage one: the free shakedown (30 November 2026)
+
+**Question.** Does the harvest, conversion and training pipeline work end to end at zero cash, and what
+yield does a local teacher actually produce?
+
+**Run.** `tools/harvest.py`, Wright on Charlie (`Qwen/Qwen3-4B-Instruct-2507`, 4-bit), the full 110-item
+`bank-hard` band, 3 samples per task, `$0.00`.
+
+| quantity | value |
+|---|---|
+| tasks | 110 |
+| attempts | 330 |
+| traces kept (passed the task's own tests) | 45 |
+| attempts rejected | 285 |
+| yield per attempt | 0.136 |
+| wall clock | 92.6 min |
+| attempts per minute | 3.6 |
+
+Conversion (`tools/traces_to_sft.py`, eval fraction 0.15, cap 2 per task): 45 in, 29 records out, 19 distinct
+tasks, 12 dropped as exact duplicates, 4 dropped by the cap, 0 holdout leaks. Train 24 records, eval 5.
+
+**What this establishes.** The pipeline is real: harvesting is resumable, the converter dedupes and splits
+by task, and the record count is reproducible from the trace file. That was the point of the shakedown.
+
+**What it kills.** The assumption behind P-015 stage two was that a corpus could be grown by harvesting
+Wright himself. At 13.6 per cent yield and 3.6 attempts a minute, 20,000 traces would need about 147,000
+attempts and 680 hours on Charlie. The local teacher cannot build its own corpus at any useful scale, and
+27 per cent of what it does produce is a duplicate of something already kept.
+
+**Consequence for the paid run.** The teacher must be stronger than the student on the tasks being
+harvested, and the task pool must be wider than the hard band. Two changes, both cheap: harvest the
+529-item easy band and the middle of the distribution where a 4B already succeeds most of the time, and
+use DeepSeek Flash as the teacher on hard items where the local model stalls. The measured cost per kept
+trace, not per call, is the number to plan against from here.
+
+**Status.** Infrastructure PASS. Capability claim: none. No adapter has been trained on 29 records and none
+will be scored as a result.
