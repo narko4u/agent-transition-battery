@@ -21,7 +21,8 @@ BATTERY = Path(__file__).resolve().parent.parent
 RUNS = BATTERY / 'runs'
 LIERTAS_DOCS = Path('/home/vault/repos/libertas/docs')
 OUT = LIERTAS_DOCS / 'progress'
-P017 = Path('/home/vault/work/kaggle/p017-out/p017-report.json')
+P017 = RUNS / 'p017-paired.json'
+P017_FALLBACK = Path('/home/vault/work/kaggle/p017-out/p017-report.json')
 
 INK = '#1b1b1f'
 GREY = '#9a9aa2'
@@ -98,6 +99,16 @@ def rows():
                       band='mbpp devpool', n=mem['n'], a=nomem['acc'], b=mem['acc'],
                       delta_pts=round((mem['acc'] - nomem['acc']) * 100, 2), p=None,
                       status='null', artefact='runs/p009-mem.json'))
+
+    p17 = load(P017)
+    if p17 and p17.get('paired'):
+        pa = p17['paired']
+        r.append(dict(id='P-017', date=p17.get('finished', '')[:10],
+                      name='SFT on 566 easy traces, same weights plus adapter',
+                      band='bank-hard', n=pa['items'], group='P-017',
+                      a=p17['base']['pass_at_1'], b=p17['adapter']['pass_at_1'],
+                      delta_pts=round(pa['delta_pass1'] * 100, 2), p=pa.get('mcnemar_p_pass8'),
+                      status='null', artefact='runs/p017-paired.json'))
 
     t5 = load(RUNS / 't5-python-basics-e.json')
     if t5:
@@ -278,7 +289,7 @@ def conformance():
 
 
 def p017_block():
-    d = load(P017)
+    d = load(P017) or load(P017_FALLBACK)
     if not d:
         return None
     return d
