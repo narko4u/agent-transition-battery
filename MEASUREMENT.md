@@ -568,3 +568,24 @@ trace, not per call, is the number to plan against from here.
 
 **Status.** Infrastructure PASS. Capability claim: none. No adapter has been trained on 29 records and none
 will be scored as a result.
+
+## P-017 wide easy-band harvest, 30 November 2026
+
+Preregistered at 41a876b before the first trace. 544 tasks from families/bank-easy, 2 samples per task,
+execution-gated, local Qwen3-4B-Instruct-2507 at 4-bit.
+
+| quantity | value |
+|---|---|
+| tasks | 544 |
+| traces kept | 860 |
+| attempts rejected | 228 |
+| yield per attempt | 0.79 |
+| wall clock | 226.4 min |
+| attempts per minute | 2.4 |
+
+Conversion with families/bank-hard held out: 632 records over 432 tasks, train 566, eval 66, 216 duplicate
+codes dropped, 12 holdout drops, 0 cap drops.
+
+Contrast with P-015 on the hard band: 0.136 yield at 3.6 attempts per minute. The easy band supplies at 5.8
+times the rate per attempt. Supply has to be sampled near the model's competence until the teacher changes,
+which is what P-015 concluded and P-017 now measures at scale.
