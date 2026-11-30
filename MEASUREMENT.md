@@ -500,3 +500,33 @@ So the honest reading is:
 token budget and the template are part of the model's card.** Both are recorded in the result files from now on.
 For Qwen3.5-4B specifically, the card must say thinking mode requires 900 plus output tokens, which our card
 cannot afford at 9.4 tokens per second.
+
+## P-013: execution-gated sampling on the hard band, 30 November 2026
+
+Wright, Qwen3-4B-Instruct-2507 at 4-bit on Charlie. One hundred and ten hard items. Both arms run in the same
+pass, so the only difference is how many attempts are allowed and who decides.
+
+| arm | rule | solved | rate |
+|---|---|---|---|
+| A | one greedy attempt | 13 | 0.1182 |
+| B | up to three attempts, the task's own tests decide | 19 | 0.1727 |
+
+Paired difference: **plus 5.45 points**, six discordant pairs in favour of B and **zero in favour of A**,
+exact McNemar p = 0.0312. Ninety-two minutes, zero dollars.
+
+**Verdict: passes the preregistered rule** of at least five points paired with a lower bound above zero. It is
+the first positive result on our own bank, with our own model, under a rule written before the run.
+
+What it means concretely: the selection step is free of regressions. Not one task that the single attempt solved
+was lost by allowing two more attempts, which is what an execution check buys and what a vote or a self-judge
+does not. The cost is up to three times the compute for 5.45 points.
+
+**Caveats, stated now rather than later.** The absolute numbers are low, and the effect is small enough that it
+needs a second sample of tasks to be sure: the bank has 110 hard items and they were all used here, so a genuine
+fresh-band confirmation requires new hard items, not a rerun of these. Two extensions are worth running before
+the number is treated as settled: a repeat with different sampling seeds on the same items, and a hard-band
+growth pass so there is an unseen block to confirm on.
+
+**What changes in practice.** Nothing in the code: the local harness already defaults to three samples with
+execution gating. What changes is the status of that default. It was a design choice inherited from prior art;
+it is now a measured gain on our own tasks with a paired test behind it, and it stays on.
