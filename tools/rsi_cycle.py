@@ -98,7 +98,7 @@ def compare(inc, cand, ids):
     delta = (c_ok - i_ok) / n * 100 if n else 0.0
     return {'n': n, 'incumbent_solved': i_ok, 'candidate_solved': c_ok,
             'delta_points': round(delta, 2), 'gained': c, 'lost': b,
-            'p_exact': round(mcnemar(b, c), 4)}
+            'discordant': b + c, 'p_exact': round(mcnemar(b, c), 4)}
 
 
 def main():
@@ -169,6 +169,23 @@ def main():
     rule = json.loads((REPO / 'runs' / 'rsi' / 'rule.json').read_text()) if (STATE / 'rule.json').exists() \
         else {'min_gain_points': 5.0, 'max_p_exact': 0.05}
     promoted = stats['delta_points'] >= rule['min_gain_points'] and stats['p_exact'] <= rule['max_p_exact']
+
+    # SRT-lite: a promotion must not break anything the incumbent already solved in the contract set.
+    contract_path = STATE / 'contract.json'
+    contract_note = None
+    if promoted and contract_path.exists():
+        contract = json.loads(contract_path.read_text()).get('items', [])
+        broken = [t for t in contract if inc_res.get(t) and not cand_res.get(t)]
+        if broken:
+            promoted = False
+            contract_note = {'broke': len(broken), 'items': broken[:10]}
+            stats['contract'] = contract_note
+
+    # Resolution check: with fewer than six discordant pairs, no one-sided result can reach p 0.05.
+    if stats['discordant'] < 6 and promoted:
+        promoted = False
+        contract_note = {'reason': 'underpowered', 'discordant': stats['discordant']}
+        stats['contract'] = contract_note
 
     stamp = time.strftime('%Y%m%dT%H%M%S')
     entry = {'ts': stamp, 'family': a.family, 'slice_hash': slice_hash, 'n': stats['n'],
