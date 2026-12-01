@@ -84,6 +84,35 @@ class Store:
 
 # ---------------------------------------------------------------- execution
 
+def gpu_temp():
+    """Charlie is a laptop. Sustained load spins the fans flat out and heat is the one failure mode
+    that takes the whole Empire down with it, so every task checks the temperature first."""
+    for exe in ('/usr/lib/wsl/lib/nvidia-smi', 'nvidia-smi'):
+        try:
+            out = subprocess.run([exe, '--query-gpu=temperature.gpu', '--format=csv,noheader'],
+                                 capture_output=True, text=True, timeout=10).stdout.strip()
+            if out:
+                return int(out.splitlines()[0])
+        except Exception:
+            continue
+    return None
+
+
+def cool_down(soft, hard):
+    """Return False if the run should stop. Sleep while above the soft limit, stop above the hard one."""
+    t = gpu_temp()
+    if t is None:
+        return True
+    while t is not None and t >= soft:
+        if t >= hard:
+            print('thermal stop: GPU at %dC, hard limit %dC' % (t, hard), flush=True)
+            return False
+        print('thermal pause: GPU at %dC, waiting 60s' % t, flush=True)
+        time.sleep(60)
+        t = gpu_temp()
+    return True
+
+
 def extract(text):
     m = re.search(r'```(?:python)?\s*(.*?)```', text, re.S)
     return (m.group(1) if m else text).strip()
@@ -232,6 +261,8 @@ def main():
     ap.add_argument('--no-memory', action='store_true')
     ap.add_argument('--prior', action='store_true', help='show a similar solved task (measured harm)')
     ap.add_argument('--no-route', action='store_true', help='control arm: uniform repair, no failure-class routing')
+    ap.add_argument('--gpu-soft', type=int, default=78, help='pause above this GPU temperature')
+    ap.add_argument('--gpu-hard', type=int, default=85, help='stop the run above this GPU temperature')
     ap.add_argument('--max-seconds-per-task', type=float, default=180.0)
     ap.add_argument('--out', default='/home/vault/work/harness-20.json')
     ap.add_argument('--model', default='Qwen/Qwen3-4B-Instruct-2507')
@@ -256,6 +287,9 @@ def main():
     bad_test_items = 0
     n_silent = n_fresh = n_repair = 0
     for i, t in enumerate(tasks, 1):
+        if not cool_down(a.gpu_soft, a.gpu_hard):
+            print('stopping early, results so far are saved', flush=True)
+            break
         entry = t.get('entry', t['id'])
         task_t0 = time.time()
         user = 'Task: %s\n\nDefine exactly the function named %s.' % (t['spec'], entry)
