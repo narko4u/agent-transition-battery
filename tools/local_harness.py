@@ -19,6 +19,8 @@ Usage:
   python3 tools/local_harness.py ... --no-memory          # ablate the store
 """
 import argparse
+import os
+import urllib.request
 import json
 import re
 import subprocess
@@ -111,6 +113,57 @@ def cool_down(soft, hard):
         time.sleep(60)
         t = gpu_temp()
     return True
+
+
+# ---------------------------------------------------------------- api backend
+
+API_URL = 'https://api.deepseek.com/v1/chat/completions'
+API_USAGE = {'calls': 0, 'in': 0, 'out': 0}
+
+
+def _api_key():
+    for path in ('/home/vault/.hermes/.env', '/home/vault/.hermes/hermes.env'):
+        try:
+            for line in Path(path).read_text().splitlines():
+                if line.startswith('DEEPSEEK_API_KEY='):
+                    return line.split('=', 1)[1].strip().strip('"').strip("'")
+        except Exception:
+            continue
+    return os.environ.get('DEEPSEEK_API_KEY', '')
+
+
+def api_gen(model, tok, prompt, max_new=240, temperature=0.0, seed=None, _retry=1):
+    """Same signature as gen, so the loop cannot tell which backend it is talking to.
+
+    Used to exercise harness logic against a stronger model: it answers in seconds and leaves Charlie's
+    card cold. Usage is counted here because the ledger must not depend on the provider's dashboard.
+    """
+    m = re.search(r'<\|im_start\|>system\n(.*?)<\|im_end\|>\n<\|im_start\|>user\n(.*?)<\|im_end\|>',
+                  prompt, re.S)
+    system, user = (m.group(1), m.group(2)) if m else ('', prompt)
+    body = json.dumps({'model': API_MODEL, 'max_tokens': max_new,
+                       'temperature': float(temperature or 0.0),
+                       'messages': [{'role': 'system', 'content': system},
+                                    {'role': 'user', 'content': user}]}).encode()
+    req = urllib.request.Request(API_URL, data=body, headers={
+        'Content-Type': 'application/json', 'Authorization': 'Bearer ' + _api_key()})
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            d = json.load(r)
+    except Exception as e:
+        if _retry:
+            time.sleep(3)
+            return api_gen(model, tok, prompt, max_new, temperature, seed, _retry=0)
+        print('api error', repr(e)[:120], flush=True)
+        return ''
+    API_USAGE['calls'] += 1
+    u = d.get('usage') or {}
+    API_USAGE['in'] += int(u.get('prompt_tokens') or 0)
+    API_USAGE['out'] += int(u.get('completion_tokens') or 0)
+    return d['choices'][0]['message']['content']
+
+
+API_MODEL = 'deepseek-chat'
 
 
 def extract(text):
@@ -261,6 +314,8 @@ def main():
     ap.add_argument('--no-memory', action='store_true')
     ap.add_argument('--prior', action='store_true', help='show a similar solved task (measured harm)')
     ap.add_argument('--no-route', action='store_true', help='control arm: uniform repair, no failure-class routing')
+    ap.add_argument('--backend', default='local', choices=('local', 'api'), help='local 4B or the DeepSeek API')
+    ap.add_argument('--api-model', default='deepseek-chat')
     ap.add_argument('--gpu-soft', type=int, default=78, help='pause above this GPU temperature')
     ap.add_argument('--gpu-hard', type=int, default=85, help='stop the run above this GPU temperature')
     ap.add_argument('--max-seconds-per-task', type=float, default=180.0)
@@ -268,12 +323,18 @@ def main():
     ap.add_argument('--model', default='Qwen/Qwen3-4B-Instruct-2507')
     a = ap.parse_args()
 
-    from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
-    q = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
-                           bnb_4bit_compute_dtype=torch.float16, bnb_4bit_use_double_quant=True)
-    tok = AutoTokenizer.from_pretrained(a.model)
-    model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=q,
-                                                 device_map={'': 0}, dtype=torch.float16).eval()
+    if a.backend == 'api':
+        globals()['gen'] = api_gen
+        globals()['API_MODEL'] = a.api_model
+        tok = model = None
+        print('backend: api %s' % a.api_model, flush=True)
+    else:
+        from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
+        q = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
+                               bnb_4bit_compute_dtype=torch.float16, bnb_4bit_use_double_quant=True)
+        tok = AutoTokenizer.from_pretrained(a.model)
+        model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=q,
+                                                     device_map={'': 0}, dtype=torch.float16).eval()
 
     store = Store(a.store, enabled=not a.no_memory)
     fam = ROOT / a.family
@@ -400,13 +461,15 @@ def main():
         if i % 5 == 0:
             print('%d/%d passed %d %.1f min' % (i, len(tasks), passed, (time.time() - t0) / 60), flush=True)
 
-    res = {'kind': 'local-harness', 'model': a.model, 'family': a.family, 'n': len(tasks),
+    res = {'kind': 'local-harness',
+           'model': a.api_model if a.backend == 'api' else a.model, 'family': a.family, 'n': len(tasks),
            'passed': passed, 'acc': round(passed / len(tasks), 4), 'samples': a.samples,
            'rounds': a.rounds, 'memory': not a.no_memory, 'prior': a.prior,
            'hints_used': used_hint, 'priors_used': used_prior, 'tests_rejected': bad_test_items,
            'routes': {'silent': n_silent, 'fresh': n_fresh, 'repair': n_repair},
            'minutes': round((time.time() - t0) / 60, 1),
-           'peak_gib': round(torch.cuda.max_memory_allocated() / 2**30, 2), 'results': rows}
+           'peak_gib': round(torch.cuda.max_memory_allocated() / 2**30, 2) if a.backend == 'local' else 0.0,
+           'backend': a.backend, 'api_usage': dict(API_USAGE), 'results': rows}
     Path(a.out).write_text(json.dumps(res, indent=1))
     print(json.dumps({k: v for k, v in res.items() if k != 'results'}))
 
