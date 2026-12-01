@@ -16,20 +16,35 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
+HELPERS = {'isclose', 'approx', 'abs', 'len', 'sorted', 'set', 'list', 'str', 'int', 'float',
+           'round', 'range', 'sum', 'min', 'max', 'tuple', 'dict', 'pytest', 'all', 'any', 'zip',
+           'enumerate', 'map', 'filter', 'isinstance', 'type'}
+
+
 def callees(src):
+    """Every function called inside an assert line, minus language and assertion helpers.
+
+    The function under test can appear anywhere on the line, including nested inside isclose(...) or
+    approx(...), so position is not a reliable signal. Presence is.
+    """
     names = set()
     for line in src.splitlines():
-        if line.strip().startswith('assert') or 'self.assert' in line:
-            names |= set(re.findall(r'([A-Za-z_][A-Za-z0-9_.]*)\s*\(', line))
-    return {n.split('.')[-1] for n in names} - {
-        'assertEqual', 'assertTrue', 'assertFalse', 'assertIn', 'assertAlmostEqual', 'assertRaises',
-        'assertIsNone', 'assertIsNotNone', 'assertNotEqual', 'assertGreater', 'assertLess'}
+        stripped = line.strip()
+        if not (stripped.startswith('assert') or 'self.assert' in stripped):
+            continue
+        for raw in re.findall(r'([A-Za-z_][A-Za-z0-9_.]*)\s*\(', stripped):
+            name = raw.split('.')[-1]
+            if name.startswith('assert') or name in HELPERS:
+                continue
+            names.add(name)
+    return names
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--family', default='families/bank-hard')
     ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--check', action='store_true', help='exit 1 if any item is unsolvable by name')
     a = ap.parse_args()
 
     fam = ROOT / a.family
@@ -63,6 +78,11 @@ def main():
         print('  %s: %s -> %s' % row)
     for row in skipped:
         print('  SKIP %s: %s' % row)
+    if a.check:
+        pending = [t for t in tasks if (t.get('entry') or '').strip()
+                   and (t.get('entry') or '').strip() not in callees((fam / t['tests']).read_text())]
+        print('bank lint: %d unsolvable items' % len(pending))
+        raise SystemExit(1 if pending else 0)
     if not a.apply:
         print('dry run, pass --apply to write')
 
