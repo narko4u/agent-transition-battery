@@ -172,7 +172,31 @@ def signature(first_failure, failing_line=''):
 SYS = ('You write Python. Return only code in one fenced block, defining exactly the named function. '
        'No prose and no markdown outside the block.')
 TEST_SYS = ('You write tests. Given a task, return only Python assert statements in one fenced block, '
-            'six of them, using only the function name and literal arguments. No imports, no prints.')
+            'six of them, using only the function name and literal arguments. No imports, no prints, '
+            'no pytest. Every argument must be a concrete value such as 3, \'abc\' or [1, 2]. '
+            'Never use placeholder names like N, x, n, or an ellipsis as an argument.')
+
+
+def bad_tests(src):
+    """Reject generated tests that cannot run, because a broken test poisons the repair signal.
+
+    Deliberately narrow. An earlier version of this comment claimed the bank-hard failures were full of
+    N placeholders; that was a misreading of signature(), which normalises every literal digit to N by
+    design. The generation was fine. What remains real is the smaller case: a test that does not compile,
+    or that uses an ellipsis as an argument, gives the repair loop a failure it can never satisfy.
+    """
+    if not src or not src.strip():
+        return 'empty'
+    try:
+        compile(src, '<tests>', 'exec')
+    except SyntaxError:
+        return 'syntax'
+    if re.search(r'(?<![\w.])N(?![\w])', src):
+        return 'placeholder'
+    if '...' in src:
+        return 'ellipsis'
+    return ''
+
 
 
 def gen(model, tok, prompt, max_new=240, temperature=0.0, seed=None):
@@ -224,6 +248,7 @@ def main():
     passed = 0
     rows = {}
     used_hint = used_prior = 0
+    bad_test_items = 0
     for i, t in enumerate(tasks, 1):
         entry = t.get('entry', t['id'])
         task_t0 = time.time()
@@ -237,6 +262,22 @@ def main():
 
         tests_src = extract(gen(model, tok, chat(TEST_SYS, 'Task: %s\nFunction: %s' % (t['spec'], entry)),
                                 max_new=260, temperature=0.4, seed=7))
+        bad = bad_tests(tests_src)
+        if bad:
+            retired = bad
+            tests_src = extract(gen(model, tok, chat(TEST_SYS + ' The previous attempt was rejected as '
+                                                    + bad + '. Return runnable asserts.',
+                                                    'Task: %s\nFunction: %s' % (t['spec'], entry)),
+                                    max_new=260, temperature=0.2, seed=8))
+            bad = bad_tests(tests_src)
+            if bad:
+                bad_test_items += 1
+                tests_src = ''
+                retired = retired + '+' + bad
+            else:
+                retired = ''
+        else:
+            retired = ''
 
         cands = []
         for k in range(a.samples):
@@ -296,7 +337,7 @@ def main():
     res = {'kind': 'local-harness', 'model': a.model, 'family': a.family, 'n': len(tasks),
            'passed': passed, 'acc': round(passed / len(tasks), 4), 'samples': a.samples,
            'rounds': a.rounds, 'memory': not a.no_memory, 'prior': a.prior,
-           'hints_used': used_hint, 'priors_used': used_prior,
+           'hints_used': used_hint, 'priors_used': used_prior, 'tests_rejected': bad_test_items,
            'minutes': round((time.time() - t0) / 60, 1),
            'peak_gib': round(torch.cuda.max_memory_allocated() / 2**30, 2), 'results': rows}
     Path(a.out).write_text(json.dumps(res, indent=1))
