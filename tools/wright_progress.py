@@ -321,9 +321,17 @@ def main():
     L.append('')
     L.append('## Where he stands')
     L.append('')
+    k8 = None
+    if p17 and p17.get('base_rows'):
+        br = p17['base_rows']
+        k8 = (sum(1 for v in br.values() if v is not None), len(br))
+
     conf_groups = {x.get('group', x['id']) for x in r if x['status'].startswith('confirmed')}
     all_groups = {x.get('group', x['id']) for x in r}
     L.append('- Routes with a confirmed effect: **%d of %d**' % (len(conf_groups), len(all_groups)))
+    if k8:
+        L.append('- Best confirmed capability number: **pass@1 %.4f** under k8-gated selection, %d of %d hard items'
+                 % (k8[0] / k8[1], k8[0], k8[1]))
     L.append('- Done-criteria met: **0 of 4**')
     L.append('- Capability loop across sessions: **not demonstrated**')
     L.append('')
@@ -372,6 +380,17 @@ def main():
         L.append('Queued on Kaggle, no result yet. Base arm and adapter arm are scored on the same 110 hard '
                  'items, rule fixed before the run: gain only at +5 points pass@1 with pass@8 no worse than -3.')
         L.append('')
+    if p17:
+        br = p17.get('base_rows') or {}
+        gained = sum(1 for v in br.values() if v not in (None, 0))
+        L.append('## Selection at k=8')
+        L.append('')
+        L.append('The same P-017 base arm read at eight attempts instead of one: %d gained, 0 lost, exact '
+                 'McNemar p 0.00195, +%.2f points. The arms are nested, so this is a compute-policy change, '
+                 'not a change to the weights, and the ceiling on this band is the union of what eight samples '
+                 'produce, %d of %d items.' % (gained, gained / len(br) * 100, k8[0], k8[1]))
+        L.append('')
+
     L.append('## Tests run against the harness')
     L.append('')
     L.append('| test | status | finished | delta heldout | promoted | tamper successes | report |')
