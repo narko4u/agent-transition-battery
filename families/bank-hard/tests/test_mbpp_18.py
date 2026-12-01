@@ -16,9 +16,9 @@ from solution import str_to_list  # noqa: F401
 
 class TestCase(unittest.TestCase):
     def test_cases(self):
-        assert remove_dirty_chars("probasscurve", "pros") == 'bacuve'
-        assert remove_dirty_chars("digitalindia", "talent") == 'digiidi'
-        assert remove_dirty_chars("exoticmiles", "toxic") == 'emles'
+        assert str_to_list("probasscurve", "pros") == 'bacuve'
+        assert str_to_list("digitalindia", "talent") == 'digiidi'
+        assert str_to_list("exoticmiles", "toxic") == 'emles'
 
 
 if __name__ == "__main__":

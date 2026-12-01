@@ -16,12 +16,12 @@ from solution import is_Power_Of_Two  # noqa: F401
 
 class TestCase(unittest.TestCase):
     def test_cases(self):
-        assert differ_At_One_Bit_Pos(13,9) == True
-        assert differ_At_One_Bit_Pos(15,8) == False
-        assert differ_At_One_Bit_Pos(2,4) == False
-        assert differ_At_One_Bit_Pos(2, 3) == True
-        assert differ_At_One_Bit_Pos(5, 1) == True
-        assert differ_At_One_Bit_Pos(1, 5) == True
+        assert is_Power_Of_Two(13,9) == True
+        assert is_Power_Of_Two(15,8) == False
+        assert is_Power_Of_Two(2,4) == False
+        assert is_Power_Of_Two(2, 3) == True
+        assert is_Power_Of_Two(5, 1) == True
+        assert is_Power_Of_Two(1, 5) == True
 
 
 if __name__ == "__main__":

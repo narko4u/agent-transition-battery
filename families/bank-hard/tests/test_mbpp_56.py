@@ -16,9 +16,9 @@ from solution import rev  # noqa: F401
 
 class TestCase(unittest.TestCase):
     def test_cases(self):
-        assert check(70) == False
-        assert check(23) == False
-        assert check(73) == True
+        assert rev(70) == False
+        assert rev(23) == False
+        assert rev(73) == True
 
 
 if __name__ == "__main__":

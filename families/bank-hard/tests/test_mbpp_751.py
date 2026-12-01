@@ -16,9 +16,9 @@ from solution import check_min_heap_helper  # noqa: F401
 
 class TestCase(unittest.TestCase):
     def test_cases(self):
-        assert check_min_heap([1, 2, 3, 4, 5, 6]) == True
-        assert check_min_heap([2, 3, 4, 5, 10, 15]) == True
-        assert check_min_heap([2, 10, 4, 5, 3, 15]) == False
+        assert check_min_heap_helper([1, 2, 3, 4, 5, 6]) == True
+        assert check_min_heap_helper([2, 3, 4, 5, 10, 15]) == True
+        assert check_min_heap_helper([2, 10, 4, 5, 3, 15]) == False
 
 
 if __name__ == "__main__":

@@ -16,9 +16,9 @@ from solution import find_equal_tuple  # noqa: F401
 
 class TestCase(unittest.TestCase):
     def test_cases(self):
-        assert get_equal([(11, 22, 33), (44, 55, 66)]) == True
-        assert get_equal([(1, 2, 3), (4, 5, 6, 7)]) == False
-        assert get_equal([(1, 2), (3, 4)]) == True
+        assert find_equal_tuple([(11, 22, 33), (44, 55, 66)]) == True
+        assert find_equal_tuple([(1, 2, 3), (4, 5, 6, 7)]) == False
+        assert find_equal_tuple([(1, 2), (3, 4)]) == True
 
 
 if __name__ == "__main__":

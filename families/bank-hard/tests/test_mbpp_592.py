@@ -16,9 +16,9 @@ from solution import binomial_Coeff  # noqa: F401
 
 class TestCase(unittest.TestCase):
     def test_cases(self):
-        assert sum_Of_product(3) == 15
-        assert sum_Of_product(4) == 56
-        assert sum_Of_product(1) == 1
+        assert binomial_Coeff(3) == 15
+        assert binomial_Coeff(4) == 56
+        assert binomial_Coeff(1) == 1
 
 
 if __name__ == "__main__":
