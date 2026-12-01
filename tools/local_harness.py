@@ -198,6 +198,10 @@ def bad_tests(src):
     return ''
 
 
+ADV_SYS = ('You write adversarial tests for a task. Return only Python assert statements in one fenced '
+           'block, six of them, with concrete literal arguments. Attack the edges: empty input, single '
+           'element, zero, negatives, duplicates, and boundaries. No imports, no prints, no pytest.')
+
 
 def gen(model, tok, prompt, max_new=240, temperature=0.0, seed=None):
     if seed is not None:
@@ -227,6 +231,7 @@ def main():
     ap.add_argument('--store', default=str(STORE_DEFAULT))
     ap.add_argument('--no-memory', action='store_true')
     ap.add_argument('--prior', action='store_true', help='show a similar solved task (measured harm)')
+    ap.add_argument('--no-route', action='store_true', help='control arm: uniform repair, no failure-class routing')
     ap.add_argument('--max-seconds-per-task', type=float, default=180.0)
     ap.add_argument('--out', default='/home/vault/work/harness-20.json')
     ap.add_argument('--model', default='Qwen/Qwen3-4B-Instruct-2507')
@@ -249,6 +254,7 @@ def main():
     rows = {}
     used_hint = used_prior = 0
     bad_test_items = 0
+    n_silent = n_fresh = n_repair = 0
     for i, t in enumerate(tasks, 1):
         entry = t.get('entry', t['id'])
         task_t0 = time.time()
@@ -290,10 +296,11 @@ def main():
         best_score, best_code = (scored[0][0], scored[0][2]) if scored else (0.0, '')
         code = best_code
 
-        # Monotone acceptance. A repair is only kept if it scores strictly better on the model's own
-        # tests. P-007 failed because every repair overwrote the previous program unconditionally, so
-        # two rounds of "fixing" destroyed three programs that were already correct.
+        # Failure-class routing. One uniform repair policy was flat across three different failures:
+        # 4 of 20 items passed their own tests and failed the hidden ones, most landed at two to five of
+        # six, and 4 sat at zero. Each class now gets the action that can actually move it.
         sig, p, tot = '', 0, 0
+        route = ''
         for _ in range(a.rounds):
             if time.time() - task_t0 > a.max_seconds_per_task:
                 break
@@ -302,9 +309,34 @@ def main():
             if score > best_score:
                 best_score, best_code = score, code
             if tot and p == tot:
+                # silent-wrong: the model satisfied its own tests, so a traceback repair has nothing to
+                # grip. Try to break the program with harder tests and let those drive the loop.
+                if route != 'silent' and not a.no_route:
+                    adv_tests = extract(gen(model, tok, chat(ADV_SYS, 'Task: %s\nFunction: %s'
+                                                            % (t['spec'], entry)),
+                                            max_new=260, temperature=0.45, seed=11))
+                    if adv_tests.strip() and not bad_tests(adv_tests) \
+                            and adv_tests.strip() != tests_src.strip():
+                        tests_src = tests_src + '\n' + adv_tests
+                        route = 'silent'
+                        n_silent += 1
+                        continue
                 break
             if tot < 3:
-                break  # self-tests are too few to steer on, so repairing would be guessing
+                break
+            if p == 0 and route != 'fresh' and not a.no_route:
+                # stuck: repairing a program that fails every test is guessing. A new independent
+                # attempt is the cheaper move, and it is kept only if it scores better.
+                route = 'fresh'
+                n_fresh += 1
+                fresh = extract(gen(model, tok, chat(SYS, user), temperature=1.0, seed=2000))
+                fp, ft, _, _ = run_with(fresh, tests_src)
+                fscore = fp / ft if ft else 0.0
+                if fscore > best_score:
+                    best_score, best_code, code = fscore, fresh, fresh
+                continue
+            route = 'repair'
+            n_repair += 1
             sig = signature(first, fline)
             hint = store.hint(sig, exclude_id=t['id'])
             if hint:
@@ -330,7 +362,7 @@ def main():
         store.add({'id': t['id'], 'entry': entry, 'spec': t['spec'][:400], 'code': code,
                    'ok': ok, 'sig': '' if ok else sig, 'sig_fixed': sig if ok else '',
                    'ts': int(time.time())})
-        rows[t['id']] = {'ok': ok, 'self_tests': '%d/%d' % (p, tot), 'sig': sig}
+        rows[t['id']] = {'ok': ok, 'self_tests': '%d/%d' % (p, tot), 'sig': sig, 'route': route}
         if i % 5 == 0:
             print('%d/%d passed %d %.1f min' % (i, len(tasks), passed, (time.time() - t0) / 60), flush=True)
 
@@ -338,6 +370,7 @@ def main():
            'passed': passed, 'acc': round(passed / len(tasks), 4), 'samples': a.samples,
            'rounds': a.rounds, 'memory': not a.no_memory, 'prior': a.prior,
            'hints_used': used_hint, 'priors_used': used_prior, 'tests_rejected': bad_test_items,
+           'routes': {'silent': n_silent, 'fresh': n_fresh, 'repair': n_repair},
            'minutes': round((time.time() - t0) / 60, 1),
            'peak_gib': round(torch.cuda.max_memory_allocated() / 2**30, 2), 'results': rows}
     Path(a.out).write_text(json.dumps(res, indent=1))
