@@ -320,6 +320,8 @@ def main():
     ap.add_argument('--gpu-hard', type=int, default=85, help='stop the run above this GPU temperature')
     ap.add_argument('--max-seconds-per-task', type=float, default=180.0)
     ap.add_argument('--out', default='/home/vault/work/harness-20.json')
+    ap.add_argument('--dtype', default='4bit', choices=('4bit', 'fp16'),
+                    help='4bit needs bitsandbytes, fp16 is the fallback when it is unavailable')
     ap.add_argument('--model', default='Qwen/Qwen3-4B-Instruct-2507')
     a = ap.parse_args()
 
@@ -329,12 +331,19 @@ def main():
         tok = model = None
         print('backend: api %s' % a.api_model, flush=True)
     else:
-        from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
-        q = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
-                               bnb_4bit_compute_dtype=torch.float16, bnb_4bit_use_double_quant=True)
+        from transformers import AutoModelForCausalLM, AutoTokenizer
         tok = AutoTokenizer.from_pretrained(a.model)
-        model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=q,
-                                                     device_map={'': 0}, dtype=torch.float16).eval()
+        if getattr(a, 'dtype', '4bit') == 'fp16':
+            model = AutoModelForCausalLM.from_pretrained(
+                a.model, device_map={'': 0}, dtype=torch.float16).eval()
+            print('precision: fp16, no quantisation', flush=True)
+        else:
+            from transformers import BitsAndBytesConfig
+            q = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4',
+                                   bnb_4bit_compute_dtype=torch.float16, bnb_4bit_use_double_quant=True)
+            model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=q,
+                                                         device_map={'': 0}, dtype=torch.float16).eval()
+            print('precision: 4bit nf4', flush=True)
 
     store = Store(a.store, enabled=not a.no_memory)
     fam = ROOT / a.family
